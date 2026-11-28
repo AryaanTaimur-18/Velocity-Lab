@@ -1,0 +1,480 @@
+Season,Year,Round,RoundNumber,EventName,EventFormat,DriverNumber,Abbreviation,FullName,TeamName,Position,FinalPosition,GridPosition,ClassifiedPosition,Status,Points,Time,Time_seconds,DriverId,TeamId,DNF,QualifyingPosition,Q1,Q2,Q3,SprintPosition,SprintPoints,SprintStatus,SprintGridPosition
+2025,2025,1,1,Australian Grand Prix,conventional,4,NOR,Lando Norris,McLaren,1.0,1.0,1.0,1,Finished,25.0,6126.304,6126.304,norris,mclaren,False,1.0,75.912,75.415,75.096,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,2.0,2.0,3.0,2,Finished,18.0,0.895,0.895,max_verstappen,red_bull,False,3.0,76.018,75.565,75.481,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,63,RUS,George Russell,Mercedes,3.0,3.0,4.0,3,Finished,15.0,8.481,8.481,russell,mercedes,False,4.0,75.971,75.798,75.546,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,4.0,4.0,16.0,4,Finished,12.0,10.135,10.135,antonelli,mercedes,False,16.0,76.525,,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,23,ALB,Alexander Albon,Williams,5.0,5.0,6.0,5,Finished,10.0,12.773,12.773,albon,williams,False,6.0,76.245,76.017,75.737,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,6.0,6.0,13.0,6,Finished,8.0,17.413,17.413,stroll,aston_martin,False,13.0,76.369,76.483,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,7.0,7.0,17.0,7,Finished,6.0,18.423,18.423,hulkenberg,sauber,False,17.0,76.579,,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,8.0,8.0,7.0,8,Finished,4.0,19.826,19.826,leclerc,ferrari,False,7.0,76.029,75.827,75.755,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,9.0,9.0,2.0,9,Finished,2.0,20.448,20.448,piastri,mclaren,False,2.0,76.062,75.468,75.18,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,10.0,10.0,8.0,10,Finished,1.0,22.473,22.473,hamilton,ferrari,False,8.0,76.213,75.919,75.973,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,11.0,11.0,9.0,11,Finished,0.0,26.502,26.502,gasly,alpine,False,9.0,76.328,76.112,75.98,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,22,TSU,Yuki Tsunoda,RB F1 Team,12.0,12.0,5.0,12,Finished,0.0,29.884,29.884,tsunoda,rb,False,5.0,76.225,76.009,75.67,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,13.0,13.0,19.0,13,Finished,0.0,33.161,33.161,ocon,haas,False,19.0,77.147,,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,14.0,14.0,20.0,14,Finished,0.0,40.351,40.351,bearman,haas,False,20.0,,,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,30,LAW,Liam Lawson,Red Bull,15.0,15.0,18.0,R,Retired,0.0,,,lawson,red_bull,True,18.0,77.094,,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,16.0,16.0,15.0,R,Retired,0.0,,,bortoleto,sauber,True,15.0,76.516,77.52,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,17.0,17.0,12.0,R,Retired,0.0,,,alonso,aston_martin,True,12.0,76.288,76.453,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,18.0,18.0,10.0,R,Retired,0.0,,,sainz,williams,True,10.0,76.36,75.931,76.062,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,7,DOO,Jack Doohan,Alpine F1 Team,19.0,19.0,14.0,R,Retired,0.0,,,doohan,alpine,True,14.0,76.315,76.863,,,,,
+2025,2025,1,1,Australian Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,20.0,20.0,11.0,R,Retired,0.0,,,hadjar,rb,True,11.0,76.354,76.175,,,,,
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,81,PIA,Oscar Piastri,McLaren,1.0,1.0,1.0,1,Finished,25.0,5455.026,5455.026,piastri,mclaren,False,1.0,91.591,91.2,90.641,2.0,7.0,Finished,3.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,4,NOR,Lando Norris,McLaren,2.0,2.0,3.0,2,Finished,18.0,9.748,9.748,norris,mclaren,False,3.0,90.983,90.787,90.793,8.0,1.0,Finished,6.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,63,RUS,George Russell,Mercedes,3.0,3.0,2.0,3,Finished,15.0,11.097,11.097,russell,mercedes,False,2.0,91.295,91.307,90.723,4.0,5.0,Finished,5.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,1,VER,Max Verstappen,Red Bull,4.0,4.0,4.0,4,Finished,12.0,16.656,16.656,max_verstappen,red_bull,False,4.0,91.424,91.142,90.817,3.0,6.0,Finished,2.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,31,OCO,Esteban Ocon,Haas F1 Team,5.0,5.0,11.0,5,Finished,10.0,49.969,49.969,ocon,haas,False,11.0,91.876,91.625,,16.0,0.0,Finished,18.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,12,ANT,Andrea Kimi Antonelli,Mercedes,6.0,6.0,8.0,6,Finished,8.0,53.748,53.748,antonelli,mercedes,False,8.0,91.676,91.59,91.103,7.0,2.0,Finished,7.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,23,ALB,Alexander Albon,Williams,7.0,7.0,10.0,7,Finished,6.0,56.321,56.321,albon,williams,False,10.0,91.503,91.595,91.706,11.0,0.0,Finished,9.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,87,BEA,Oliver Bearman,Haas F1 Team,8.0,8.0,17.0,8,Finished,4.0,61.303,61.303,bearman,haas,False,17.0,92.018,,,15.0,0.0,Finished,12.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,18,STR,Lance Stroll,Aston Martin,9.0,9.0,14.0,9,Finished,2.0,70.204,70.204,stroll,aston_martin,False,14.0,91.923,91.773,,9.0,0.0,Finished,10.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,55,SAI,Carlos Sainz,Williams,10.0,10.0,15.0,10,Finished,1.0,76.387,76.387,sainz,williams,False,15.0,91.628,91.84,,17.0,0.0,Finished,13.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,6,HAD,Isack Hadjar,RB F1 Team,11.0,11.0,7.0,11,Finished,0.0,78.875,78.875,hadjar,rb,False,7.0,91.162,91.253,91.079,13.0,0.0,Finished,15.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,30,LAW,Liam Lawson,Red Bull,12.0,12.0,20.0,12,Finished,0.0,81.147,81.147,lawson,red_bull,False,20.0,92.174,,,14.0,0.0,Finished,19.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,7,DOO,Jack Doohan,Alpine F1 Team,13.0,13.0,18.0,13,Finished,0.0,88.401,88.401,doohan,alpine,False,18.0,92.092,,,20.0,0.0,Finished,16.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,5,BOR,Gabriel Bortoleto,Sauber,14.0,14.0,19.0,14,Lapped,0.0,10.756,10.756,bortoleto,sauber,False,19.0,92.141,,,18.0,0.0,Finished,14.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,27,HUL,Nico Hülkenberg,Sauber,15.0,15.0,12.0,15,Lapped,0.0,20.226,20.226,hulkenberg,sauber,False,12.0,91.921,91.632,,19.0,0.0,Finished,20.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,22,TSU,Yuki Tsunoda,RB F1 Team,16.0,16.0,9.0,16,Lapped,0.0,23.511,23.511,tsunoda,rb,False,9.0,91.238,91.26,91.638,6.0,3.0,Finished,8.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,14,ALO,Fernando Alonso,Aston Martin,17.0,17.0,13.0,R,Retired,0.0,,,alonso,aston_martin,True,13.0,91.719,91.688,,10.0,0.0,Finished,11.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,16,LEC,Charles Leclerc,Ferrari,18.0,18.0,6.0,D,Disqualified,0.0,,,leclerc,ferrari,True,6.0,91.579,91.45,91.021,5.0,4.0,Finished,4.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,44,HAM,Lewis Hamilton,Ferrari,19.0,19.0,5.0,D,Disqualified,0.0,,,hamilton,ferrari,True,5.0,91.69,91.501,90.927,1.0,8.0,Finished,1.0
+2025,2025,2,2,Chinese Grand Prix,sprint_qualifying,10,GAS,Pierre Gasly,Alpine F1 Team,20.0,20.0,16.0,D,Disqualified,0.0,,,gasly,alpine,True,16.0,91.992,,,12.0,0.0,Finished,17.0
+2025,2025,3,3,Japanese Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,1.0,1.0,1.0,1,Finished,25.0,4926.983,4926.983,max_verstappen,red_bull,False,1.0,87.943,87.502,86.983,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,4,NOR,Lando Norris,McLaren,2.0,2.0,2.0,2,Finished,18.0,1.423,1.423,norris,mclaren,False,2.0,87.845,87.146,86.995,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,3.0,3.0,3.0,3,Finished,15.0,2.129,2.129,piastri,mclaren,False,3.0,87.687,87.507,87.027,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,4.0,4,Finished,12.0,16.097,16.097,leclerc,ferrari,False,4.0,87.92,87.555,87.299,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,63,RUS,George Russell,Mercedes,5.0,5.0,5.0,5,Finished,10.0,17.362,17.362,russell,mercedes,False,5.0,87.843,87.4,87.318,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,6.0,6.0,6.0,6,Finished,8.0,18.671,18.671,antonelli,mercedes,False,6.0,87.968,87.639,87.555,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,7.0,7.0,8.0,7,Finished,6.0,29.182,29.182,hamilton,ferrari,False,8.0,87.942,87.61,87.61,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,8.0,8.0,7.0,8,Finished,4.0,37.134,37.134,hadjar,rb,False,7.0,88.278,87.775,87.569,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,23,ALB,Alexander Albon,Williams,9.0,9.0,9.0,9,Finished,2.0,40.367,40.367,albon,williams,False,9.0,88.218,87.783,87.615,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,10.0,10.0,10.0,10,Finished,1.0,54.529,54.529,bearman,haas,False,10.0,88.228,87.711,87.867,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,11.0,11.0,12.0,11,Finished,0.0,57.333,57.333,alonso,aston_martin,False,13.0,88.337,87.897,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,12.0,12.0,14.0,12,Finished,0.0,58.401,58.401,tsunoda,red_bull,False,15.0,87.967,88.0,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,13.0,13.0,11.0,13,Finished,0.0,62.122,62.122,gasly,alpine,False,11.0,88.186,87.822,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,14.0,14.0,15.0,14,Finished,0.0,74.129,74.129,sainz,williams,False,12.0,88.209,87.836,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,7,DOO,Jack Doohan,Alpine F1 Team,15.0,15.0,19.0,15,Finished,0.0,81.314,81.314,doohan,alpine,False,19.0,88.877,,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,16.0,16.0,16.0,16,Finished,0.0,81.957,81.957,hulkenberg,sauber,False,16.0,88.57,,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,17.0,17.0,13.0,17,Finished,0.0,82.734,82.734,lawson,rb,False,14.0,88.554,87.906,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,18.0,18.0,18.0,18,Finished,0.0,83.438,83.438,ocon,haas,False,18.0,88.696,,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,19.0,19.0,17.0,19,Finished,0.0,83.897,83.897,bortoleto,sauber,False,17.0,88.622,,,,,,
+2025,2025,3,3,Japanese Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,20.0,20.0,20.0,20,Lapped,0.0,12.929,12.929,stroll,aston_martin,False,20.0,89.271,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,1.0,1.0,1.0,1,Finished,25.0,5739.435,5739.435,piastri,mclaren,False,1.0,91.392,90.454,89.841,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,63,RUS,George Russell,Mercedes,2.0,2.0,3.0,2,Finished,18.0,15.499,15.499,russell,mercedes,False,2.0,91.494,90.664,90.009,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,4,NOR,Lando Norris,McLaren,3.0,3.0,6.0,3,Finished,15.0,16.273,16.273,norris,mclaren,False,6.0,91.107,90.56,90.267,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,2.0,4,Finished,12.0,19.679,19.679,leclerc,ferrari,False,3.0,91.454,90.724,90.175,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,5.0,5.0,9.0,5,Finished,10.0,27.993,27.993,hamilton,ferrari,False,9.0,91.219,91.009,90.772,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,6.0,6.0,7.0,6,Finished,8.0,34.395,34.395,max_verstappen,red_bull,False,7.0,91.303,91.019,90.423,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,7.0,7.0,4.0,7,Finished,6.0,36.002,36.002,gasly,alpine,False,5.0,91.462,90.643,90.216,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,8.0,8.0,14.0,8,Finished,4.0,44.244,44.244,ocon,haas,False,14.0,91.594,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,9.0,9.0,10.0,9,Finished,2.0,45.061,45.061,tsunoda,red_bull,False,10.0,91.751,91.228,91.303,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,10.0,10.0,20.0,10,Finished,1.0,47.594,47.594,bearman,haas,False,20.0,92.373,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,11.0,11.0,5.0,11,Finished,0.0,48.016,48.016,antonelli,mercedes,False,4.0,91.415,90.716,90.213,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,23,ALB,Alexander Albon,Williams,12.0,12.0,15.0,12,Finished,0.0,48.839,48.839,albon,williams,False,15.0,92.04,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,13.0,13.0,12.0,13,Finished,0.0,56.314,56.314,hadjar,rb,False,12.0,91.591,91.271,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,7,DOO,Jack Doohan,Alpine F1 Team,14.0,14.0,11.0,14,Finished,0.0,57.806,57.806,doohan,alpine,False,11.0,91.414,91.245,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,15.0,15.0,13.0,15,Finished,0.0,60.34,60.34,alonso,aston_martin,False,13.0,91.634,91.886,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,16.0,16.0,17.0,16,Finished,0.0,64.435,64.435,lawson,rb,False,17.0,92.165,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,17.0,17.0,19.0,17,Finished,0.0,65.489,65.489,stroll,aston_martin,False,19.0,92.283,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,18.0,18.0,18.0,18,Finished,0.0,66.872,66.872,bortoleto,sauber,False,18.0,92.186,,,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,19.0,19.0,8.0,R,Retired,0.0,,,sainz,williams,True,8.0,91.591,90.844,90.68,,,,
+2025,2025,4,4,Bahrain Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,20.0,20.0,16.0,D,Disqualified,0.0,,,hulkenberg,sauber,True,16.0,92.067,,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,1.0,1.0,2.0,1,Finished,25.0,4866.758,4866.758,piastri,mclaren,False,2.0,87.901,87.545,87.304,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,2.0,2.0,1.0,2,Finished,18.0,2.843,2.843,max_verstappen,red_bull,False,1.0,87.778,87.529,87.294,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,4.0,3,Finished,15.0,8.104,8.104,leclerc,ferrari,False,4.0,88.552,87.866,87.67,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,4,NOR,Lando Norris,McLaren,4.0,4.0,10.0,4,Finished,12.0,9.196,9.196,norris,mclaren,False,10.0,87.805,87.481,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,63,RUS,George Russell,Mercedes,5.0,5.0,3.0,5,Finished,10.0,27.236,27.236,russell,mercedes,False,3.0,88.282,87.599,87.407,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,6.0,6.0,5.0,6,Finished,8.0,34.688,34.688,antonelli,mercedes,False,5.0,88.128,87.798,87.866,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,7.0,7.0,7.0,7,Finished,6.0,39.073,39.073,hamilton,ferrari,False,7.0,88.372,88.102,88.201,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,8.0,8.0,6.0,8,Finished,4.0,64.63,64.63,sainz,williams,False,6.0,88.354,88.024,88.164,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,23,ALB,Alexander Albon,Williams,9.0,9.0,11.0,9,Finished,2.0,66.515,66.515,albon,williams,False,11.0,88.279,88.109,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,10.0,10.0,14.0,10,Finished,1.0,67.091,67.091,hadjar,rb,False,14.0,88.571,88.418,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,11.0,11.0,13.0,11,Finished,0.0,75.917,75.917,alonso,aston_martin,False,13.0,88.548,88.303,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,12.0,12.0,12.0,12,Finished,0.0,78.451,78.451,lawson,rb,False,12.0,88.561,88.191,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,13.0,13.0,15.0,13,Finished,0.0,79.194,79.194,bearman,haas,False,15.0,88.536,88.648,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,14.0,14.0,19.0,14,Finished,0.0,99.723,99.723,ocon,haas,False,19.0,89.092,,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,15.0,15.0,18.0,15,Lapped,0.0,4.609,4.609,hulkenberg,sauber,False,18.0,88.782,,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,16.0,16.0,16.0,16,Lapped,0.0,5.527,5.527,stroll,aston_martin,False,16.0,88.645,,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,7,DOO,Jack Doohan,Alpine F1 Team,17.0,17.0,17.0,17,Lapped,0.0,19.264,19.264,doohan,alpine,False,17.0,88.739,,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,18.0,18.0,20.0,18,Lapped,0.0,19.306,19.306,bortoleto,sauber,False,20.0,89.462,,,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,19.0,19.0,8.0,R,Retired,0.0,,,tsunoda,red_bull,True,8.0,88.226,87.99,88.204,,,,
+2025,2025,5,5,Saudi Arabian Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,20.0,20.0,9.0,R,Retired,0.0,,,gasly,alpine,True,9.0,88.421,88.025,88.367,,,,
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,81,PIA,Oscar Piastri,McLaren,1.0,1.0,4.0,1,Finished,25.0,5331.587,5331.587,piastri,mclaren,False,4.0,,,,2.0,7.0,Finished,2.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,4,NOR,Lando Norris,McLaren,2.0,2.0,2.0,2,Finished,18.0,4.63,4.63,norris,mclaren,False,2.0,,,,1.0,8.0,Finished,3.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,63,RUS,George Russell,Mercedes,3.0,3.0,5.0,3,Finished,15.0,37.644,37.644,russell,mercedes,False,5.0,,,,4.0,5.0,Finished,5.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,1,VER,Max Verstappen,Red Bull,4.0,4.0,1.0,4,Finished,12.0,39.956,39.956,max_verstappen,red_bull,False,1.0,,,,17.0,0.0,Finished,4.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,23,ALB,Alexander Albon,Williams,5.0,5.0,7.0,5,Finished,10.0,48.067,48.067,albon,williams,False,7.0,,,,11.0,0.0,Finished,8.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,12,ANT,Andrea Kimi Antonelli,Mercedes,6.0,6.0,3.0,6,Finished,8.0,55.502,55.502,antonelli,mercedes,False,3.0,,,,7.0,2.0,Finished,1.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,16,LEC,Charles Leclerc,Ferrari,7.0,7.0,8.0,7,Finished,6.0,57.036,57.036,leclerc,ferrari,False,8.0,,,,20.0,0.0,Retired,6.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,44,HAM,Lewis Hamilton,Ferrari,8.0,8.0,12.0,8,Finished,4.0,60.186,60.186,hamilton,ferrari,False,12.0,,,,3.0,6.0,Finished,7.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,55,SAI,Carlos Sainz,Williams,9.0,9.0,6.0,9,Finished,2.0,60.577,60.577,sainz,williams,False,6.0,,,,19.0,0.0,Retired,15.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,22,TSU,Yuki Tsunoda,Red Bull,10.0,10.0,10.0,10,Finished,1.0,74.434,74.434,tsunoda,red_bull,False,10.0,,,,6.0,3.0,Finished,20.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,6,HAD,Isack Hadjar,RB F1 Team,11.0,11.0,11.0,11,Finished,0.0,74.602,74.602,hadjar,rb,False,11.0,,,,10.0,0.0,Finished,9.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,31,OCO,Esteban Ocon,Haas F1 Team,12.0,12.0,9.0,12,Finished,0.0,82.006,82.006,ocon,haas,False,9.0,,,,12.0,0.0,Finished,12.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,10,GAS,Pierre Gasly,Alpine F1 Team,13.0,13.0,20.0,13,Finished,0.0,90.445,90.445,gasly,alpine,False,18.0,,,,8.0,1.0,Finished,13.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,27,HUL,Nico Hülkenberg,Sauber,14.0,14.0,16.0,14,Lapped,0.0,1.155,1.155,hulkenberg,sauber,False,16.0,,,,9.0,0.0,Finished,11.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,14,ALO,Fernando Alonso,Aston Martin,15.0,15.0,17.0,15,Lapped,0.0,20.979,20.979,alonso,aston_martin,False,17.0,,,,18.0,0.0,Retired,10.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,18,STR,Lance Stroll,Aston Martin,16.0,16.0,18.0,16,Lapped,0.0,25.162,25.162,stroll,aston_martin,False,19.0,,,,5.0,4.0,Finished,16.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,30,LAW,Liam Lawson,RB F1 Team,17.0,17.0,15.0,R,Retired,0.0,,,lawson,rb,True,15.0,,,,13.0,0.0,Finished,14.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,5,BOR,Gabriel Bortoleto,Sauber,18.0,18.0,13.0,R,Retired,0.0,,,bortoleto,sauber,True,13.0,,,,15.0,0.0,Finished,18.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,87,BEA,Oliver Bearman,Haas F1 Team,19.0,19.0,19.0,R,Retired,0.0,,,bearman,haas,True,20.0,,,,14.0,0.0,Finished,19.0
+2025,2025,6,6,Miami Grand Prix,sprint_qualifying,7,DOO,Jack Doohan,Alpine F1 Team,20.0,20.0,14.0,R,Retired,0.0,,,doohan,alpine,True,14.0,,,,16.0,0.0,Finished,17.0
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,1.0,1.0,2.0,1,Finished,25.0,5493.199,5493.199,max_verstappen,red_bull,False,2.0,75.175,75.394,74.704,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,4,NOR,Lando Norris,McLaren,2.0,2.0,4.0,2,Finished,18.0,6.109,6.109,norris,mclaren,False,4.0,75.894,75.261,74.962,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,3.0,3.0,1.0,3,Finished,15.0,12.956,12.956,piastri,mclaren,False,1.0,75.5,75.214,74.67,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,4.0,4.0,12.0,4,Finished,12.0,14.356,14.356,hamilton,ferrari,False,12.0,76.163,75.765,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,23,ALB,Alexander Albon,Williams,5.0,5.0,7.0,5,Finished,10.0,17.945,17.945,albon,williams,False,7.0,76.123,75.521,75.473,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,6.0,6.0,11.0,6,Finished,8.0,20.774,20.774,leclerc,ferrari,False,11.0,76.108,75.604,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,63,RUS,George Russell,Mercedes,7.0,7.0,3.0,7,Finished,6.0,22.034,22.034,russell,mercedes,False,3.0,75.852,75.334,74.807,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,8.0,8.0,6.0,8,Finished,4.0,22.898,22.898,sainz,williams,False,6.0,75.987,75.198,75.432,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,9.0,9.0,9.0,9,Finished,2.0,23.586,23.586,hadjar,rb,False,9.0,76.253,75.51,75.746,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,10.0,10.0,20.0,10,Finished,1.0,26.446,26.446,tsunoda,red_bull,False,20.0,,,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,11.0,11.0,5.0,11,Finished,0.0,27.25,27.25,alonso,aston_martin,False,5.0,75.695,75.442,75.431,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,12.0,12.0,17.0,12,Finished,0.0,30.296,30.296,hulkenberg,sauber,False,17.0,76.518,,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,13.0,13.0,10.0,13,Finished,0.0,31.424,31.424,gasly,alpine,False,10.0,75.937,75.505,75.787,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,14.0,14.0,15.0,14,Finished,0.0,32.511,32.511,lawson,rb,False,16.0,76.379,,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,15.0,15.0,8.0,15,Finished,0.0,32.993,32.993,stroll,aston_martin,False,8.0,75.817,75.497,75.581,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,16.0,16.0,16.0,16,Finished,0.0,33.411,33.411,colapinto,alpine,False,15.0,76.256,,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,17.0,17.0,19.0,17,Finished,0.0,33.808,33.808,bearman,haas,False,16.0,76.918,,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,18.0,18.0,14.0,18,Finished,0.0,38.572,38.572,bortoleto,sauber,False,14.0,76.34,76.26,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,19.0,19.0,13.0,R,Retired,0.0,,,antonelli,mercedes,True,13.0,75.943,75.772,,,,,
+2025,2025,7,7,Emilia Romagna Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,20.0,20.0,18.0,R,Retired,0.0,,,ocon,haas,True,18.0,76.613,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,4,NOR,Lando Norris,McLaren,1.0,1.0,1.0,1,Finished,25.0,6033.843,6033.843,norris,mclaren,False,1.0,71.285,70.57,69.954,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,2.0,2.0,2.0,2,Finished,18.0,3.1310000000000002,3.1310000000000002,leclerc,ferrari,False,2.0,71.229,70.581,70.063,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,3.0,3.0,3.0,3,Finished,15.0,3.658,3.658,piastri,mclaren,False,3.0,71.308,70.858,70.129,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,4.0,4.0,4.0,4,Finished,12.0,20.572,20.572,max_verstappen,red_bull,False,5.0,71.431,70.875,70.669,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,5.0,5.0,7.0,5,Finished,10.0,51.387,51.387,hamilton,ferrari,False,4.0,71.575,70.883,70.382,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,6.0,6.0,5.0,6,Lapped,8.0,65.082,65.082,hadjar,rb,False,6.0,71.811,71.04,70.923,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,7.0,7.0,8.0,7,Lapped,6.0,66.029,66.029,ocon,haas,False,8.0,71.839,71.262,70.942,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,8.0,8.0,9.0,8,Lapped,4.0,66.746,66.746,lawson,rb,False,9.0,71.818,71.25,71.129,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,23,ALB,Alexander Albon,Williams,9.0,9.0,10.0,9,Lapped,2.0,11.869,11.869,albon,williams,False,10.0,71.629,70.732,71.213,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,10.0,10.0,11.0,10,Lapped,1.0,15.232,15.232,sainz,williams,False,11.0,71.707,71.362,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,63,RUS,George Russell,Mercedes,11.0,11.0,14.0,11,Lapped,0.0,33.844,33.844,russell,mercedes,False,14.0,71.507,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,12.0,12.0,20.0,12,Lapped,0.0,54.693,54.693,bearman,haas,False,17.0,71.979,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,13.0,13.0,18.0,13,Lapped,0.0,57.114,57.114,colapinto,alpine,False,20.0,72.597,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,14.0,14.0,16.0,14,Lapped,0.0,68.424,68.424,bortoleto,sauber,False,16.0,71.902,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,15.0,15.0,19.0,15,Lapped,0.0,70.395,70.395,stroll,aston_martin,False,19.0,72.563,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,16.0,16.0,13.0,16,Lapped,0.0,71.544,71.544,hulkenberg,sauber,False,13.0,71.871,71.596,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,17.0,17.0,12.0,17,Lapped,0.0,71.849,71.849,tsunoda,red_bull,False,12.0,71.8,71.415,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,18.0,18.0,15.0,18,Lapped,0.0,8.409,8.409,antonelli,mercedes,False,15.0,71.88,,,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,19.0,19.0,6.0,R,Retired,0.0,,,alonso,aston_martin,True,7.0,71.674,71.182,70.924,,,,
+2025,2025,8,8,Monaco Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,20.0,20.0,17.0,R,Retired,0.0,,,gasly,alpine,True,18.0,71.994,,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,1.0,1.0,1.0,1,Finished,25.0,5577.375,5577.375,piastri,mclaren,False,1.0,72.551,71.998,71.546,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,4,NOR,Lando Norris,McLaren,2.0,2.0,2.0,2,Finished,18.0,2.471,2.471,norris,mclaren,False,2.0,72.799,72.056,71.755,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,7.0,3,Finished,15.0,10.455,10.455,leclerc,ferrari,False,7.0,73.014,72.495,72.131,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,63,RUS,George Russell,Mercedes,4.0,4.0,4.0,4,Finished,12.0,11.359,11.359,russell,mercedes,False,4.0,72.806,72.407,71.848,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,5.0,5.0,15.0,5,Finished,10.0,13.648,13.648,hulkenberg,sauber,False,16.0,73.19,,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,6.0,6.0,5.0,6,Finished,8.0,15.508,15.508,hamilton,ferrari,False,5.0,73.058,72.447,72.045,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,7.0,7.0,9.0,7,Finished,6.0,16.022,16.022,hadjar,rb,False,9.0,73.139,72.461,72.252,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,8.0,8.0,8.0,8,Finished,4.0,17.882,17.882,gasly,alpine,False,8.0,73.081,72.611,72.199,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,9.0,9.0,10.0,9,Finished,2.0,21.564,21.564,alonso,aston_martin,False,10.0,73.102,72.523,72.284,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,10.0,10.0,3.0,10,Finished,1.0,21.826,21.826,max_verstappen,red_bull,False,3.0,72.798,72.358,71.848,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,11.0,11.0,13.0,11,Finished,0.0,25.532,25.532,lawson,rb,False,13.0,73.039,72.763,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,12.0,12.0,12.0,12,Finished,0.0,25.996,25.996,bortoleto,sauber,False,12.0,73.045,72.756,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,13.0,13.0,19.0,13,Finished,0.0,28.822,28.822,tsunoda,red_bull,False,20.0,73.385,,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,14.0,14.0,17.0,14,Finished,0.0,29.309,29.309,sainz,williams,False,18.0,73.203,,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,15.0,15.0,18.0,15,Finished,0.0,31.381,31.381,colapinto,alpine,False,19.0,73.334,,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,16.0,16.0,16.0,16,Finished,0.0,32.197,32.197,ocon,haas,False,17.0,73.201,,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,17.0,17.0,14.0,17,Finished,0.0,37.065,37.065,bearman,haas,False,15.0,73.074,73.315,,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,18.0,18.0,6.0,R,Retired,0.0,,,antonelli,mercedes,True,6.0,72.815,72.585,72.111,,,,
+2025,2025,9,9,Spanish Grand Prix,conventional,23,ALB,Alexander Albon,Williams,19.0,19.0,11.0,R,Retired,0.0,,,albon,williams,True,11.0,73.044,72.641,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,63,RUS,George Russell,Mercedes,1.0,1.0,1.0,1,Finished,25.0,5512.688,5512.688,russell,mercedes,False,1.0,72.075,71.57,70.899,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,2.0,2.0,2.0,2,Finished,18.0,0.228,0.228,max_verstappen,red_bull,False,2.0,72.054,71.638,71.059,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,3.0,3.0,4.0,3,Finished,15.0,1.014,1.014,antonelli,mercedes,False,4.0,72.279,71.974,71.391,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,4.0,4.0,3.0,4,Finished,12.0,2.109,2.109,piastri,mclaren,False,3.0,71.939,71.715,71.12,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,5.0,5.0,8.0,5,Finished,10.0,3.442,3.442,leclerc,ferrari,False,8.0,72.038,71.626,71.682,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,6.0,6.0,5.0,6,Finished,8.0,10.713,10.713,hamilton,ferrari,False,5.0,71.952,71.885,71.526,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,7.0,7.0,6.0,7,Finished,6.0,10.972,10.972,alonso,aston_martin,False,6.0,72.073,71.805,71.586,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,8.0,8.0,11.0,8,Finished,4.0,15.364,15.364,hulkenberg,sauber,False,13.0,72.323,72.183,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,9.0,9.0,14.0,9,Lapped,2.0,1.4729999999999999,1.4729999999999999,ocon,haas,False,15.0,72.378,72.634,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,10.0,10.0,16.0,10,Lapped,1.0,1.8860000000000001,1.8860000000000001,sainz,williams,False,17.0,72.398,,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,11.0,11.0,13.0,11,Lapped,0.0,3.717,3.717,bearman,haas,False,14.0,72.306,72.34,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,12.0,12.0,18.0,12,Lapped,0.0,5.456,5.456,tsunoda,red_bull,False,11.0,72.334,72.102,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,13.0,13.0,10.0,13,Lapped,0.0,7.018,7.018,colapinto,alpine,False,12.0,72.234,72.142,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,14.0,14.0,15.0,14,Lapped,0.0,7.879,7.879,bortoleto,sauber,False,16.0,72.385,,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,15.0,15.0,20.0,15,Lapped,0.0,7.95,7.95,gasly,alpine,False,20.0,72.667,,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,16.0,16.0,12.0,16,Lapped,0.0,8.737,8.737,hadjar,rb,False,9.0,72.211,72.003,71.867,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,17.0,17.0,17.0,17,Lapped,0.0,9.063,9.063,stroll,aston_martin,False,18.0,72.517,,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,4,NOR,Lando Norris,McLaren,18.0,18.0,7.0,18,Retired,0.0,,,norris,mclaren,True,7.0,71.826,71.599,71.625,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,19.0,19.0,19.0,R,Retired,0.0,,,lawson,rb,True,19.0,72.525,,,,,,
+2025,2025,10,10,Canadian Grand Prix,conventional,23,ALB,Alexander Albon,Williams,20.0,20.0,9.0,R,Retired,0.0,,,albon,williams,True,10.0,72.09,71.892,71.907,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,4,NOR,Lando Norris,McLaren,1.0,1.0,1.0,1,Finished,25.0,5027.693,5027.693,norris,mclaren,False,1.0,64.672,64.41,63.971,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,2.0,2.0,3.0,2,Finished,18.0,2.695,2.695,piastri,mclaren,False,3.0,64.966,64.556,64.554,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,2.0,3,Finished,15.0,19.82,19.82,leclerc,ferrari,False,2.0,65.197,64.734,64.492,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,4.0,4.0,4.0,4,Finished,12.0,29.02,29.02,hamilton,ferrari,False,4.0,65.115,64.896,64.582,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,63,RUS,George Russell,Mercedes,5.0,5.0,5.0,5,Finished,10.0,62.396,62.396,russell,mercedes,False,5.0,65.189,64.86,64.763,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,6.0,6.0,6.0,6,Finished,8.0,67.754,67.754,lawson,rb,False,6.0,65.017,65.041,64.926,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,7.0,7.0,11.0,7,Lapped,6.0,1.437,1.437,alonso,aston_martin,False,11.0,65.197,65.128,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,8.0,8.0,8.0,8,Lapped,4.0,1.952,1.952,bortoleto,sauber,False,8.0,65.123,64.846,65.132,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,9.0,9.0,20.0,9,Lapped,2.0,7.72,7.72,hulkenberg,sauber,False,20.0,65.606,,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,10.0,10.0,17.0,10,Lapped,1.0,9.986,9.986,ocon,haas,False,17.0,65.364,,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,11.0,11.0,15.0,11,Lapped,0.0,24.854,24.854,bearman,haas,False,15.0,65.218,65.312,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,12.0,12.0,13.0,12,Lapped,0.0,27.957,27.957,hadjar,rb,False,13.0,65.063,65.226,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,13.0,13.0,10.0,13,Lapped,0.0,33.055,33.055,gasly,alpine,False,10.0,65.054,64.846,65.649,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,14.0,14.0,16.0,14,Lapped,0.0,34.462,34.462,stroll,aston_martin,False,16.0,65.329,,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,15.0,15.0,14.0,15,Lapped,0.0,42.692,42.692,colapinto,alpine,False,14.0,65.278,65.288,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,16.0,16.0,18.0,16,Lapped,0.0,2.979,2.979,tsunoda,red_bull,False,18.0,65.369,,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,23,ALB,Alexander Albon,Williams,17.0,17.0,12.0,R,Retired,0.0,,,albon,williams,True,12.0,65.143,65.205,,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,18.0,18.0,7.0,R,Retired,0.0,,,max_verstappen,red_bull,True,7.0,65.106,64.836,64.929,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,19.0,19.0,9.0,R,Retired,0.0,,,antonelli,mercedes,True,9.0,65.178,65.052,65.276,,,,
+2025,2025,11,11,Austrian Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,20.0,20.0,19.0,W,Did not start,0.0,,,sainz,williams,True,19.0,65.582,,,,,,
+2025,2025,12,12,British Grand Prix,conventional,4,NOR,Lando Norris,McLaren,1.0,1.0,3.0,1,Finished,25.0,5835.735,5835.735,norris,mclaren,False,3.0,86.123,85.231,85.01,,,,
+2025,2025,12,12,British Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,2.0,2.0,2.0,2,Finished,18.0,6.812,6.812,piastri,mclaren,False,2.0,85.963,85.316,84.995,,,,
+2025,2025,12,12,British Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,3.0,3.0,19.0,3,Finished,15.0,34.742,34.742,hulkenberg,sauber,False,19.0,86.574,,,,,,
+2025,2025,12,12,British Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,4.0,4.0,5.0,4,Finished,12.0,39.812,39.812,hamilton,ferrari,False,5.0,86.296,85.084,85.095,,,,
+2025,2025,12,12,British Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,5.0,5.0,1.0,5,Finished,10.0,56.781,56.781,max_verstappen,red_bull,False,1.0,85.886,85.316,84.892,,,,
+2025,2025,12,12,British Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,6.0,6.0,8.0,6,Finished,8.0,59.857,59.857,gasly,alpine,False,10.0,86.328,85.711,85.785,,,,
+2025,2025,12,12,British Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,7.0,7.0,17.0,7,Finished,6.0,60.603,60.603,stroll,aston_martin,False,18.0,86.504,,,,,,
+2025,2025,12,12,British Grand Prix,conventional,23,ALB,Alexander Albon,Williams,8.0,8.0,13.0,8,Finished,4.0,64.135,64.135,albon,williams,False,14.0,86.093,85.889,,,,,
+2025,2025,12,12,British Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,9.0,9.0,7.0,9,Finished,2.0,65.858,65.858,alonso,aston_martin,False,9.0,86.108,85.593,85.621,,,,
+2025,2025,12,12,British Grand Prix,conventional,63,RUS,George Russell,Mercedes,10.0,10.0,4.0,10,Finished,1.0,70.674,70.674,russell,mercedes,False,4.0,86.236,85.637,85.029,,,,
+2025,2025,12,12,British Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,11.0,11.0,18.0,11,Finished,0.0,72.095,72.095,bearman,haas,False,8.0,86.005,85.534,85.471,,,,
+2025,2025,12,12,British Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,12.0,12.0,9.0,12,Finished,0.0,76.592,76.592,sainz,williams,False,11.0,86.175,85.746,,,,,
+2025,2025,12,12,British Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,13.0,13.0,14.0,13,Finished,0.0,77.301,77.301,ocon,haas,False,15.0,86.136,85.95,,,,,
+2025,2025,12,12,British Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,14.0,14.0,6.0,14,Finished,0.0,84.477,84.477,leclerc,ferrari,False,6.0,86.186,85.133,85.121,,,,
+2025,2025,12,12,British Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,15.0,15.0,11.0,15,Lapped,0.0,32.25,32.25,tsunoda,red_bull,False,12.0,86.275,85.826,,,,,
+2025,2025,12,12,British Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,16.0,16.0,10.0,R,Retired,0.0,,,antonelli,mercedes,True,7.0,86.265,85.62,85.374,,,,
+2025,2025,12,12,British Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,17.0,17.0,12.0,R,Retired,0.0,,,hadjar,rb,True,13.0,86.177,85.864,,,,,
+2025,2025,12,12,British Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,18.0,18.0,16.0,R,Retired,0.0,,,bortoleto,sauber,True,17.0,86.446,,,,,,
+2025,2025,12,12,British Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,19.0,19.0,15.0,R,Retired,0.0,,,lawson,rb,True,16.0,86.44,,,,,,
+2025,2025,12,12,British Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,20.0,20.0,20.0,W,Did not start,0.0,,,colapinto,alpine,True,20.0,87.06,,,,,,
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,81,PIA,Oscar Piastri,McLaren,1.0,1.0,2.0,1,Finished,25.0,5122.601,5122.601,piastri,mclaren,False,2.0,101.201,100.626,100.647,2.0,7.0,Finished,1.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,4,NOR,Lando Norris,McLaren,2.0,2.0,1.0,2,Finished,18.0,3.415,3.415,norris,mclaren,False,1.0,101.01,100.715,100.562,3.0,6.0,Finished,3.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,3.0,3,Finished,15.0,20.185,20.185,leclerc,ferrari,False,3.0,101.635,101.084,100.9,4.0,5.0,Finished,4.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,1,VER,Max Verstappen,Red Bull,4.0,4.0,4.0,4,Finished,12.0,21.731,21.731,max_verstappen,red_bull,False,4.0,101.334,100.951,100.903,1.0,8.0,Finished,2.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,63,RUS,George Russell,Mercedes,5.0,5.0,6.0,5,Finished,10.0,34.863,34.863,russell,mercedes,False,6.0,101.784,101.254,101.26,12.0,0.0,Finished,13.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,23,ALB,Alexander Albon,Williams,6.0,6.0,5.0,6,Finished,8.0,39.926,39.926,albon,williams,False,5.0,101.772,101.505,101.201,16.0,0.0,Finished,16.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,44,HAM,Lewis Hamilton,Ferrari,7.0,7.0,18.0,7,Finished,6.0,40.679,40.679,hamilton,ferrari,False,16.0,101.939,,,15.0,0.0,Finished,18.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,30,LAW,Liam Lawson,RB F1 Team,8.0,8.0,9.0,8,Finished,4.0,52.033,52.033,lawson,rb,False,9.0,101.748,101.297,101.328,10.0,0.0,Finished,11.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,5,BOR,Gabriel Bortoleto,Sauber,9.0,9.0,10.0,9,Finished,2.0,56.434,56.434,bortoleto,sauber,False,10.0,101.908,101.336,102.387,9.0,0.0,Finished,10.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,10,GAS,Pierre Gasly,Alpine F1 Team,10.0,10.0,13.0,10,Finished,1.0,72.714,72.714,gasly,alpine,False,13.0,101.8,101.633,,20.0,0.0,Retired,8.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,87,BEA,Oliver Bearman,Haas F1 Team,11.0,11.0,12.0,11,Finished,0.0,73.145,73.145,bearman,haas,False,12.0,101.617,101.617,,7.0,2.0,Finished,7.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,27,HUL,Nico Hülkenberg,Sauber,12.0,12.0,14.0,12,Finished,0.0,73.628,73.628,hulkenberg,sauber,False,14.0,101.844,101.707,,18.0,0.0,Finished,17.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,22,TSU,Yuki Tsunoda,Red Bull,13.0,13.0,7.0,13,Finished,0.0,75.395,75.395,tsunoda,red_bull,False,7.0,101.84,101.245,101.284,11.0,0.0,Finished,12.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,18,STR,Lance Stroll,Aston Martin,14.0,14.0,16.0,14,Finished,0.0,79.831,79.831,stroll,aston_martin,False,20.0,102.502,,,13.0,0.0,Finished,15.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,31,OCO,Esteban Ocon,Haas F1 Team,15.0,15.0,11.0,15,Finished,0.0,86.063,86.063,ocon,haas,False,11.0,101.884,101.525,,5.0,4.0,Finished,5.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,12,ANT,Andrea Kimi Antonelli,Mercedes,16.0,16.0,19.0,16,Finished,0.0,86.721,86.721,antonelli,mercedes,False,18.0,102.139,,,17.0,0.0,Finished,19.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,14,ALO,Fernando Alonso,Aston Martin,17.0,17.0,20.0,17,Finished,0.0,87.924,87.924,alonso,aston_martin,False,19.0,102.385,,,14.0,0.0,Finished,14.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,55,SAI,Carlos Sainz,Williams,18.0,18.0,17.0,18,Finished,0.0,92.024,92.024,sainz,williams,False,15.0,101.691,101.758,,6.0,3.0,Finished,6.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,43,COL,Franco Colapinto,Alpine F1 Team,19.0,19.0,15.0,19,Finished,0.0,95.25,95.25,colapinto,alpine,False,17.0,102.022,,,19.0,0.0,Finished,20.0
+2025,2025,13,13,Belgian Grand Prix,sprint_qualifying,6,HAD,Isack Hadjar,RB F1 Team,20.0,20.0,8.0,20,Lapped,0.0,12.942,12.942,hadjar,rb,False,8.0,101.572,101.281,101.31,8.0,1.0,Finished,9.0
+2025,2025,14,14,Hungarian Grand Prix,conventional,4,NOR,Lando Norris,McLaren,1.0,1.0,3.0,1,Finished,25.0,5721.231,5721.231,norris,mclaren,False,3.0,75.523,74.89,75.413,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,2.0,2.0,2.0,2,Finished,18.0,0.698,0.698,piastri,mclaren,False,2.0,75.211,74.941,75.398,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,63,RUS,George Russell,Mercedes,3.0,3.0,4.0,3,Finished,15.0,21.916,21.916,russell,mercedes,False,4.0,75.627,75.201,75.425,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,1.0,4,Finished,12.0,42.56,42.56,leclerc,ferrari,False,1.0,75.582,75.455,75.372,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,5.0,5.0,5.0,5,Finished,10.0,59.04,59.04,alonso,aston_martin,False,5.0,75.281,75.395,75.481,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,6.0,6.0,7.0,6,Finished,8.0,66.169,66.169,bortoleto,sauber,False,7.0,75.586,75.687,75.725,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,7.0,7.0,6.0,7,Finished,6.0,68.174,68.174,stroll,aston_martin,False,6.0,75.673,75.129,75.498,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,8.0,8.0,9.0,8,Finished,4.0,69.451,69.451,lawson,rb,False,9.0,75.849,75.63,75.821,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,9.0,9.0,8.0,9,Finished,2.0,72.645,72.645,max_verstappen,red_bull,False,8.0,75.736,75.547,75.728,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,10.0,10.0,15.0,10,Lapped,1.0,7.649,7.649,antonelli,mercedes,False,15.0,75.782,76.386,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,11.0,11.0,10.0,11,Lapped,0.0,8.5,8.5,hadjar,rb,False,10.0,75.516,75.469,75.915,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,12.0,12.0,12.0,12,Lapped,0.0,9.861,9.861,hamilton,ferrari,False,12.0,75.733,75.702,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,13.0,13.0,18.0,13,Lapped,0.0,31.268,31.268,hulkenberg,sauber,False,19.0,76.081,,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,14.0,14.0,13.0,14,Lapped,0.0,33.326,33.326,sainz,williams,False,13.0,75.652,75.781,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,23,ALB,Alexander Albon,Williams,15.0,15.0,19.0,15,Lapped,0.0,38.111,38.111,albon,williams,False,20.0,76.223,,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,16.0,16.0,17.0,16,Lapped,0.0,45.258,45.258,ocon,haas,False,18.0,76.023,,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,17.0,17.0,20.0,17,Lapped,0.0,46.943,46.943,tsunoda,red_bull,False,16.0,75.899,,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,18.0,18.0,14.0,18,Lapped,0.0,47.37,47.37,colapinto,alpine,False,14.0,75.875,76.159,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,19.0,19.0,16.0,19,Lapped,0.0,56.344,56.344,gasly,alpine,False,17.0,75.966,,,,,,
+2025,2025,14,14,Hungarian Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,20.0,20.0,11.0,R,Retired,0.0,,,bearman,haas,True,11.0,75.75,75.694,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,1.0,1.0,1.0,1,Finished,25.0,5909.849,5909.849,piastri,mclaren,False,1.0,69.338,68.964,68.662,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,2.0,2.0,3.0,2,Finished,18.0,1.271,1.271,max_verstappen,red_bull,False,3.0,69.696,69.122,68.925,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,3.0,3.0,4.0,3,Finished,15.0,3.233,3.233,hadjar,rb,False,4.0,69.966,69.439,69.208,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,63,RUS,George Russell,Mercedes,4.0,4.0,5.0,4,Finished,12.0,5.654,5.654,russell,mercedes,False,5.0,69.676,69.313,69.255,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,23,ALB,Alexander Albon,Williams,5.0,5.0,15.0,5,Finished,10.0,6.327,6.327,albon,williams,False,15.0,69.792,69.652,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,6.0,6.0,20.0,6,Finished,8.0,9.044,9.044,bearman,haas,False,19.0,70.262,,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,7.0,7.0,19.0,7,Finished,6.0,9.497,9.497,stroll,aston_martin,False,20.0,,,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,8.0,8.0,10.0,8,Finished,4.0,11.709,11.709,alonso,aston_martin,False,10.0,69.95,69.366,69.63,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,9.0,9.0,12.0,9,Finished,2.0,13.597,13.597,tsunoda,red_bull,False,12.0,69.954,69.622,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,10.0,10.0,18.0,10,Finished,1.0,14.063,14.063,ocon,haas,False,18.0,70.197,,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,11.0,11.0,16.0,11,Finished,0.0,14.511,14.511,colapinto,alpine,False,16.0,70.104,,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,12.0,12.0,8.0,12,Finished,0.0,17.063,17.063,lawson,rb,False,8.0,69.779,69.383,69.5,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,13.0,13.0,9.0,13,Finished,0.0,17.376,17.376,sainz,williams,False,9.0,69.98,69.472,69.505,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,14.0,14.0,17.0,14,Finished,0.0,19.725,19.725,hulkenberg,sauber,False,17.0,70.195,,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,15.0,15.0,13.0,15,Finished,0.0,21.565,21.565,bortoleto,sauber,False,13.0,70.037,69.622,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,16.0,16.0,11.0,16,Finished,0.0,22.029,22.029,antonelli,mercedes,False,11.0,69.845,69.493,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,17.0,17.0,14.0,17,Finished,0.0,23.629,23.629,gasly,alpine,False,14.0,69.894,69.637,,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,4,NOR,Lando Norris,McLaren,18.0,18.0,2.0,18,Retired,0.0,,,norris,mclaren,True,2.0,69.469,68.874,68.674,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,19.0,19.0,6.0,R,Retired,0.0,,,leclerc,ferrari,True,6.0,69.906,69.304,69.34,,,,
+2025,2025,15,15,Dutch Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,20.0,20.0,7.0,R,Retired,0.0,,,hamilton,ferrari,True,7.0,69.9,69.261,69.39,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,1.0,1.0,1.0,1,Finished,25.0,4404.325,4404.325,max_verstappen,red_bull,False,1.0,79.455,79.14,78.792,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,4,NOR,Lando Norris,McLaren,2.0,2.0,2.0,2,Finished,18.0,19.207,19.207,norris,mclaren,False,2.0,79.517,79.293,78.869,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,3.0,3.0,3.0,3,Finished,15.0,21.351,21.351,piastri,mclaren,False,3.0,79.711,79.286,78.982,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,4.0,4,Finished,12.0,25.624,25.624,leclerc,ferrari,False,4.0,79.689,79.31,79.007,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,63,RUS,George Russell,Mercedes,5.0,5.0,5.0,5,Finished,10.0,32.881,32.881,russell,mercedes,False,6.0,79.414,79.287,79.157,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,6.0,6.0,10.0,6,Finished,8.0,37.449,37.449,hamilton,ferrari,False,5.0,79.765,79.371,79.124,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,23,ALB,Alexander Albon,Williams,7.0,7.0,14.0,7,Finished,6.0,50.537,50.537,albon,williams,False,14.0,79.837,79.583,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,8.0,8.0,7.0,8,Finished,4.0,58.484,58.484,bortoleto,sauber,False,8.0,79.688,79.323,79.39,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,9.0,9.0,6.0,9,Finished,2.0,59.762,59.762,antonelli,mercedes,False,7.0,79.747,79.245,79.2,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,10.0,10.0,19.0,10,Finished,1.0,63.891,63.891,hadjar,rb,False,16.0,79.917,,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,11.0,11.0,13.0,11,Finished,0.0,64.469,64.469,sainz,williams,False,13.0,79.644,79.528,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,12.0,12.0,11.0,12,Finished,0.0,79.288,79.288,bearman,haas,False,11.0,79.688,79.446,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,13.0,13.0,9.0,13,Finished,0.0,80.701,80.701,tsunoda,red_bull,False,10.0,79.619,79.433,79.519,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,14.0,14.0,18.0,14,Finished,0.0,82.351,82.351,lawson,rb,False,20.0,80.279,,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,15.0,15.0,15.0,15,Lapped,0.0,2.135,2.135,ocon,haas,False,15.0,79.816,79.707,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,16.0,16.0,20.0,16,Lapped,0.0,5.837,5.837,gasly,alpine,False,19.0,80.103,,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,17.0,17.0,17.0,17,Lapped,0.0,7.448,7.448,colapinto,alpine,False,18.0,79.992,,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,18.0,18.0,16.0,18,Lapped,0.0,9.301,9.301,stroll,aston_martin,False,17.0,79.948,,,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,19.0,19.0,8.0,R,Retired,0.0,,,alonso,aston_martin,True,9.0,79.658,79.362,79.424,,,,
+2025,2025,16,16,Italian Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,20.0,20.0,12.0,W,Did not start,0.0,,,hulkenberg,sauber,True,12.0,79.777,79.498,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,1.0,1.0,1.0,1,Finished,25.0,5606.408,5606.408,max_verstappen,red_bull,False,1.0,101.331,101.255,101.117,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,63,RUS,George Russell,Mercedes,2.0,2.0,5.0,2,Finished,18.0,14.609,14.609,russell,mercedes,False,5.0,101.646,101.455,102.07,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,3.0,3.0,2.0,3,Finished,15.0,19.199,19.199,sainz,williams,False,2.0,102.635,101.675,101.595,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,4.0,4.0,4.0,4,Finished,12.0,21.76,21.76,antonelli,mercedes,False,4.0,102.247,101.464,101.717,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,5.0,5.0,3.0,5,Finished,10.0,33.29,33.29,lawson,rb,False,3.0,102.257,101.537,101.707,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,6.0,6.0,6.0,6,Finished,8.0,33.808,33.808,tsunoda,red_bull,False,6.0,102.347,101.788,102.143,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,4,NOR,Lando Norris,McLaren,7.0,7.0,7.0,7,Finished,6.0,34.227,34.227,norris,mclaren,False,7.0,101.322,101.396,102.239,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,8.0,8.0,12.0,8,Finished,4.0,36.31,36.31,hamilton,ferrari,False,12.0,101.821,102.183,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,9.0,9.0,10.0,9,Finished,2.0,36.774,36.774,leclerc,ferrari,False,10.0,101.458,101.519,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,10.0,10.0,8.0,10,Finished,1.0,38.982,38.982,hadjar,rb,False,8.0,101.656,101.647,102.372,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,11.0,11.0,13.0,11,Finished,0.0,67.606,67.606,bortoleto,sauber,False,13.0,102.511,102.277,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,12.0,12.0,15.0,12,Finished,0.0,68.262,68.262,bearman,haas,False,15.0,102.666,,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,23,ALB,Alexander Albon,Williams,13.0,13.0,19.0,13,Finished,0.0,72.87,72.87,albon,williams,False,19.0,103.778,,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,14.0,14.0,20.0,14,Finished,0.0,77.58,77.58,ocon,haas,False,20.0,,,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,15.0,15.0,11.0,15,Finished,0.0,78.707,78.707,alonso,aston_martin,False,11.0,102.211,101.857,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,16.0,16.0,17.0,16,Finished,0.0,80.237,80.237,hulkenberg,sauber,False,17.0,102.916,,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,17.0,17.0,14.0,17,Finished,0.0,96.392,96.392,stroll,aston_martin,False,14.0,102.101,103.061,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,18.0,18.0,18.0,18,Lapped,0.0,3.865,3.865,gasly,alpine,False,18.0,103.139,,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,19.0,19.0,16.0,19,Lapped,0.0,6.325,6.325,colapinto,alpine,False,16.0,102.779,,,,,,
+2025,2025,17,17,Azerbaijan Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,20.0,20.0,9.0,R,Retired,0.0,,,piastri,mclaren,True,9.0,101.839,101.414,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,63,RUS,George Russell,Mercedes,1.0,1.0,1.0,1,Finished,25.0,6022.367,6022.367,russell,mercedes,False,1.0,89.928,89.562,89.158,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,2.0,2.0,2.0,2,Finished,18.0,5.43,5.43,max_verstappen,red_bull,False,2.0,90.028,89.572,89.34,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,4,NOR,Lando Norris,McLaren,3.0,3.0,5.0,3,Finished,15.0,6.066,6.066,norris,mclaren,False,5.0,89.932,89.809,89.586,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,4.0,4.0,3.0,4,Finished,12.0,8.146,8.146,piastri,mclaren,False,3.0,90.313,89.813,89.524,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,5.0,5.0,4.0,5,Finished,10.0,33.681,33.681,antonelli,mercedes,False,4.0,90.036,89.649,89.537,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,6.0,6.0,7.0,6,Finished,8.0,45.996,45.996,leclerc,ferrari,False,7.0,90.37,89.914,89.784,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,7.0,7.0,10.0,7,Finished,6.0,80.667,80.667,alonso,aston_martin,False,10.0,90.745,90.054,89.955,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,8.0,8.0,6.0,8,Finished,4.0,85.251,85.251,hamilton,ferrari,False,6.0,89.765,89.936,89.688,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,9.0,9.0,9.0,9,Finished,2.0,93.527,93.527,bearman,haas,False,9.0,90.42,90.076,89.868,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,10.0,10.0,18.0,10,Lapped,1.0,10.754,10.754,sainz,williams,False,20.0,,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,11.0,11.0,8.0,11,Lapped,0.0,17.335,17.335,hadjar,rb,False,8.0,90.214,90.016,89.846,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,12.0,12.0,13.0,12,Lapped,0.0,19.269,19.269,tsunoda,red_bull,False,13.0,90.574,90.353,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,13.0,13.0,15.0,13,Lapped,0.0,24.49,24.49,stroll,aston_martin,False,15.0,90.949,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,23,ALB,Alexander Albon,Williams,14.0,14.0,20.0,14,Lapped,0.0,25.32,25.32,albon,williams,False,19.0,,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,15.0,15.0,12.0,15,Lapped,0.0,27.145,27.145,lawson,rb,False,12.0,90.681,90.32,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,16.0,16.0,16.0,16,Lapped,0.0,42.89,42.89,colapinto,alpine,False,16.0,90.982,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,17.0,17.0,14.0,17,Lapped,0.0,46.753,46.753,bortoleto,sauber,False,14.0,90.82,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,18.0,18.0,17.0,18,Lapped,0.0,47.133,47.133,ocon,haas,False,17.0,90.989,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,19.0,19.0,19.0,19,Lapped,0.0,47.461,47.461,gasly,alpine,False,18.0,91.261,,,,,,
+2025,2025,18,18,Singapore Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,20.0,20.0,11.0,20,Lapped,0.0,49.04,49.04,hulkenberg,sauber,False,11.0,90.715,90.141,,,,,
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,1,VER,Max Verstappen,Red Bull,1.0,1.0,1.0,1,Finished,25.0,5640.161,5640.161,max_verstappen,red_bull,False,1.0,93.207,92.701,92.51,1.0,8.0,Finished,1.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,4,NOR,Lando Norris,McLaren,2.0,2.0,2.0,2,Finished,18.0,7.959,7.959,norris,mclaren,False,2.0,93.843,92.876,92.801,18.0,0.0,Retired,2.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,3.0,3,Finished,15.0,15.373,15.373,leclerc,ferrari,False,3.0,93.525,92.869,92.807,5.0,4.0,Finished,10.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,44,HAM,Lewis Hamilton,Ferrari,4.0,4.0,5.0,4,Finished,12.0,28.536,28.536,hamilton,ferrari,False,5.0,93.685,92.914,92.912,4.0,5.0,Finished,8.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,81,PIA,Oscar Piastri,McLaren,5.0,5.0,6.0,5,Finished,10.0,29.678,29.678,piastri,mclaren,False,6.0,93.746,93.228,93.084,19.0,0.0,Retired,3.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,63,RUS,George Russell,Mercedes,6.0,6.0,4.0,6,Finished,8.0,33.456,33.456,russell,mercedes,False,4.0,93.311,93.058,92.826,2.0,7.0,Finished,5.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,22,TSU,Yuki Tsunoda,Red Bull,7.0,7.0,13.0,7,Finished,6.0,52.714,52.714,tsunoda,red_bull,False,13.0,93.935,93.466,,7.0,2.0,Finished,18.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,27,HUL,Nico Hülkenberg,Sauber,8.0,8.0,11.0,8,Finished,4.0,57.249,57.249,hulkenberg,sauber,False,11.0,93.551,93.334,,13.0,0.0,Finished,4.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,87,BEA,Oliver Bearman,Haas F1 Team,9.0,9.0,8.0,9,Finished,2.0,64.722,64.722,bearman,haas,False,8.0,93.921,93.238,93.139,15.0,0.0,Finished,16.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,14,ALO,Fernando Alonso,Aston Martin,10.0,10.0,10.0,10,Finished,1.0,70.001,70.001,alonso,aston_martin,False,10.0,93.741,93.237,93.16,20.0,0.0,Retired,6.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,30,LAW,Liam Lawson,RB F1 Team,11.0,11.0,12.0,11,Finished,0.0,73.209,73.209,lawson,rb,False,12.0,93.549,93.36,,9.0,0.0,Finished,15.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,18,STR,Lance Stroll,Aston Martin,12.0,12.0,19.0,12,Finished,0.0,74.778,74.778,stroll,aston_martin,False,18.0,94.54,,,17.0,0.0,Retired,14.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,12,ANT,Andrea Kimi Antonelli,Mercedes,13.0,13.0,7.0,13,Finished,0.0,75.746,75.746,antonelli,mercedes,False,7.0,93.501,93.044,93.114,8.0,1.0,Finished,11.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,23,ALB,Alexander Albon,Williams,14.0,14.0,18.0,14,Finished,0.0,80.0,80.0,albon,williams,False,19.0,94.69,,,6.0,3.0,Finished,9.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,31,OCO,Esteban Ocon,Haas F1 Team,15.0,15.0,17.0,15,Finished,0.0,83.043,83.043,ocon,haas,False,17.0,94.136,,,16.0,0.0,Retired,19.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,6,HAD,Isack Hadjar,RB F1 Team,16.0,16.0,20.0,16,Finished,0.0,92.807,92.807,hadjar,rb,False,20.0,,,,12.0,0.0,Finished,12.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,43,COL,Franco Colapinto,Alpine F1 Team,17.0,17.0,15.0,17,Lapped,0.0,2.307,2.307,colapinto,alpine,False,15.0,94.039,94.044,,14.0,0.0,Finished,17.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,5,BOR,Gabriel Bortoleto,Sauber,18.0,18.0,16.0,18,Lapped,0.0,3.557,3.557,bortoleto,sauber,False,16.0,94.125,,,11.0,0.0,Finished,20.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,10,GAS,Pierre Gasly,Alpine F1 Team,19.0,19.0,14.0,19,Lapped,0.0,6.155,6.155,gasly,alpine,False,14.0,93.599,93.651,,10.0,0.0,Finished,13.0
+2025,2025,19,19,United States Grand Prix,sprint_qualifying,55,SAI,Carlos Sainz,Williams,20.0,20.0,9.0,R,Retired,0.0,,,sainz,williams,True,9.0,93.739,93.124,93.15,3.0,6.0,Finished,7.0
+2025,2025,20,20,Mexico City Grand Prix,conventional,4,NOR,Lando Norris,McLaren,1.0,1.0,1.0,1,Finished,25.0,5878.574,5878.574,norris,mclaren,False,1.0,76.899,76.252,75.586,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,2.0,2.0,2.0,2,Finished,18.0,30.324,30.324,leclerc,ferrari,False,2.0,77.024,76.658,75.848,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,3.0,3.0,5.0,3,Finished,15.0,31.049,31.049,max_verstappen,red_bull,False,5.0,77.076,76.605,76.07,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,4.0,4.0,9.0,4,Finished,12.0,40.955,40.955,bearman,haas,False,10.0,77.04,76.787,76.46,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,5.0,5.0,7.0,5,Finished,10.0,42.065,42.065,piastri,mclaren,False,8.0,77.158,76.737,76.174,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,6.0,6.0,6.0,6,Finished,8.0,47.837,47.837,antonelli,mercedes,False,6.0,77.291,76.773,76.118,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,63,RUS,George Russell,Mercedes,7.0,7.0,4.0,7,Finished,6.0,50.287,50.287,russell,mercedes,False,4.0,76.895,76.537,76.034,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,8.0,8.0,3.0,8,Finished,4.0,56.446,56.446,hamilton,ferrari,False,3.0,76.736,76.458,75.938,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,9.0,9.0,11.0,9,Finished,2.0,75.464,75.464,ocon,haas,False,12.0,76.948,76.837,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,10.0,10.0,16.0,10,Finished,1.0,76.863,76.863,bortoleto,sauber,False,16.0,77.412,,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,11.0,11.0,10.0,11,Finished,0.0,79.048,79.048,tsunoda,red_bull,False,11.0,77.234,76.816,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,23,ALB,Alexander Albon,Williams,12.0,12.0,17.0,12,Lapped,0.0,2.45,2.45,albon,williams,False,17.0,77.49,,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,13.0,13.0,8.0,13,Lapped,0.0,6.656,6.656,hadjar,rb,False,9.0,76.733,76.804,76.252,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,14.0,14.0,19.0,14,Lapped,0.0,7.035,7.035,stroll,aston_martin,False,19.0,77.606,,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,15.0,15.0,18.0,15,Lapped,0.0,44.08,44.08,gasly,alpine,False,18.0,77.546,,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,16.0,16.0,20.0,16,Lapped,0.0,44.376,44.376,colapinto,alpine,False,20.0,77.67,,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,17.0,17.0,12.0,17,Retired,0.0,,,sainz,williams,True,7.0,77.171,76.607,76.172,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,18.0,18.0,14.0,R,Retired,0.0,,,alonso,aston_martin,True,14.0,77.232,77.103,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,19.0,19.0,13.0,R,Retired,0.0,,,hulkenberg,sauber,True,13.0,77.251,77.016,,,,,
+2025,2025,20,20,Mexico City Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,20.0,20.0,15.0,R,Retired,0.0,,,lawson,rb,True,15.0,76.961,78.072,,,,,
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,4,NOR,Lando Norris,McLaren,1.0,1.0,1.0,1,Finished,25.0,5521.596,5521.596,norris,mclaren,False,1.0,69.656,69.616,69.511,1.0,8.0,Finished,1.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,12,ANT,Andrea Kimi Antonelli,Mercedes,2.0,2.0,2.0,2,Finished,18.0,10.388,10.388,antonelli,mercedes,False,2.0,70.192,69.774,69.685,2.0,7.0,Finished,2.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,1,VER,Max Verstappen,Red Bull,3.0,3.0,19.0,3,Finished,15.0,10.75,10.75,max_verstappen,red_bull,False,16.0,70.403,,,4.0,5.0,Finished,6.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,63,RUS,George Russell,Mercedes,4.0,4.0,6.0,4,Finished,12.0,15.267,15.267,russell,mercedes,False,6.0,69.935,69.88,69.942,3.0,6.0,Finished,4.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,81,PIA,Oscar Piastri,McLaren,5.0,5.0,4.0,5,Finished,10.0,15.749,15.749,piastri,mclaren,False,4.0,69.928,69.835,69.886,19.0,0.0,Retired,3.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,87,BEA,Oliver Bearman,Haas F1 Team,6.0,6.0,8.0,6,Finished,8.0,29.63,29.63,bearman,haas,False,8.0,69.891,69.755,69.977,12.0,0.0,Finished,15.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,30,LAW,Liam Lawson,RB F1 Team,7.0,7.0,7.0,7,Finished,6.0,52.642,52.642,lawson,rb,False,7.0,70.108,69.95,69.962,16.0,0.0,Finished,17.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,6,HAD,Isack Hadjar,RB F1 Team,8.0,8.0,5.0,8,Finished,4.0,52.873,52.873,hadjar,rb,False,5.0,70.083,69.97,69.931,10.0,0.0,Finished,9.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,27,HUL,Nico Hülkenberg,Sauber,9.0,9.0,10.0,9,Finished,2.0,53.324,53.324,hulkenberg,sauber,False,10.0,70.337,69.985,70.039,15.0,0.0,Finished,10.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,10,GAS,Pierre Gasly,Alpine F1 Team,10.0,10.0,9.0,10,Finished,1.0,53.914,53.914,gasly,alpine,False,9.0,69.885,69.857,70.002,8.0,1.0,Finished,13.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,23,ALB,Alexander Albon,Williams,11.0,11.0,12.0,11,Finished,0.0,54.184,54.184,albon,williams,False,12.0,70.115,70.053,,17.0,0.0,Finished,12.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,31,OCO,Esteban Ocon,Haas F1 Team,12.0,12.0,20.0,12,Finished,0.0,54.696,54.696,ocon,haas,False,17.0,70.438,,,11.0,0.0,Finished,18.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,55,SAI,Carlos Sainz,Williams,13.0,13.0,15.0,13,Finished,0.0,55.42,55.42,sainz,williams,False,15.0,70.184,70.472,,14.0,0.0,Finished,20.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,14,ALO,Fernando Alonso,Aston Martin,14.0,14.0,11.0,14,Finished,0.0,55.766,55.766,alonso,aston_martin,False,11.0,70.181,70.001,,6.0,3.0,Finished,5.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,43,COL,Franco Colapinto,Alpine F1 Team,15.0,15.0,16.0,15,Finished,0.0,57.777,57.777,colapinto,alpine,False,18.0,70.632,,,20.0,0.0,Retired,16.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,18,STR,Lance Stroll,Aston Martin,16.0,16.0,14.0,16,Finished,0.0,58.247,58.247,stroll,aston_martin,False,14.0,70.041,70.161,,9.0,0.0,Finished,7.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,22,TSU,Yuki Tsunoda,Red Bull,17.0,17.0,17.0,17,Finished,0.0,69.176,69.176,tsunoda,red_bull,False,19.0,70.711,,,13.0,0.0,Finished,19.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,44,HAM,Lewis Hamilton,Ferrari,18.0,18.0,13.0,R,Retired,0.0,,,hamilton,ferrari,True,13.0,70.016,70.1,,7.0,2.0,Finished,11.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,16,LEC,Charles Leclerc,Ferrari,19.0,19.0,3.0,R,Retired,0.0,,,leclerc,ferrari,True,3.0,69.934,69.801,69.805,5.0,4.0,Finished,8.0
+2025,2025,21,21,São Paulo Grand Prix,sprint_qualifying,5,BOR,Gabriel Bortoleto,Sauber,20.0,20.0,18.0,R,Retired,0.0,,,bortoleto,sauber,True,,,,,18.0,0.0,Retired,14.0
+2025,2025,22,22,Las Vegas Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,1.0,1.0,2.0,1,Finished,25.0,4868.429,4868.429,max_verstappen,red_bull,False,2.0,113.458,111.593,108.257,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,63,RUS,George Russell,Mercedes,2.0,2.0,4.0,2,Finished,18.0,23.546,23.546,russell,mercedes,False,4.0,113.144,110.935,108.803,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,3.0,3.0,17.0,3,Finished,15.0,30.488,30.488,antonelli,mercedes,False,17.0,116.314,,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,9.0,4,Finished,12.0,30.678,30.678,leclerc,ferrari,False,9.0,114.814,111.952,109.872,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,5.0,5.0,3.0,5,Finished,10.0,34.924,34.924,sainz,williams,False,3.0,114.873,111.144,108.296,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,6.0,6.0,8.0,6,Finished,8.0,45.257,45.257,hadjar,rb,False,8.0,115.613,111.12,109.554,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,7.0,7.0,11.0,7,Finished,6.0,51.134,51.134,hulkenberg,sauber,False,11.0,114.555,112.781,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,8.0,8.0,19.0,8,Finished,4.0,59.369,59.369,hamilton,ferrari,False,20.0,117.115,,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,9.0,9.0,13.0,9,Finished,2.0,60.635,60.635,ocon,haas,False,13.0,114.635,112.987,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,10.0,10.0,14.0,10,Finished,1.0,70.549,70.549,bearman,haas,False,14.0,116.016,113.094,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,11.0,11.0,7.0,11,Finished,0.0,85.308,85.308,alonso,aston_martin,False,7.0,113.739,111.865,109.466,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,12.0,12.0,20.0,12,Finished,0.0,86.974,86.974,tsunoda,red_bull,False,19.0,116.798,,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,13.0,13.0,10.0,13,Finished,0.0,91.702,91.702,gasly,alpine,False,10.0,114.432,111.76,111.54,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,14.0,14.0,6.0,14,Lapped,0.0,3.291,3.291,lawson,rb,False,6.0,114.828,111.621,109.062,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,15.0,15.0,15.0,15,Lapped,0.0,10.459,10.459,colapinto,alpine,False,15.0,114.847,113.683,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,23,ALB,Alexander Albon,Williams,16.0,16.0,16.0,R,Retired,0.0,,,albon,williams,True,16.0,116.22,,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,17.0,17.0,18.0,R,Retired,0.0,,,bortoleto,sauber,True,18.0,116.674,,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,18.0,18.0,12.0,R,Retired,0.0,,,stroll,aston_martin,True,12.0,114.416,112.85,,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,4,NOR,Lando Norris,McLaren,19.0,19.0,1.0,D,Disqualified,0.0,,,norris,mclaren,True,1.0,115.473,111.379,107.934,,,,
+2025,2025,22,22,Las Vegas Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,20.0,20.0,5.0,D,Disqualified,0.0,,,piastri,mclaren,True,5.0,114.544,112.126,108.961,,,,
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,1,VER,Max Verstappen,Red Bull,1.0,1.0,3.0,1,Finished,25.0,5078.241,5078.241,max_verstappen,red_bull,False,3.0,80.472,79.985,79.651,4.0,5.0,Finished,6.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,81,PIA,Oscar Piastri,McLaren,2.0,2.0,1.0,2,Finished,18.0,7.995,7.995,piastri,mclaren,False,1.0,80.234,79.65,79.387,1.0,8.0,Finished,1.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,55,SAI,Carlos Sainz,Williams,3.0,3.0,7.0,3,Finished,15.0,22.665,22.665,sainz,williams,False,7.0,80.52,80.251,80.287,8.0,1.0,Finished,8.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,4,NOR,Lando Norris,McLaren,4.0,4.0,2.0,4,Finished,12.0,23.315,23.315,norris,mclaren,False,2.0,80.157,79.861,79.495,3.0,6.0,Finished,3.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,12,ANT,Andrea Kimi Antonelli,Mercedes,5.0,5.0,5.0,5,Finished,10.0,28.317,28.317,antonelli,mercedes,False,5.0,80.576,80.084,79.846,6.0,3.0,Finished,7.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,63,RUS,George Russell,Mercedes,6.0,6.0,4.0,6,Finished,8.0,48.599,48.599,russell,mercedes,False,4.0,80.074,80.186,79.662,2.0,7.0,Finished,2.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,14,ALO,Fernando Alonso,Aston Martin,7.0,7.0,8.0,7,Finished,6.0,54.045,54.045,alonso,aston_martin,False,8.0,80.598,80.219,80.418,7.0,2.0,Finished,4.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,16,LEC,Charles Leclerc,Ferrari,8.0,8.0,10.0,8,Finished,4.0,56.785,56.785,leclerc,ferrari,False,10.0,80.564,80.343,80.561,13.0,0.0,Finished,9.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,30,LAW,Liam Lawson,RB F1 Team,9.0,9.0,12.0,9,Finished,2.0,60.073,60.073,lawson,rb,False,12.0,80.539,80.433,,14.0,0.0,Finished,16.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,22,TSU,Yuki Tsunoda,Red Bull,10.0,10.0,15.0,10,Finished,1.0,61.77,61.77,tsunoda,red_bull,False,16.0,80.761,,,5.0,4.0,Finished,5.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,23,ALB,Alexander Albon,Williams,11.0,11.0,14.0,11,Finished,0.0,66.931,66.931,albon,williams,False,15.0,80.629,80.629,,10.0,0.0,Finished,10.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,44,HAM,Lewis Hamilton,Ferrari,12.0,12.0,17.0,12,Finished,0.0,77.73,77.73,hamilton,ferrari,False,18.0,80.907,,,17.0,0.0,Finished,18.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,5,BOR,Gabriel Bortoleto,Sauber,13.0,13.0,19.0,13,Finished,0.0,84.812,84.812,bortoleto,sauber,False,14.0,80.653,80.534,,11.0,0.0,Finished,13.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,43,COL,Franco Colapinto,Alpine F1 Team,14.0,14.0,20.0,14,Lapped,0.0,3.283,3.283,colapinto,alpine,False,20.0,81.137,,,20.0,0.0,Finished,20.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,31,OCO,Esteban Ocon,Haas F1 Team,15.0,15.0,16.0,15,Lapped,0.0,4.253,4.253,ocon,haas,False,17.0,80.864,,,15.0,0.0,Finished,15.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,10,GAS,Pierre Gasly,Alpine F1 Team,16.0,16.0,9.0,16,Lapped,0.0,4.941,4.941,gasly,alpine,False,9.0,80.681,80.324,80.477,18.0,0.0,Finished,19.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,18,STR,Lance Stroll,Aston Martin,17.0,17.0,18.0,17,Retired,0.0,,,stroll,aston_martin,True,19.0,81.058,,,19.0,0.0,Finished,17.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,6,HAD,Isack Hadjar,RB F1 Team,18.0,18.0,6.0,18,Retired,0.0,,,hadjar,rb,True,6.0,80.603,80.35,80.114,9.0,0.0,Finished,11.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,87,BEA,Oliver Bearman,Haas F1 Team,19.0,19.0,13.0,R,Retired,0.0,,,bearman,haas,True,13.0,80.548,80.438,,12.0,0.0,Finished,12.0
+2025,2025,23,23,Qatar Grand Prix,sprint_qualifying,27,HUL,Nico Hülkenberg,Sauber,20.0,20.0,11.0,R,Retired,0.0,,,hulkenberg,sauber,True,11.0,80.63,80.353,,16.0,0.0,Finished,14.0
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,1,VER,Max Verstappen,Red Bull,1.0,1.0,1.0,1,Finished,25.0,5167.469,5167.469,max_verstappen,red_bull,False,1.0,82.877,82.752,82.207,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,81,PIA,Oscar Piastri,McLaren,2.0,2.0,3.0,2,Finished,18.0,12.594,12.594,piastri,mclaren,False,3.0,82.605,83.021,82.437,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,4,NOR,Lando Norris,McLaren,3.0,3.0,2.0,3,Finished,15.0,16.572,16.572,norris,mclaren,False,2.0,83.178,82.804,82.408,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,5.0,4,Finished,12.0,23.279,23.279,leclerc,ferrari,False,5.0,83.163,82.948,82.73,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,63,RUS,George Russell,Mercedes,5.0,5.0,4.0,5,Finished,10.0,48.563,48.563,russell,mercedes,False,4.0,83.247,82.73,82.645,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,14,ALO,Fernando Alonso,Aston Martin,6.0,6.0,6.0,6,Finished,8.0,67.562,67.562,alonso,aston_martin,False,6.0,83.071,82.861,82.902,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,31,OCO,Esteban Ocon,Haas F1 Team,7.0,7.0,8.0,7,Finished,6.0,69.876,69.876,ocon,haas,False,8.0,83.334,83.023,82.913,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,44,HAM,Lewis Hamilton,Ferrari,8.0,8.0,16.0,8,Finished,4.0,72.67,72.67,hamilton,ferrari,False,16.0,83.394,,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,27,HUL,Nico Hülkenberg,Sauber,9.0,9.0,18.0,9,Finished,2.0,79.014,79.014,hulkenberg,sauber,False,18.0,83.45,,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,18,STR,Lance Stroll,Aston Martin,10.0,10.0,15.0,10,Finished,1.0,79.523,79.523,stroll,aston_martin,False,15.0,83.316,83.097,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,5,BOR,Gabriel Bortoleto,Sauber,11.0,11.0,7.0,11,Finished,0.0,81.043,81.043,bortoleto,sauber,False,7.0,83.374,82.874,82.904,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,87,BEA,Oliver Bearman,Haas F1 Team,12.0,12.0,11.0,12,Finished,0.0,81.166,81.166,bearman,haas,False,11.0,83.254,83.041,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,55,SAI,Carlos Sainz,Williams,13.0,13.0,12.0,13,Finished,0.0,82.158,82.158,sainz,williams,False,12.0,83.187,83.042,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,22,TSU,Yuki Tsunoda,Red Bull,14.0,14.0,10.0,14,Finished,0.0,83.794,83.794,tsunoda,red_bull,False,10.0,83.386,83.034,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,12,ANT,Andrea Kimi Antonelli,Mercedes,15.0,15.0,14.0,15,Finished,0.0,84.399,84.399,antonelli,mercedes,False,14.0,82.894,83.08,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,23,ALB,Alexander Albon,Williams,16.0,16.0,17.0,16,Finished,0.0,90.327,90.327,albon,williams,False,17.0,83.416,,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,6,HAD,Isack Hadjar,RB F1 Team,17.0,17.0,9.0,17,Lapped,0.0,1.327,1.327,hadjar,rb,False,9.0,83.373,82.997,83.072,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,30,LAW,Liam Lawson,RB F1 Team,18.0,18.0,13.0,18,Lapped,0.0,4.659,4.659,lawson,rb,False,13.0,83.265,83.077,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,10,GAS,Pierre Gasly,Alpine F1 Team,19.0,19.0,19.0,19,Lapped,0.0,11.908,11.908,gasly,alpine,False,19.0,83.468,,,,,,
+2025,2025,24,24,Abu Dhabi Grand Prix,conventional,43,COL,Franco Colapinto,Alpine F1 Team,20.0,20.0,20.0,20,Lapped,0.0,14.003,14.003,colapinto,alpine,False,20.0,83.89,,,,,,

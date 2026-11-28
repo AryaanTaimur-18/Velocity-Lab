@@ -1,0 +1,174 @@
+Season,Round,EventName,EventDate,Country,Location
+2018,1,Australian Grand Prix,2018-03-25,Australia,Melbourne
+2018,2,Bahrain Grand Prix,2018-04-08,Bahrain,Sakhir
+2018,3,Chinese Grand Prix,2018-04-15,China,Shanghai
+2018,4,Azerbaijan Grand Prix,2018-04-29,Azerbaijan,Baku
+2018,5,Spanish Grand Prix,2018-05-13,Spain,Barcelona
+2018,6,Monaco Grand Prix,2018-05-27,Monaco,Monte Carlo
+2018,7,Canadian Grand Prix,2018-06-10,Canada,Montréal
+2018,8,French Grand Prix,2018-06-24,France,Le Castellet
+2018,9,Austrian Grand Prix,2018-07-01,Austria,Spielberg
+2018,10,British Grand Prix,2018-07-08,Great Britain,Silverstone
+2018,11,German Grand Prix,2018-07-22,Germany,Hockenheim
+2018,12,Hungarian Grand Prix,2018-07-29,Hungary,Budapest
+2018,13,Belgian Grand Prix,2018-08-26,Belgium,Spa-Francorchamps
+2018,14,Italian Grand Prix,2018-09-02,Italy,Monza
+2018,15,Singapore Grand Prix,2018-09-16,Singapore,Singapore
+2018,16,Russian Grand Prix,2018-09-30,Russia,Sochi
+2018,17,Japanese Grand Prix,2018-10-07,Japan,Suzuka
+2018,18,United States Grand Prix,2018-10-21,United States,Austin
+2018,19,Mexican Grand Prix,2018-10-28,Mexico,Mexico City
+2018,20,Brazilian Grand Prix,2018-11-11,Brazil,São Paulo
+2018,21,Abu Dhabi Grand Prix,2018-11-25,United Arab Emirates,Yas Marina
+2019,1,Australian Grand Prix,2019-03-17,Australia,Melbourne
+2019,2,Bahrain Grand Prix,2019-03-31,Bahrain,Sakhir
+2019,3,Chinese Grand Prix,2019-04-14,China,Shanghai
+2019,4,Azerbaijan Grand Prix,2019-04-28,Azerbaijan,Baku
+2019,5,Spanish Grand Prix,2019-05-12,Spain,Barcelona
+2019,6,Monaco Grand Prix,2019-05-26,Monaco,Monte Carlo
+2019,7,Canadian Grand Prix,2019-06-09,Canada,Montréal
+2019,8,French Grand Prix,2019-06-23,France,Le Castellet
+2019,9,Austrian Grand Prix,2019-06-30,Austria,Spielberg
+2019,10,British Grand Prix,2019-07-14,Great Britain,Silverstone
+2019,11,German Grand Prix,2019-07-28,Germany,Hockenheim
+2019,12,Hungarian Grand Prix,2019-08-04,Hungary,Budapest
+2019,13,Belgian Grand Prix,2019-09-01,Belgium,Spa-Francorchamps
+2019,14,Italian Grand Prix,2019-09-08,Italy,Monza
+2019,15,Singapore Grand Prix,2019-09-22,Singapore,Singapore
+2019,16,Russian Grand Prix,2019-09-29,Russia,Sochi
+2019,17,Japanese Grand Prix,2019-10-13,Japan,Suzuka
+2019,18,Mexican Grand Prix,2019-10-27,Mexico,Mexico City
+2019,19,United States Grand Prix,2019-11-03,United States,Austin
+2019,20,Brazilian Grand Prix,2019-11-17,Brazil,São Paulo
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Abu Dhabi,Yas Island
+2020,1,Austrian Grand Prix,2020-07-05,Austria,Spielberg
+2020,2,Styrian Grand Prix,2020-07-12,Austria,Spielberg
+2020,3,Hungarian Grand Prix,2020-07-19,Hungary,Budapest
+2020,4,British Grand Prix,2020-08-02,Great Britain,Silverstone
+2020,5,70th Anniversary Grand Prix,2020-08-09,Great Britain,Silverstone
+2020,6,Spanish Grand Prix,2020-08-16,Spain,Barcelona
+2020,7,Belgian Grand Prix,2020-08-30,Belgium,Spa-Francorchamps
+2020,8,Italian Grand Prix,2020-09-06,Italy,Monza
+2020,9,Tuscan Grand Prix,2020-09-13,Italy,Mugello
+2020,10,Russian Grand Prix,2020-09-27,Russia,Sochi
+2020,11,Eifel Grand Prix,2020-10-11,Germany,Nürburgring
+2020,12,Portuguese Grand Prix,2020-10-25,Portugal,Portimão
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Italy,Imola
+2020,14,Turkish Grand Prix,2020-11-15,Turkey,Istanbul
+2020,15,Bahrain Grand Prix,2020-11-29,Bahrain,Sakhir
+2020,16,Sakhir Grand Prix,2020-12-06,Bahrain,Sakhir
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Abu Dhabi,Yas Island
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain,Sakhir
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Italy,Imola
+2021,3,Portuguese Grand Prix,2021-05-02,Portugal,Portimão
+2021,4,Spanish Grand Prix,2021-05-09,Spain,Barcelona
+2021,5,Monaco Grand Prix,2021-05-23,Monaco,Monte Carlo
+2021,6,Azerbaijan Grand Prix,2021-06-06,Azerbaijan,Baku
+2021,7,French Grand Prix,2021-06-20,France,Le Castellet
+2021,8,Styrian Grand Prix,2021-06-27,Austria,Spielberg
+2021,9,Austrian Grand Prix,2021-07-04,Austria,Spielberg
+2021,10,British Grand Prix,2021-07-18,Great Britain,Silverstone
+2021,11,Hungarian Grand Prix,2021-08-01,Hungary,Budapest
+2021,12,Belgian Grand Prix,2021-08-29,Belgium,Spa-Francorchamps
+2021,13,Dutch Grand Prix,2021-09-05,Netherlands,Zandvoort
+2021,14,Italian Grand Prix,2021-09-12,Italy,Monza
+2021,15,Russian Grand Prix,2021-09-26,Russia,Sochi
+2021,16,Turkish Grand Prix,2021-10-10,Turkey,Istanbul
+2021,17,United States Grand Prix,2021-10-24,United States,Austin
+2021,18,Mexico City Grand Prix,2021-11-07,Mexico,Mexico City
+2021,19,São Paulo Grand Prix,2021-11-14,Brazil,São Paulo
+2021,20,Qatar Grand Prix,2021-11-21,Qatar,Lusail
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Saudi Arabia,Jeddah
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Abu Dhabi,Yas Island
+2022,1,Bahrain Grand Prix,2022-03-20,Bahrain,Sakhir
+2022,2,Saudi Arabian Grand Prix,2022-03-27,Saudi Arabia,Jeddah
+2022,3,Australian Grand Prix,2022-04-10,Australia,Melbourne
+2022,4,Emilia Romagna Grand Prix,2022-04-24,Italy,Imola
+2022,5,Miami Grand Prix,2022-05-08,United States,Miami
+2022,6,Spanish Grand Prix,2022-05-22,Spain,Barcelona
+2022,7,Monaco Grand Prix,2022-05-29,Monaco,Monaco
+2022,8,Azerbaijan Grand Prix,2022-06-12,Azerbaijan,Baku
+2022,9,Canadian Grand Prix,2022-06-19,Canada,Montréal
+2022,10,British Grand Prix,2022-07-03,Great Britain,Silverstone
+2022,11,Austrian Grand Prix,2022-07-10,Austria,Spielberg
+2022,12,French Grand Prix,2022-07-24,France,Le Castellet
+2022,13,Hungarian Grand Prix,2022-07-31,Hungary,Budapest
+2022,14,Belgian Grand Prix,2022-08-28,Belgium,Spa-Francorchamps
+2022,15,Dutch Grand Prix,2022-09-04,Netherlands,Zandvoort
+2022,16,Italian Grand Prix,2022-09-11,Italy,Monza
+2022,17,Singapore Grand Prix,2022-10-02,Singapore,Marina Bay
+2022,18,Japanese Grand Prix,2022-10-09,Japan,Suzuka
+2022,19,United States Grand Prix,2022-10-23,United States,Austin
+2022,20,Mexico City Grand Prix,2022-10-30,Mexico,Mexico City
+2022,21,São Paulo Grand Prix,2022-11-13,Brazil,São Paulo
+2022,22,Abu Dhabi Grand Prix,2022-11-20,Abu Dhabi,Yas Island
+2023,1,Bahrain Grand Prix,2023-03-05,Bahrain,Sakhir
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Saudi Arabia,Jeddah
+2023,3,Australian Grand Prix,2023-04-02,Australia,Melbourne
+2023,4,Azerbaijan Grand Prix,2023-04-30,Azerbaijan,Baku
+2023,5,Miami Grand Prix,2023-05-07,United States,Miami
+2023,6,Monaco Grand Prix,2023-05-28,Monaco,Monaco
+2023,7,Spanish Grand Prix,2023-06-04,Spain,Barcelona
+2023,8,Canadian Grand Prix,2023-06-18,Canada,Montréal
+2023,9,Austrian Grand Prix,2023-07-02,Austria,Spielberg
+2023,10,British Grand Prix,2023-07-09,Great Britain,Silverstone
+2023,11,Hungarian Grand Prix,2023-07-23,Hungary,Budapest
+2023,12,Belgian Grand Prix,2023-07-30,Belgium,Spa-Francorchamps
+2023,13,Dutch Grand Prix,2023-08-27,Netherlands,Zandvoort
+2023,14,Italian Grand Prix,2023-09-03,Italy,Monza
+2023,15,Singapore Grand Prix,2023-09-17,Singapore,Marina Bay
+2023,16,Japanese Grand Prix,2023-09-24,Japan,Suzuka
+2023,17,Qatar Grand Prix,2023-10-08,Qatar,Lusail
+2023,18,United States Grand Prix,2023-10-22,United States,Austin
+2023,19,Mexico City Grand Prix,2023-10-29,Mexico,Mexico City
+2023,20,São Paulo Grand Prix,2023-11-05,Brazil,São Paulo
+2023,21,Las Vegas Grand Prix,2023-11-18,United States,Las Vegas
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Abu Dhabi,Yas Island
+2024,1,Bahrain Grand Prix,2024-03-02,Bahrain,Sakhir
+2024,2,Saudi Arabian Grand Prix,2024-03-09,Saudi Arabia,Jeddah
+2024,3,Australian Grand Prix,2024-03-24,Australia,Melbourne
+2024,4,Japanese Grand Prix,2024-04-07,Japan,Suzuka
+2024,5,Chinese Grand Prix,2024-04-21,China,Shanghai
+2024,6,Miami Grand Prix,2024-05-05,United States,Miami
+2024,7,Emilia Romagna Grand Prix,2024-05-19,Italy,Imola
+2024,8,Monaco Grand Prix,2024-05-26,Monaco,Monaco
+2024,9,Canadian Grand Prix,2024-06-09,Canada,Montréal
+2024,10,Spanish Grand Prix,2024-06-23,Spain,Barcelona
+2024,11,Austrian Grand Prix,2024-06-30,Austria,Spielberg
+2024,12,British Grand Prix,2024-07-07,United Kingdom,Silverstone
+2024,13,Hungarian Grand Prix,2024-07-21,Hungary,Budapest
+2024,14,Belgian Grand Prix,2024-07-28,Belgium,Spa-Francorchamps
+2024,15,Dutch Grand Prix,2024-08-25,Netherlands,Zandvoort
+2024,16,Italian Grand Prix,2024-09-01,Italy,Monza
+2024,17,Azerbaijan Grand Prix,2024-09-15,Azerbaijan,Baku
+2024,18,Singapore Grand Prix,2024-09-22,Singapore,Marina Bay
+2024,19,United States Grand Prix,2024-10-20,United States,Austin
+2024,20,Mexico City Grand Prix,2024-10-27,Mexico,Mexico City
+2024,21,São Paulo Grand Prix,2024-11-03,Brazil,São Paulo
+2024,22,Las Vegas Grand Prix,2024-11-23,United States,Las Vegas
+2024,23,Qatar Grand Prix,2024-12-01,Qatar,Lusail
+2024,24,Abu Dhabi Grand Prix,2024-12-08,United Arab Emirates,Yas Island
+2025,1,Australian Grand Prix,2025-03-16,Australia,Melbourne
+2025,2,Chinese Grand Prix,2025-03-23,China,Shanghai
+2025,3,Japanese Grand Prix,2025-04-06,Japan,Suzuka
+2025,4,Bahrain Grand Prix,2025-04-13,Bahrain,Sakhir
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Saudi Arabia,Jeddah
+2025,6,Miami Grand Prix,2025-05-04,United States,Miami Gardens
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Italy,Imola
+2025,8,Monaco Grand Prix,2025-05-25,Monaco,Monaco
+2025,9,Spanish Grand Prix,2025-06-01,Spain,Barcelona
+2025,10,Canadian Grand Prix,2025-06-15,Canada,Montréal
+2025,11,Austrian Grand Prix,2025-06-29,Austria,Spielberg
+2025,12,British Grand Prix,2025-07-06,United Kingdom,Silverstone
+2025,13,Belgian Grand Prix,2025-07-27,Belgium,Spa-Francorchamps
+2025,14,Hungarian Grand Prix,2025-08-03,Hungary,Budapest
+2025,15,Dutch Grand Prix,2025-08-31,Netherlands,Zandvoort
+2025,16,Italian Grand Prix,2025-09-07,Italy,Monza
+2025,17,Azerbaijan Grand Prix,2025-09-21,Azerbaijan,Baku
+2025,18,Singapore Grand Prix,2025-10-05,Singapore,Marina Bay
+2025,19,United States Grand Prix,2025-10-19,United States,Austin
+2025,20,Mexico City Grand Prix,2025-10-26,Mexico,Mexico City
+2025,21,São Paulo Grand Prix,2025-11-09,Brazil,São Paulo
+2025,22,Las Vegas Grand Prix,2025-11-22,United States,Las Vegas
+2025,23,Qatar Grand Prix,2025-11-30,Qatar,Lusail
+2025,24,Abu Dhabi Grand Prix,2025-12-07,United Arab Emirates,Yas Island

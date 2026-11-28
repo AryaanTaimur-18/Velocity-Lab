@@ -1,0 +1,1211 @@
+2026-11-15 18:51:44 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-1\test_configure_cache_creates_d0\f1_cache
+2026-11-15 18:51:44 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-1\test_configure_cache_existing_0\f1_cache
+2026-11-15 18:51:44 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 18:51:44 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-15 18:51:44 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 18:51:44 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 18:51:44 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 18:51:44 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 18:55:19 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 18:55:19 | INFO     | ============================================================
+2026-11-15 18:55:19 | INFO     | Running initial sample validation (3 Benchmark Events)
+2026-11-15 18:55:19 | INFO     | ============================================================
+2026-11-15 18:55:19 | INFO     | Collecting data for 2024 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 18:55:27 | DEBUG    | Race 2024 R1: 20 drivers, 10 DNFs
+2026-11-15 18:55:32 | DEBUG    | Qualifying 2024 R1: 20 drivers collected
+2026-11-15 18:55:32 | INFO     |   2024 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 18:55:32 | INFO     |   [PASS] 2024 R1 – Bahrain Grand Prix (20 drivers, 10 DNFs) ✓
+2026-11-15 18:55:32 | INFO     | Collecting data for 2024 R8 – Monaco Grand Prix (conventional)
+2026-11-15 18:55:37 | DEBUG    | Race 2024 R8: 20 drivers, 13 DNFs
+2026-11-15 18:55:42 | DEBUG    | Qualifying 2024 R8: 20 drivers collected
+2026-11-15 18:55:42 | INFO     |   2024 R8 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 18:55:42 | INFO     |   [PASS] 2024 R8 – Monaco Grand Prix (20 drivers, 13 DNFs) ✓
+2026-11-15 18:55:42 | INFO     | Collecting data for 2025 R1 – Australian Grand Prix (conventional)
+2026-11-15 18:55:46 | DEBUG    | Race 2025 R1: 20 drivers, 6 DNFs
+2026-11-15 18:55:49 | DEBUG    | Qualifying 2025 R1: 20 drivers collected
+2026-11-15 18:55:50 | INFO     |   2025 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 18:55:50 | INFO     |   [PASS] 2025 R1 – Australian Grand Prix (20 drivers, 6 DNFs) ✓
+2026-11-15 18:58:26 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-2\test_configure_cache_creates_d0\f1_cache
+2026-11-15 18:58:26 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-2\test_configure_cache_existing_0\f1_cache
+2026-11-15 18:58:26 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 18:58:26 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-15 18:58:26 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 18:58:26 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 18:58:26 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 18:58:26 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 18:58:40 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 18:58:40 | INFO     | ============================================================
+2026-11-15 18:58:40 | INFO     | Running initial sample validation (3 Benchmark Events)
+2026-11-15 18:58:40 | INFO     | ============================================================
+2026-11-15 18:58:40 | INFO     | Collecting data for 2024 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 18:58:47 | DEBUG    | Race 2024 R1: 20 drivers, 0 DNFs
+2026-11-15 18:58:51 | DEBUG    | Qualifying 2024 R1: 20 drivers collected
+2026-11-15 18:58:51 | INFO     |   2024 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 18:58:51 | INFO     |   [PASS] 2024 R1 – Bahrain Grand Prix (20 drivers, 0 DNFs) ✓
+2026-11-15 18:58:51 | INFO     | Collecting data for 2024 R8 – Monaco Grand Prix (conventional)
+2026-11-15 18:58:55 | DEBUG    | Race 2024 R8: 20 drivers, 4 DNFs
+2026-11-15 18:59:00 | DEBUG    | Qualifying 2024 R8: 20 drivers collected
+2026-11-15 18:59:00 | INFO     |   2024 R8 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 18:59:00 | INFO     |   [PASS] 2024 R8 – Monaco Grand Prix (20 drivers, 4 DNFs) ✓
+2026-11-15 18:59:00 | INFO     | Collecting data for 2025 R1 – Australian Grand Prix (conventional)
+2026-11-15 18:59:03 | DEBUG    | Race 2025 R1: 20 drivers, 6 DNFs
+2026-11-15 18:59:07 | DEBUG    | Qualifying 2025 R1: 20 drivers collected
+2026-11-15 18:59:07 | INFO     |   2025 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 18:59:07 | INFO     |   [PASS] 2025 R1 – Australian Grand Prix (20 drivers, 6 DNFs) ✓
+2026-11-15 18:59:25 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 18:59:25 | INFO     | Collecting data for 2024 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 18:59:29 | DEBUG    | Race 2024 R1: 20 drivers, 0 DNFs
+2026-11-15 18:59:35 | DEBUG    | Qualifying 2024 R1: 20 drivers collected
+2026-11-15 18:59:35 | INFO     |   2024 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 18:59:35 | INFO     | Collecting data for 2024 R8 – Monaco Grand Prix (conventional)
+2026-11-15 18:59:44 | DEBUG    | Race 2024 R8: 20 drivers, 4 DNFs
+2026-11-15 18:59:49 | DEBUG    | Qualifying 2024 R8: 20 drivers collected
+2026-11-15 18:59:49 | INFO     |   2024 R8 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 18:59:49 | INFO     | Collecting data for 2025 R1 – Australian Grand Prix (conventional)
+2026-11-15 18:59:54 | DEBUG    | Race 2025 R1: 20 drivers, 6 DNFs
+2026-11-15 18:59:58 | DEBUG    | Qualifying 2025 R1: 20 drivers collected
+2026-11-15 18:59:58 | INFO     |   2025 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:04:38 | INFO     | ============================================================
+2026-11-15 19:04:38 | INFO     | F1 Data Collection Pipeline – Starting
+2026-11-15 19:04:38 | INFO     | ============================================================
+2026-11-15 19:04:38 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 19:04:38 | INFO     | ============================================================
+2026-11-15 19:04:38 | INFO     | Running initial sample validation (3 Benchmark Events)
+2026-11-15 19:04:38 | INFO     | ============================================================
+2026-11-15 19:04:38 | INFO     | Collecting data for 2024 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 19:04:43 | DEBUG    | Race 2024 R1: 20 drivers, 0 DNFs
+2026-11-15 19:04:48 | DEBUG    | Qualifying 2024 R1: 20 drivers collected
+2026-11-15 19:04:48 | INFO     |   2024 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:04:48 | INFO     |   [PASS] 2024 R1 – Bahrain Grand Prix (20 drivers, 0 DNFs) ✓
+2026-11-15 19:04:48 | INFO     | Collecting data for 2024 R8 – Monaco Grand Prix (conventional)
+2026-11-15 19:04:55 | DEBUG    | Race 2024 R8: 20 drivers, 4 DNFs
+2026-11-15 19:04:58 | DEBUG    | Qualifying 2024 R8: 20 drivers collected
+2026-11-15 19:04:58 | INFO     |   2024 R8 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:04:58 | INFO     |   [PASS] 2024 R8 – Monaco Grand Prix (20 drivers, 4 DNFs) ✓
+2026-11-15 19:04:58 | INFO     | Collecting data for 2025 R1 – Australian Grand Prix (conventional)
+2026-11-15 19:05:03 | DEBUG    | Race 2025 R1: 20 drivers, 6 DNFs
+2026-11-15 19:05:07 | DEBUG    | Qualifying 2025 R1: 20 drivers collected
+2026-11-15 19:05:07 | INFO     |   2025 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:05:07 | INFO     |   [PASS] 2025 R1 – Australian Grand Prix (20 drivers, 6 DNFs) ✓
+2026-11-15 19:05:07 | INFO     | Sample validation passed successfully!
+2026-11-15 19:05:07 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 19:05:07 | INFO     | Fetching event schedule for 2018
+2026-11-15 19:05:07 | INFO     |   21 events found for 2018
+2026-11-15 19:05:07 | INFO     | ============================================================
+2026-11-15 19:05:07 | INFO     | Starting data collection for the 2018 season
+2026-11-15 19:05:07 | INFO     | ============================================================
+2026-11-15 19:05:07 | INFO     | Fetching event schedule for 2018
+2026-11-15 19:05:07 | INFO     |   21 events found for 2018
+2026-11-15 19:05:07 | INFO     | Collecting data for 2018 R1 – Australian Grand Prix (conventional)
+2026-11-15 19:05:14 | DEBUG    | Race 2018 R1: 20 drivers, 5 DNFs
+2026-11-15 19:05:21 | DEBUG    | Qualifying 2018 R1: 20 drivers collected
+2026-11-15 19:05:21 | INFO     |   2018 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:05:21 | INFO     | Collecting data for 2018 R2 – Bahrain Grand Prix (conventional)
+2026-11-15 19:05:29 | DEBUG    | Race 2018 R2: 20 drivers, 3 DNFs
+2026-11-15 19:05:36 | DEBUG    | Qualifying 2018 R2: 20 drivers collected
+2026-11-15 19:05:36 | INFO     |   2018 R2 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:05:37 | INFO     | Collecting data for 2018 R3 – Chinese Grand Prix (conventional)
+2026-11-15 19:05:42 | DEBUG    | Race 2018 R3: 20 drivers, 1 DNFs
+2026-11-15 19:05:47 | DEBUG    | Qualifying 2018 R3: 20 drivers collected
+2026-11-15 19:05:47 | INFO     |   2018 R3 – Chinese Grand Prix: 20 rows merged successfully
+2026-11-15 19:05:48 | INFO     | Collecting data for 2018 R4 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:05:52 | DEBUG    | Race 2018 R4: 20 drivers, 7 DNFs
+2026-11-15 19:05:57 | DEBUG    | Qualifying 2018 R4: 20 drivers collected
+2026-11-15 19:05:57 | INFO     |   2018 R4 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:05:57 | INFO     | Collecting data for 2018 R5 – Spanish Grand Prix (conventional)
+2026-11-15 19:06:03 | DEBUG    | Race 2018 R5: 20 drivers, 6 DNFs
+2026-11-15 19:06:09 | DEBUG    | Qualifying 2018 R5: 20 drivers collected
+2026-11-15 19:06:09 | INFO     |   2018 R5 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:06:09 | INFO     | Collecting data for 2018 R6 – Monaco Grand Prix (conventional)
+2026-11-15 19:06:19 | DEBUG    | Race 2018 R6: 20 drivers, 3 DNFs
+2026-11-15 19:06:25 | DEBUG    | Qualifying 2018 R6: 20 drivers collected
+2026-11-15 19:06:25 | INFO     |   2018 R6 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:06:26 | INFO     | Collecting data for 2018 R7 – Canadian Grand Prix (conventional)
+2026-11-15 19:06:35 | DEBUG    | Race 2018 R7: 20 drivers, 3 DNFs
+2026-11-15 19:06:39 | DEBUG    | Qualifying 2018 R7: 20 drivers collected
+2026-11-15 19:06:39 | INFO     |   2018 R7 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:06:40 | INFO     | Collecting data for 2018 R8 – French Grand Prix (conventional)
+2026-11-15 19:06:45 | DEBUG    | Race 2018 R8: 20 drivers, 5 DNFs
+2026-11-15 19:06:50 | DEBUG    | Qualifying 2018 R8: 20 drivers collected
+2026-11-15 19:06:50 | INFO     |   2018 R8 – French Grand Prix: 20 rows merged successfully
+2026-11-15 19:06:50 | INFO     | Collecting data for 2018 R9 – Austrian Grand Prix (conventional)
+2026-11-15 19:06:57 | DEBUG    | Race 2018 R9: 20 drivers, 6 DNFs
+2026-11-15 19:07:03 | DEBUG    | Qualifying 2018 R9: 20 drivers collected
+2026-11-15 19:07:03 | INFO     |   2018 R9 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:07:03 | INFO     | Collecting data for 2018 R10 – British Grand Prix (conventional)
+2026-11-15 19:07:12 | DEBUG    | Race 2018 R10: 20 drivers, 6 DNFs
+2026-11-15 19:07:18 | DEBUG    | Qualifying 2018 R10: 20 drivers collected
+2026-11-15 19:07:18 | INFO     |   2018 R10 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:07:18 | INFO     | Collecting data for 2018 R11 – German Grand Prix (conventional)
+2026-11-15 19:07:26 | DEBUG    | Race 2018 R11: 20 drivers, 5 DNFs
+2026-11-15 19:07:33 | DEBUG    | Qualifying 2018 R11: 20 drivers collected
+2026-11-15 19:07:33 | INFO     |   2018 R11 – German Grand Prix: 20 rows merged successfully
+2026-11-15 19:07:33 | INFO     | Collecting data for 2018 R12 – Hungarian Grand Prix (conventional)
+2026-11-15 19:07:39 | DEBUG    | Race 2018 R12: 20 drivers, 3 DNFs
+2026-11-15 19:07:43 | DEBUG    | Qualifying 2018 R12: 20 drivers collected
+2026-11-15 19:07:43 | INFO     |   2018 R12 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:07:44 | INFO     | Collecting data for 2018 R13 – Belgian Grand Prix (conventional)
+2026-11-15 19:07:50 | DEBUG    | Race 2018 R13: 20 drivers, 5 DNFs
+2026-11-15 19:07:55 | DEBUG    | Qualifying 2018 R13: 20 drivers collected
+2026-11-15 19:07:55 | INFO     |   2018 R13 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:07:56 | INFO     | Collecting data for 2018 R14 – Italian Grand Prix (conventional)
+2026-11-15 19:08:01 | DEBUG    | Race 2018 R14: 20 drivers, 4 DNFs
+2026-11-15 19:08:06 | DEBUG    | Qualifying 2018 R14: 20 drivers collected
+2026-11-15 19:08:06 | INFO     |   2018 R14 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:08:07 | INFO     | Collecting data for 2018 R15 – Singapore Grand Prix (conventional)
+2026-11-15 19:08:14 | DEBUG    | Race 2018 R15: 20 drivers, 1 DNFs
+2026-11-15 19:08:21 | DEBUG    | Qualifying 2018 R15: 20 drivers collected
+2026-11-15 19:08:21 | INFO     |   2018 R15 – Singapore Grand Prix: 20 rows merged successfully
+2026-11-15 19:08:22 | INFO     | Collecting data for 2018 R16 – Russian Grand Prix (conventional)
+2026-11-15 19:08:27 | DEBUG    | Race 2018 R16: 20 drivers, 2 DNFs
+2026-11-15 19:08:34 | DEBUG    | Qualifying 2018 R16: 20 drivers collected
+2026-11-15 19:08:34 | INFO     |   2018 R16 – Russian Grand Prix: 20 rows merged successfully
+2026-11-15 19:08:35 | INFO     | Collecting data for 2018 R17 – Japanese Grand Prix (conventional)
+2026-11-15 19:08:43 | DEBUG    | Race 2018 R17: 20 drivers, 3 DNFs
+2026-11-15 19:08:52 | DEBUG    | Qualifying 2018 R17: 20 drivers collected
+2026-11-15 19:08:52 | INFO     |   2018 R17 – Japanese Grand Prix: 20 rows merged successfully
+2026-11-15 19:08:53 | INFO     | Collecting data for 2018 R18 – United States Grand Prix (conventional)
+2026-11-15 19:08:59 | DEBUG    | Race 2018 R18: 20 drivers, 6 DNFs
+2026-11-15 19:09:07 | DEBUG    | Qualifying 2018 R18: 20 drivers collected
+2026-11-15 19:09:07 | INFO     |   2018 R18 – United States Grand Prix: 20 rows merged successfully
+2026-11-15 19:09:07 | INFO     | Collecting data for 2018 R19 – Mexican Grand Prix (conventional)
+2026-11-15 19:09:13 | DEBUG    | Race 2018 R19: 20 drivers, 4 DNFs
+2026-11-15 19:09:19 | DEBUG    | Qualifying 2018 R19: 20 drivers collected
+2026-11-15 19:09:19 | INFO     |   2018 R19 – Mexican Grand Prix: 20 rows merged successfully
+2026-11-15 19:09:20 | INFO     | Collecting data for 2018 R20 – Brazilian Grand Prix (conventional)
+2026-11-15 19:09:26 | DEBUG    | Race 2018 R20: 20 drivers, 2 DNFs
+2026-11-15 19:09:31 | DEBUG    | Qualifying 2018 R20: 20 drivers collected
+2026-11-15 19:09:31 | INFO     |   2018 R20 – Brazilian Grand Prix: 20 rows merged successfully
+2026-11-15 19:09:31 | INFO     | Collecting data for 2018 R21 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:09:36 | DEBUG    | Race 2018 R21: 20 drivers, 5 DNFs
+2026-11-15 19:09:41 | DEBUG    | Qualifying 2018 R21: 20 drivers collected
+2026-11-15 19:09:41 | INFO     |   2018 R21 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-15 19:09:42 | INFO     | Saved 2018 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2018.csv (420 rows)
+2026-11-15 19:09:42 | INFO     | 2018 season complete: 21 events, 420 rows, 0 failures
+2026-11-15 19:09:42 | INFO     | Fetching event schedule for 2019
+2026-11-15 19:09:42 | INFO     |   21 events found for 2019
+2026-11-15 19:09:42 | INFO     | ============================================================
+2026-11-15 19:09:42 | INFO     | Starting data collection for the 2019 season
+2026-11-15 19:09:42 | INFO     | ============================================================
+2026-11-15 19:09:42 | INFO     | Fetching event schedule for 2019
+2026-11-15 19:09:42 | INFO     |   21 events found for 2019
+2026-11-15 19:09:42 | INFO     | Collecting data for 2019 R1 – Australian Grand Prix (conventional)
+2026-11-15 19:09:47 | DEBUG    | Race 2019 R1: 20 drivers, 3 DNFs
+2026-11-15 19:09:53 | DEBUG    | Qualifying 2019 R1: 20 drivers collected
+2026-11-15 19:09:53 | INFO     |   2019 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:09:54 | INFO     | Collecting data for 2019 R2 – Bahrain Grand Prix (conventional)
+2026-11-15 19:09:59 | DEBUG    | Race 2019 R2: 20 drivers, 4 DNFs
+2026-11-15 19:10:03 | DEBUG    | Qualifying 2019 R2: 20 drivers collected
+2026-11-15 19:10:03 | INFO     |   2019 R2 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:10:04 | INFO     | Collecting data for 2019 R3 – Chinese Grand Prix (conventional)
+2026-11-15 19:10:10 | DEBUG    | Race 2019 R3: 20 drivers, 3 DNFs
+2026-11-15 19:10:17 | DEBUG    | Qualifying 2019 R3: 18 drivers collected
+2026-11-15 19:10:17 | INFO     |   2019 R3 – Chinese Grand Prix: 20 rows merged successfully
+2026-11-15 19:10:17 | INFO     | Collecting data for 2019 R4 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:10:27 | DEBUG    | Race 2019 R4: 20 drivers, 4 DNFs
+2026-11-15 19:10:38 | DEBUG    | Qualifying 2019 R4: 20 drivers collected
+2026-11-15 19:10:38 | INFO     |   2019 R4 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:10:39 | INFO     | Collecting data for 2019 R5 – Spanish Grand Prix (conventional)
+2026-11-15 19:10:45 | DEBUG    | Race 2019 R5: 20 drivers, 2 DNFs
+2026-11-15 19:10:52 | DEBUG    | Qualifying 2019 R5: 20 drivers collected
+2026-11-15 19:10:52 | INFO     |   2019 R5 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:10:52 | INFO     | Collecting data for 2019 R6 – Monaco Grand Prix (conventional)
+2026-11-15 19:11:00 | DEBUG    | Race 2019 R6: 20 drivers, 1 DNFs
+2026-11-15 19:11:04 | DEBUG    | Qualifying 2019 R6: 20 drivers collected
+2026-11-15 19:11:04 | INFO     |   2019 R6 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:11:05 | INFO     | Collecting data for 2019 R7 – Canadian Grand Prix (conventional)
+2026-11-15 19:11:10 | DEBUG    | Race 2019 R7: 20 drivers, 2 DNFs
+2026-11-15 19:11:19 | DEBUG    | Qualifying 2019 R7: 20 drivers collected
+2026-11-15 19:11:19 | INFO     |   2019 R7 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:11:19 | INFO     | Collecting data for 2019 R8 – French Grand Prix (conventional)
+2026-11-15 19:11:23 | DEBUG    | Race 2019 R8: 20 drivers, 1 DNFs
+2026-11-15 19:11:31 | DEBUG    | Qualifying 2019 R8: 20 drivers collected
+2026-11-15 19:11:31 | INFO     |   2019 R8 – French Grand Prix: 20 rows merged successfully
+2026-11-15 19:11:31 | INFO     | Collecting data for 2019 R9 – Austrian Grand Prix (conventional)
+2026-11-15 19:11:36 | DEBUG    | Race 2019 R9: 20 drivers, 0 DNFs
+2026-11-15 19:11:41 | DEBUG    | Qualifying 2019 R9: 20 drivers collected
+2026-11-15 19:11:41 | INFO     |   2019 R9 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:11:41 | INFO     | Collecting data for 2019 R10 – British Grand Prix (conventional)
+2026-11-15 19:11:47 | DEBUG    | Race 2019 R10: 20 drivers, 3 DNFs
+2026-11-15 19:11:51 | DEBUG    | Qualifying 2019 R10: 20 drivers collected
+2026-11-15 19:11:51 | INFO     |   2019 R10 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:11:52 | INFO     | Collecting data for 2019 R11 – German Grand Prix (conventional)
+2026-11-15 19:11:58 | DEBUG    | Race 2019 R11: 20 drivers, 7 DNFs
+2026-11-15 19:12:04 | DEBUG    | Qualifying 2019 R11: 20 drivers collected
+2026-11-15 19:12:04 | INFO     |   2019 R11 – German Grand Prix: 20 rows merged successfully
+2026-11-15 19:12:05 | INFO     | Collecting data for 2019 R12 – Hungarian Grand Prix (conventional)
+2026-11-15 19:12:10 | DEBUG    | Race 2019 R12: 20 drivers, 1 DNFs
+2026-11-15 19:12:13 | WARNING  | Could not load qualifying for 2019 R12: any API: 500 calls/h
+2026-11-15 19:12:13 | INFO     |   2019 R12 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:12:14 | INFO     | Collecting data for 2019 R13 – Belgian Grand Prix (conventional)
+2026-11-15 19:12:14 | WARNING  | Could not load race for 2019 R13: any API: 500 calls/h
+2026-11-15 19:12:14 | ERROR    | Skipping 2019 R13 – Belgian Grand Prix: race results unavailable
+2026-11-15 19:12:14 | INFO     | Collecting data for 2019 R14 – Italian Grand Prix (conventional)
+2026-11-15 19:12:14 | WARNING  | Could not load race for 2019 R14: any API: 500 calls/h
+2026-11-15 19:12:14 | ERROR    | Skipping 2019 R14 – Italian Grand Prix: race results unavailable
+2026-11-15 19:12:15 | INFO     | Collecting data for 2019 R15 – Singapore Grand Prix (conventional)
+2026-11-15 19:12:15 | WARNING  | Could not load race for 2019 R15: any API: 500 calls/h
+2026-11-15 19:12:15 | ERROR    | Skipping 2019 R15 – Singapore Grand Prix: race results unavailable
+2026-11-15 19:12:15 | INFO     | Collecting data for 2019 R16 – Russian Grand Prix (conventional)
+2026-11-15 19:12:15 | WARNING  | Could not load race for 2019 R16: any API: 500 calls/h
+2026-11-15 19:12:15 | ERROR    | Skipping 2019 R16 – Russian Grand Prix: race results unavailable
+2026-11-15 19:12:16 | INFO     | Collecting data for 2019 R17 – Japanese Grand Prix (conventional)
+2026-11-15 19:12:16 | WARNING  | Could not load race for 2019 R17: any API: 500 calls/h
+2026-11-15 19:12:16 | ERROR    | Skipping 2019 R17 – Japanese Grand Prix: race results unavailable
+2026-11-15 19:12:17 | INFO     | Collecting data for 2019 R18 – Mexican Grand Prix (conventional)
+2026-11-15 19:12:17 | WARNING  | Could not load race for 2019 R18: any API: 500 calls/h
+2026-11-15 19:12:17 | ERROR    | Skipping 2019 R18 – Mexican Grand Prix: race results unavailable
+2026-11-15 19:12:17 | INFO     | Collecting data for 2019 R19 – United States Grand Prix (conventional)
+2026-11-15 19:12:17 | WARNING  | Could not load race for 2019 R19: any API: 500 calls/h
+2026-11-15 19:12:17 | ERROR    | Skipping 2019 R19 – United States Grand Prix: race results unavailable
+2026-11-15 19:12:18 | INFO     | Collecting data for 2019 R20 – Brazilian Grand Prix (conventional)
+2026-11-15 19:12:18 | WARNING  | Could not load race for 2019 R20: any API: 500 calls/h
+2026-11-15 19:12:18 | ERROR    | Skipping 2019 R20 – Brazilian Grand Prix: race results unavailable
+2026-11-15 19:12:18 | INFO     | Collecting data for 2019 R21 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:12:18 | WARNING  | Could not load race for 2019 R21: any API: 500 calls/h
+2026-11-15 19:12:18 | ERROR    | Skipping 2019 R21 – Abu Dhabi Grand Prix: race results unavailable
+2026-11-15 19:12:19 | WARNING  | Failed events in 2019:
+2026-11-15 19:12:19 | WARNING  |   R13 Belgian Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R14 Italian Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R15 Singapore Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R16 Russian Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R17 Japanese Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R18 Mexican Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R19 United States Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R20 Brazilian Grand Prix – No race results
+2026-11-15 19:12:19 | WARNING  |   R21 Abu Dhabi Grand Prix – No race results
+2026-11-15 19:12:19 | INFO     | Saved 2019 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2019.csv (240 rows)
+2026-11-15 19:12:19 | INFO     | 2019 season complete: 12 events, 240 rows, 9 failures
+2026-11-15 19:12:19 | INFO     | Fetching event schedule for 2020
+2026-11-15 19:19:28 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 19:19:28 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-15 19:19:28 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 19:19:28 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 19:19:28 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 19:19:28 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 19:20:04 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-4\test_configure_cache_creates_d0\f1_cache
+2026-11-15 19:20:04 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-4\test_configure_cache_existing_0\f1_cache
+2026-11-15 19:20:04 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 19:20:04 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-15 19:20:04 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-15 19:20:04 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 19:20:04 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 19:20:04 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-15 19:20:36 | INFO     | ============================================================
+2026-11-15 19:20:36 | INFO     | F1 Data Collection Pipeline – Starting
+2026-11-15 19:20:36 | INFO     | ============================================================
+2026-11-15 19:20:36 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 19:20:36 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-15 19:20:36 | INFO     | Fetching event schedule for 2018
+2026-11-15 19:20:36 | INFO     |   21 events found for 2018
+2026-11-15 19:20:36 | INFO     | Intermediate file found for 2018 – loading from E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2018.csv
+2026-11-15 19:20:36 | INFO     | Fetching event schedule for 2019
+2026-11-15 19:20:37 | INFO     |   21 events found for 2019
+2026-11-15 19:20:37 | INFO     | ============================================================
+2026-11-15 19:20:37 | INFO     | Starting data collection for the 2019 season
+2026-11-15 19:20:37 | INFO     | ============================================================
+2026-11-15 19:20:37 | INFO     | Fetching event schedule for 2019
+2026-11-15 19:20:37 | INFO     |   21 events found for 2019
+2026-11-15 19:20:37 | INFO     | Collecting data for 2019 R1 – Australian Grand Prix (conventional)
+2026-11-15 19:20:42 | DEBUG    | Race 2019 R1: 20 drivers, 3 DNFs
+2026-11-15 19:20:45 | DEBUG    | Qualifying 2019 R1: 20 drivers collected
+2026-11-15 19:20:45 | INFO     |   2019 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:20:45 | INFO     | Collecting data for 2019 R2 – Bahrain Grand Prix (conventional)
+2026-11-15 19:20:48 | DEBUG    | Race 2019 R2: 20 drivers, 4 DNFs
+2026-11-15 19:20:51 | DEBUG    | Qualifying 2019 R2: 20 drivers collected
+2026-11-15 19:20:51 | INFO     |   2019 R2 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:20:51 | INFO     | Collecting data for 2019 R3 – Chinese Grand Prix (conventional)
+2026-11-15 19:20:55 | DEBUG    | Race 2019 R3: 20 drivers, 3 DNFs
+2026-11-15 19:21:00 | DEBUG    | Qualifying 2019 R3: 18 drivers collected
+2026-11-15 19:21:00 | INFO     |   2019 R3 – Chinese Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:00 | INFO     | Collecting data for 2019 R4 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:21:05 | DEBUG    | Race 2019 R4: 20 drivers, 4 DNFs
+2026-11-15 19:21:08 | DEBUG    | Qualifying 2019 R4: 20 drivers collected
+2026-11-15 19:21:08 | INFO     |   2019 R4 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:08 | INFO     | Collecting data for 2019 R5 – Spanish Grand Prix (conventional)
+2026-11-15 19:21:12 | DEBUG    | Race 2019 R5: 20 drivers, 2 DNFs
+2026-11-15 19:21:15 | DEBUG    | Qualifying 2019 R5: 20 drivers collected
+2026-11-15 19:21:15 | INFO     |   2019 R5 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:15 | INFO     | Collecting data for 2019 R6 – Monaco Grand Prix (conventional)
+2026-11-15 19:21:19 | DEBUG    | Race 2019 R6: 20 drivers, 1 DNFs
+2026-11-15 19:21:23 | DEBUG    | Qualifying 2019 R6: 20 drivers collected
+2026-11-15 19:21:23 | INFO     |   2019 R6 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:23 | INFO     | Collecting data for 2019 R7 – Canadian Grand Prix (conventional)
+2026-11-15 19:21:26 | DEBUG    | Race 2019 R7: 20 drivers, 2 DNFs
+2026-11-15 19:21:30 | DEBUG    | Qualifying 2019 R7: 20 drivers collected
+2026-11-15 19:21:30 | INFO     |   2019 R7 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:30 | INFO     | Collecting data for 2019 R8 – French Grand Prix (conventional)
+2026-11-15 19:21:34 | DEBUG    | Race 2019 R8: 20 drivers, 1 DNFs
+2026-11-15 19:21:38 | DEBUG    | Qualifying 2019 R8: 20 drivers collected
+2026-11-15 19:21:38 | INFO     |   2019 R8 – French Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:38 | INFO     | Collecting data for 2019 R9 – Austrian Grand Prix (conventional)
+2026-11-15 19:21:42 | DEBUG    | Race 2019 R9: 20 drivers, 0 DNFs
+2026-11-15 19:21:45 | DEBUG    | Qualifying 2019 R9: 20 drivers collected
+2026-11-15 19:21:45 | INFO     |   2019 R9 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:45 | INFO     | Collecting data for 2019 R10 – British Grand Prix (conventional)
+2026-11-15 19:21:50 | DEBUG    | Race 2019 R10: 20 drivers, 3 DNFs
+2026-11-15 19:21:53 | DEBUG    | Qualifying 2019 R10: 20 drivers collected
+2026-11-15 19:21:53 | INFO     |   2019 R10 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:21:53 | INFO     | Collecting data for 2019 R11 – German Grand Prix (conventional)
+2026-11-15 19:21:59 | DEBUG    | Race 2019 R11: 20 drivers, 7 DNFs
+2026-11-15 19:22:02 | DEBUG    | Qualifying 2019 R11: 20 drivers collected
+2026-11-15 19:22:02 | INFO     |   2019 R11 – German Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:02 | INFO     | Collecting data for 2019 R12 – Hungarian Grand Prix (conventional)
+2026-11-15 19:22:05 | DEBUG    | Race 2019 R12: 20 drivers, 1 DNFs
+2026-11-15 19:22:08 | DEBUG    | Qualifying 2019 R12: 20 drivers collected
+2026-11-15 19:22:08 | INFO     |   2019 R12 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:08 | INFO     | Collecting data for 2019 R13 – Belgian Grand Prix (conventional)
+2026-11-15 19:22:13 | DEBUG    | Race 2019 R13: 20 drivers, 4 DNFs
+2026-11-15 19:22:17 | DEBUG    | Qualifying 2019 R13: 20 drivers collected
+2026-11-15 19:22:17 | INFO     |   2019 R13 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:17 | INFO     | Collecting data for 2019 R14 – Italian Grand Prix (conventional)
+2026-11-15 19:22:23 | DEBUG    | Race 2019 R14: 20 drivers, 3 DNFs
+2026-11-15 19:22:28 | DEBUG    | Qualifying 2019 R14: 20 drivers collected
+2026-11-15 19:22:28 | INFO     |   2019 R14 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:28 | INFO     | Collecting data for 2019 R15 – Singapore Grand Prix (conventional)
+2026-11-15 19:22:31 | DEBUG    | Race 2019 R15: 20 drivers, 3 DNFs
+2026-11-15 19:22:36 | DEBUG    | Qualifying 2019 R15: 20 drivers collected
+2026-11-15 19:22:36 | INFO     |   2019 R15 – Singapore Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:36 | INFO     | Collecting data for 2019 R16 – Russian Grand Prix (conventional)
+2026-11-15 19:22:41 | DEBUG    | Race 2019 R16: 20 drivers, 5 DNFs
+2026-11-15 19:22:45 | DEBUG    | Qualifying 2019 R16: 20 drivers collected
+2026-11-15 19:22:45 | INFO     |   2019 R16 – Russian Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:45 | INFO     | Collecting data for 2019 R17 – Japanese Grand Prix (conventional)
+2026-11-15 19:22:48 | DEBUG    | Race 2019 R17: 20 drivers, 3 DNFs
+2026-11-15 19:22:52 | DEBUG    | Qualifying 2019 R17: 20 drivers collected
+2026-11-15 19:22:52 | INFO     |   2019 R17 – Japanese Grand Prix: 20 rows merged successfully
+2026-11-15 19:22:52 | INFO     | Collecting data for 2019 R18 – Mexican Grand Prix (conventional)
+2026-11-15 19:22:59 | DEBUG    | Race 2019 R18: 20 drivers, 2 DNFs
+2026-11-15 19:23:04 | DEBUG    | Qualifying 2019 R18: 20 drivers collected
+2026-11-15 19:23:04 | INFO     |   2019 R18 – Mexican Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:04 | INFO     | Collecting data for 2019 R19 – United States Grand Prix (conventional)
+2026-11-15 19:23:06 | DEBUG    | Race 2019 R19: 20 drivers, 4 DNFs
+2026-11-15 19:23:11 | DEBUG    | Qualifying 2019 R19: 20 drivers collected
+2026-11-15 19:23:11 | INFO     |   2019 R19 – United States Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:11 | INFO     | Collecting data for 2019 R20 – Brazilian Grand Prix (conventional)
+2026-11-15 19:23:14 | DEBUG    | Race 2019 R20: 20 drivers, 4 DNFs
+2026-11-15 19:23:19 | DEBUG    | Qualifying 2019 R20: 20 drivers collected
+2026-11-15 19:23:19 | INFO     |   2019 R20 – Brazilian Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:19 | INFO     | Collecting data for 2019 R21 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:23:23 | DEBUG    | Race 2019 R21: 20 drivers, 1 DNFs
+2026-11-15 19:23:26 | DEBUG    | Qualifying 2019 R21: 20 drivers collected
+2026-11-15 19:23:26 | INFO     |   2019 R21 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:26 | INFO     | Saved 2019 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2019.csv (420 rows)
+2026-11-15 19:23:26 | INFO     | 2019 season complete: 21 events, 420 rows, 0 failures
+2026-11-15 19:23:26 | INFO     | Fetching event schedule for 2020
+2026-11-15 19:23:27 | INFO     |   17 events found for 2020
+2026-11-15 19:23:27 | INFO     | ============================================================
+2026-11-15 19:23:27 | INFO     | Starting data collection for the 2020 season
+2026-11-15 19:23:27 | INFO     | ============================================================
+2026-11-15 19:23:27 | INFO     | Fetching event schedule for 2020
+2026-11-15 19:23:27 | INFO     |   17 events found for 2020
+2026-11-15 19:23:27 | INFO     | Collecting data for 2020 R1 – Austrian Grand Prix (conventional)
+2026-11-15 19:23:31 | DEBUG    | Race 2020 R1: 20 drivers, 9 DNFs
+2026-11-15 19:23:34 | DEBUG    | Qualifying 2020 R1: 20 drivers collected
+2026-11-15 19:23:34 | INFO     |   2020 R1 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:34 | INFO     | Collecting data for 2020 R2 – Styrian Grand Prix (conventional)
+2026-11-15 19:23:37 | DEBUG    | Race 2020 R2: 20 drivers, 3 DNFs
+2026-11-15 19:23:40 | DEBUG    | Qualifying 2020 R2: 20 drivers collected
+2026-11-15 19:23:40 | INFO     |   2020 R2 – Styrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:40 | INFO     | Collecting data for 2020 R3 – Hungarian Grand Prix (conventional)
+2026-11-15 19:23:44 | DEBUG    | Race 2020 R3: 20 drivers, 1 DNFs
+2026-11-15 19:23:51 | DEBUG    | Qualifying 2020 R3: 20 drivers collected
+2026-11-15 19:23:51 | INFO     |   2020 R3 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:51 | INFO     | Collecting data for 2020 R4 – British Grand Prix (conventional)
+2026-11-15 19:23:55 | DEBUG    | Race 2020 R4: 20 drivers, 3 DNFs
+2026-11-15 19:23:59 | DEBUG    | Qualifying 2020 R4: 20 drivers collected
+2026-11-15 19:23:59 | INFO     |   2020 R4 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:23:59 | INFO     | Collecting data for 2020 R5 – 70th Anniversary Grand Prix (conventional)
+2026-11-15 19:24:03 | DEBUG    | Race 2020 R5: 20 drivers, 1 DNFs
+2026-11-15 19:24:06 | DEBUG    | Qualifying 2020 R5: 20 drivers collected
+2026-11-15 19:24:06 | INFO     |   2020 R5 – 70th Anniversary Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:06 | INFO     | Collecting data for 2020 R6 – Spanish Grand Prix (conventional)
+2026-11-15 19:24:09 | DEBUG    | Race 2020 R6: 20 drivers, 1 DNFs
+2026-11-15 19:24:15 | DEBUG    | Qualifying 2020 R6: 20 drivers collected
+2026-11-15 19:24:15 | INFO     |   2020 R6 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:15 | INFO     | Collecting data for 2020 R7 – Belgian Grand Prix (conventional)
+2026-11-15 19:24:19 | DEBUG    | Race 2020 R7: 20 drivers, 3 DNFs
+2026-11-15 19:24:25 | DEBUG    | Qualifying 2020 R7: 20 drivers collected
+2026-11-15 19:24:25 | INFO     |   2020 R7 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:25 | INFO     | Collecting data for 2020 R8 – Italian Grand Prix (conventional)
+2026-11-15 19:24:28 | DEBUG    | Race 2020 R8: 20 drivers, 4 DNFs
+2026-11-15 19:24:32 | DEBUG    | Qualifying 2020 R8: 20 drivers collected
+2026-11-15 19:24:32 | INFO     |   2020 R8 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:32 | INFO     | Collecting data for 2020 R9 – Tuscan Grand Prix (conventional)
+2026-11-15 19:24:36 | DEBUG    | Race 2020 R9: 20 drivers, 8 DNFs
+2026-11-15 19:24:40 | DEBUG    | Qualifying 2020 R9: 20 drivers collected
+2026-11-15 19:24:40 | INFO     |   2020 R9 – Tuscan Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:40 | INFO     | Collecting data for 2020 R10 – Russian Grand Prix (conventional)
+2026-11-15 19:24:43 | DEBUG    | Race 2020 R10: 20 drivers, 2 DNFs
+2026-11-15 19:24:47 | DEBUG    | Qualifying 2020 R10: 20 drivers collected
+2026-11-15 19:24:47 | INFO     |   2020 R10 – Russian Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:47 | INFO     | Collecting data for 2020 R11 – Eifel Grand Prix (conventional)
+2026-11-15 19:24:53 | DEBUG    | Race 2020 R11: 20 drivers, 5 DNFs
+2026-11-15 19:24:58 | DEBUG    | Qualifying 2020 R11: 20 drivers collected
+2026-11-15 19:24:58 | INFO     |   2020 R11 – Eifel Grand Prix: 20 rows merged successfully
+2026-11-15 19:24:58 | INFO     | Collecting data for 2020 R12 – Portuguese Grand Prix (conventional)
+2026-11-15 19:25:03 | DEBUG    | Race 2020 R12: 20 drivers, 1 DNFs
+2026-11-15 19:25:08 | DEBUG    | Qualifying 2020 R12: 20 drivers collected
+2026-11-15 19:25:08 | INFO     |   2020 R12 – Portuguese Grand Prix: 20 rows merged successfully
+2026-11-15 19:25:08 | INFO     | Collecting data for 2020 R13 – Emilia Romagna Grand Prix (conventional)
+2026-11-15 19:25:11 | DEBUG    | Race 2020 R13: 20 drivers, 5 DNFs
+2026-11-15 19:25:16 | DEBUG    | Qualifying 2020 R13: 20 drivers collected
+2026-11-15 19:25:16 | INFO     |   2020 R13 – Emilia Romagna Grand Prix: 20 rows merged successfully
+2026-11-15 19:25:16 | INFO     | Collecting data for 2020 R14 – Turkish Grand Prix (conventional)
+2026-11-15 19:25:22 | DEBUG    | Race 2020 R14: 20 drivers, 4 DNFs
+2026-11-15 19:25:35 | DEBUG    | Qualifying 2020 R14: 20 drivers collected
+2026-11-15 19:25:35 | INFO     |   2020 R14 – Turkish Grand Prix: 20 rows merged successfully
+2026-11-15 19:25:35 | INFO     | Collecting data for 2020 R15 – Bahrain Grand Prix (conventional)
+2026-11-15 19:25:39 | DEBUG    | Race 2020 R15: 20 drivers, 3 DNFs
+2026-11-15 19:25:43 | DEBUG    | Qualifying 2020 R15: 20 drivers collected
+2026-11-15 19:25:43 | INFO     |   2020 R15 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:25:43 | INFO     | Collecting data for 2020 R16 – Sakhir Grand Prix (conventional)
+2026-11-15 19:25:56 | WARNING  | Empty race results for 2020 R16
+2026-11-15 19:25:56 | ERROR    | Skipping 2020 R16 – Sakhir Grand Prix: race results unavailable
+2026-11-15 19:25:56 | INFO     | Collecting data for 2020 R17 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:25:56 | WARNING  | Empty race results for 2020 R17
+2026-11-15 19:25:56 | ERROR    | Skipping 2020 R17 – Abu Dhabi Grand Prix: race results unavailable
+2026-11-15 19:25:56 | WARNING  | Failed events in 2020:
+2026-11-15 19:25:56 | WARNING  |   R16 Sakhir Grand Prix – No race results
+2026-11-15 19:25:56 | WARNING  |   R17 Abu Dhabi Grand Prix – No race results
+2026-11-15 19:25:56 | INFO     | Saved 2020 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2020.csv (300 rows)
+2026-11-15 19:25:56 | INFO     | 2020 season complete: 15 events, 300 rows, 2 failures
+2026-11-15 19:25:56 | INFO     | Fetching event schedule for 2021
+2026-11-15 19:25:57 | INFO     |   22 events found for 2021
+2026-11-15 19:25:57 | INFO     | ============================================================
+2026-11-15 19:25:57 | INFO     | Starting data collection for the 2021 season
+2026-11-15 19:25:57 | INFO     | ============================================================
+2026-11-15 19:25:57 | INFO     | Fetching event schedule for 2021
+2026-11-15 19:25:57 | INFO     |   22 events found for 2021
+2026-11-15 19:25:57 | INFO     | Collecting data for 2021 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 19:25:57 | WARNING  | Empty race results for 2021 R1
+2026-11-15 19:25:57 | ERROR    | Skipping 2021 R1 – Bahrain Grand Prix: race results unavailable
+2026-11-15 19:25:57 | INFO     | Collecting data for 2021 R2 – Emilia Romagna Grand Prix (conventional)
+2026-11-15 19:25:57 | WARNING  | Empty race results for 2021 R2
+2026-11-15 19:25:57 | ERROR    | Skipping 2021 R2 – Emilia Romagna Grand Prix: race results unavailable
+2026-11-15 19:25:57 | INFO     | Collecting data for 2021 R3 – Portuguese Grand Prix (conventional)
+2026-11-15 19:25:58 | WARNING  | Empty race results for 2021 R3
+2026-11-15 19:25:58 | ERROR    | Skipping 2021 R3 – Portuguese Grand Prix: race results unavailable
+2026-11-15 19:25:58 | INFO     | Collecting data for 2021 R4 – Spanish Grand Prix (conventional)
+2026-11-15 19:25:58 | WARNING  | Empty race results for 2021 R4
+2026-11-15 19:25:58 | ERROR    | Skipping 2021 R4 – Spanish Grand Prix: race results unavailable
+2026-11-15 19:25:58 | INFO     | Collecting data for 2021 R5 – Monaco Grand Prix (conventional)
+2026-11-15 19:25:58 | WARNING  | Empty race results for 2021 R5
+2026-11-15 19:25:58 | ERROR    | Skipping 2021 R5 – Monaco Grand Prix: race results unavailable
+2026-11-15 19:25:58 | INFO     | Collecting data for 2021 R6 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:25:58 | WARNING  | Empty race results for 2021 R6
+2026-11-15 19:25:58 | ERROR    | Skipping 2021 R6 – Azerbaijan Grand Prix: race results unavailable
+2026-11-15 19:25:58 | INFO     | Collecting data for 2021 R7 – French Grand Prix (conventional)
+2026-11-15 19:25:59 | WARNING  | Empty race results for 2021 R7
+2026-11-15 19:25:59 | ERROR    | Skipping 2021 R7 – French Grand Prix: race results unavailable
+2026-11-15 19:25:59 | INFO     | Collecting data for 2021 R8 – Styrian Grand Prix (conventional)
+2026-11-15 19:25:59 | WARNING  | Empty race results for 2021 R8
+2026-11-15 19:25:59 | ERROR    | Skipping 2021 R8 – Styrian Grand Prix: race results unavailable
+2026-11-15 19:25:59 | INFO     | Collecting data for 2021 R9 – Austrian Grand Prix (conventional)
+2026-11-15 19:25:59 | WARNING  | Empty race results for 2021 R9
+2026-11-15 19:25:59 | ERROR    | Skipping 2021 R9 – Austrian Grand Prix: race results unavailable
+2026-11-15 19:25:59 | INFO     | Collecting data for 2021 R10 – British Grand Prix (sprint)
+2026-11-15 19:25:59 | WARNING  | Empty race results for 2021 R10
+2026-11-15 19:25:59 | ERROR    | Skipping 2021 R10 – British Grand Prix: race results unavailable
+2026-11-15 19:25:59 | INFO     | Collecting data for 2021 R11 – Hungarian Grand Prix (conventional)
+2026-11-15 19:25:59 | WARNING  | Empty race results for 2021 R11
+2026-11-15 19:25:59 | ERROR    | Skipping 2021 R11 – Hungarian Grand Prix: race results unavailable
+2026-11-15 19:26:00 | INFO     | Collecting data for 2021 R12 – Belgian Grand Prix (conventional)
+2026-11-15 19:26:00 | WARNING  | Empty race results for 2021 R12
+2026-11-15 19:26:00 | ERROR    | Skipping 2021 R12 – Belgian Grand Prix: race results unavailable
+2026-11-15 19:26:00 | INFO     | Collecting data for 2021 R13 – Dutch Grand Prix (conventional)
+2026-11-15 19:26:00 | WARNING  | Empty race results for 2021 R13
+2026-11-15 19:26:00 | ERROR    | Skipping 2021 R13 – Dutch Grand Prix: race results unavailable
+2026-11-15 19:26:00 | INFO     | Collecting data for 2021 R14 – Italian Grand Prix (sprint)
+2026-11-15 19:26:00 | WARNING  | Empty race results for 2021 R14
+2026-11-15 19:26:00 | ERROR    | Skipping 2021 R14 – Italian Grand Prix: race results unavailable
+2026-11-15 19:26:00 | INFO     | Collecting data for 2021 R15 – Russian Grand Prix (conventional)
+2026-11-15 19:26:00 | WARNING  | Empty race results for 2021 R15
+2026-11-15 19:26:00 | ERROR    | Skipping 2021 R15 – Russian Grand Prix: race results unavailable
+2026-11-15 19:26:01 | INFO     | Collecting data for 2021 R16 – Turkish Grand Prix (conventional)
+2026-11-15 19:26:01 | WARNING  | Empty race results for 2021 R16
+2026-11-15 19:26:01 | ERROR    | Skipping 2021 R16 – Turkish Grand Prix: race results unavailable
+2026-11-15 19:26:01 | INFO     | Collecting data for 2021 R17 – United States Grand Prix (conventional)
+2026-11-15 19:26:01 | WARNING  | Empty race results for 2021 R17
+2026-11-15 19:26:01 | ERROR    | Skipping 2021 R17 – United States Grand Prix: race results unavailable
+2026-11-15 19:27:26 | INFO     | Collecting data for 2021 R18 – Mexico City Grand Prix (conventional)
+2026-11-15 19:27:27 | WARNING  | Empty race results for 2021 R18
+2026-11-15 19:27:27 | ERROR    | Skipping 2021 R18 – Mexico City Grand Prix: race results unavailable
+2026-11-15 19:27:27 | INFO     | Collecting data for 2021 R19 – São Paulo Grand Prix (sprint)
+2026-11-15 19:27:27 | WARNING  | Empty race results for 2021 R19
+2026-11-15 19:27:27 | ERROR    | Skipping 2021 R19 – São Paulo Grand Prix: race results unavailable
+2026-11-15 19:27:27 | INFO     | Collecting data for 2021 R20 – Qatar Grand Prix (conventional)
+2026-11-15 19:27:27 | WARNING  | Empty race results for 2021 R20
+2026-11-15 19:27:27 | ERROR    | Skipping 2021 R20 – Qatar Grand Prix: race results unavailable
+2026-11-15 19:27:27 | INFO     | Collecting data for 2021 R21 – Saudi Arabian Grand Prix (conventional)
+2026-11-15 19:27:28 | WARNING  | Empty race results for 2021 R21
+2026-11-15 19:27:28 | ERROR    | Skipping 2021 R21 – Saudi Arabian Grand Prix: race results unavailable
+2026-11-15 19:27:28 | INFO     | Collecting data for 2021 R22 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:27:28 | WARNING  | Empty race results for 2021 R22
+2026-11-15 19:27:28 | ERROR    | Skipping 2021 R22 – Abu Dhabi Grand Prix: race results unavailable
+2026-11-15 19:27:28 | WARNING  | Failed events in 2021:
+2026-11-15 19:27:28 | WARNING  |   R1 Bahrain Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R2 Emilia Romagna Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R3 Portuguese Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R4 Spanish Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R5 Monaco Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R6 Azerbaijan Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R7 French Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R8 Styrian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R9 Austrian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R10 British Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R11 Hungarian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R12 Belgian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R13 Dutch Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R14 Italian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R15 Russian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R16 Turkish Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R17 United States Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R18 Mexico City Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R19 São Paulo Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R20 Qatar Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R21 Saudi Arabian Grand Prix – No race results
+2026-11-15 19:27:28 | WARNING  |   R22 Abu Dhabi Grand Prix – No race results
+2026-11-15 19:27:28 | ERROR    | No data collected for the 2021 season!
+2026-11-15 19:27:28 | INFO     | Fetching event schedule for 2022
+2026-11-15 19:27:28 | INFO     |   22 events found for 2022
+2026-11-15 19:27:28 | INFO     | ============================================================
+2026-11-15 19:27:28 | INFO     | Starting data collection for the 2022 season
+2026-11-15 19:27:28 | INFO     | ============================================================
+2026-11-15 19:27:28 | INFO     | Fetching event schedule for 2022
+2026-11-15 19:27:28 | INFO     |   22 events found for 2022
+2026-11-15 19:27:28 | INFO     | Collecting data for 2022 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 19:27:30 | DEBUG    | Race 2022 R1: 20 drivers, 3 DNFs
+2026-11-15 19:27:34 | DEBUG    | Qualifying 2022 R1: 20 drivers collected
+2026-11-15 19:27:34 | INFO     |   2022 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:27:34 | INFO     | Collecting data for 2022 R2 – Saudi Arabian Grand Prix (conventional)
+2026-11-15 19:27:38 | DEBUG    | Race 2022 R2: 20 drivers, 7 DNFs
+2026-11-15 19:27:44 | DEBUG    | Qualifying 2022 R2: 20 drivers collected
+2026-11-15 19:27:44 | INFO     |   2022 R2 – Saudi Arabian Grand Prix: 20 rows merged successfully
+2026-11-15 19:27:44 | INFO     | Collecting data for 2022 R3 – Australian Grand Prix (conventional)
+2026-11-15 19:27:48 | DEBUG    | Race 2022 R3: 20 drivers, 3 DNFs
+2026-11-15 19:27:53 | DEBUG    | Qualifying 2022 R3: 20 drivers collected
+2026-11-15 19:27:53 | INFO     |   2022 R3 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:27:53 | INFO     | Collecting data for 2022 R4 – Emilia Romagna Grand Prix (sprint)
+2026-11-15 19:27:56 | DEBUG    | Race 2022 R4: 20 drivers, 2 DNFs
+2026-11-15 19:28:00 | DEBUG    | Qualifying 2022 R4: 20 drivers collected
+2026-11-15 19:28:02 | DEBUG    | Sprint 2022 R4: 20 drivers collected
+2026-11-15 19:28:02 | INFO     |   2022 R4 – Emilia Romagna Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:02 | INFO     | Collecting data for 2022 R5 – Miami Grand Prix (conventional)
+2026-11-15 19:28:04 | DEBUG    | Race 2022 R5: 20 drivers, 5 DNFs
+2026-11-15 19:28:08 | DEBUG    | Qualifying 2022 R5: 20 drivers collected
+2026-11-15 19:28:08 | INFO     |   2022 R5 – Miami Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:08 | INFO     | Collecting data for 2022 R6 – Spanish Grand Prix (conventional)
+2026-11-15 19:28:12 | DEBUG    | Race 2022 R6: 20 drivers, 2 DNFs
+2026-11-15 19:28:16 | DEBUG    | Qualifying 2022 R6: 20 drivers collected
+2026-11-15 19:28:16 | INFO     |   2022 R6 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:16 | INFO     | Collecting data for 2022 R7 – Monaco Grand Prix (conventional)
+2026-11-15 19:28:21 | DEBUG    | Race 2022 R7: 20 drivers, 3 DNFs
+2026-11-15 19:28:25 | DEBUG    | Qualifying 2022 R7: 20 drivers collected
+2026-11-15 19:28:25 | INFO     |   2022 R7 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:25 | INFO     | Collecting data for 2022 R8 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:28:29 | DEBUG    | Race 2022 R8: 20 drivers, 5 DNFs
+2026-11-15 19:28:31 | DEBUG    | Qualifying 2022 R8: 20 drivers collected
+2026-11-15 19:28:32 | INFO     |   2022 R8 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:32 | INFO     | Collecting data for 2022 R9 – Canadian Grand Prix (conventional)
+2026-11-15 19:28:35 | DEBUG    | Race 2022 R9: 20 drivers, 3 DNFs
+2026-11-15 19:28:39 | DEBUG    | Qualifying 2022 R9: 20 drivers collected
+2026-11-15 19:28:39 | INFO     |   2022 R9 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:39 | INFO     | Collecting data for 2022 R10 – British Grand Prix (conventional)
+2026-11-15 19:28:45 | DEBUG    | Race 2022 R10: 20 drivers, 6 DNFs
+2026-11-15 19:28:50 | DEBUG    | Qualifying 2022 R10: 20 drivers collected
+2026-11-15 19:28:50 | INFO     |   2022 R10 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:28:50 | INFO     | Collecting data for 2022 R11 – Austrian Grand Prix (sprint)
+2026-11-15 19:28:55 | DEBUG    | Race 2022 R11: 20 drivers, 3 DNFs
+2026-11-15 19:29:00 | DEBUG    | Qualifying 2022 R11: 20 drivers collected
+2026-11-15 19:29:05 | DEBUG    | Sprint 2022 R11: 20 drivers collected
+2026-11-15 19:29:05 | INFO     |   2022 R11 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:29:05 | INFO     | Collecting data for 2022 R12 – French Grand Prix (conventional)
+2026-11-15 19:29:12 | DEBUG    | Race 2022 R12: 20 drivers, 4 DNFs
+2026-11-15 19:29:15 | DEBUG    | Qualifying 2022 R12: 20 drivers collected
+2026-11-15 19:29:15 | INFO     |   2022 R12 – French Grand Prix: 20 rows merged successfully
+2026-11-15 19:29:15 | INFO     | Collecting data for 2022 R13 – Hungarian Grand Prix (conventional)
+2026-11-15 19:29:20 | DEBUG    | Race 2022 R13: 20 drivers, 1 DNFs
+2026-11-15 19:29:26 | DEBUG    | Qualifying 2022 R13: 20 drivers collected
+2026-11-15 19:29:27 | INFO     |   2022 R13 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:29:27 | INFO     | Collecting data for 2022 R14 – Belgian Grand Prix (conventional)
+2026-11-15 19:29:31 | DEBUG    | Race 2022 R14: 20 drivers, 2 DNFs
+2026-11-15 19:29:35 | DEBUG    | Qualifying 2022 R14: 20 drivers collected
+2026-11-15 19:29:35 | INFO     |   2022 R14 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:29:35 | INFO     | Collecting data for 2022 R15 – Dutch Grand Prix (conventional)
+2026-11-15 19:29:41 | DEBUG    | Race 2022 R15: 20 drivers, 2 DNFs
+2026-11-15 19:29:48 | DEBUG    | Qualifying 2022 R15: 20 drivers collected
+2026-11-15 19:29:48 | INFO     |   2022 R15 – Dutch Grand Prix: 20 rows merged successfully
+2026-11-15 19:29:48 | INFO     | Collecting data for 2022 R16 – Italian Grand Prix (conventional)
+2026-11-15 19:29:55 | DEBUG    | Race 2022 R16: 20 drivers, 4 DNFs
+2026-11-15 19:30:00 | DEBUG    | Qualifying 2022 R16: 20 drivers collected
+2026-11-15 19:30:00 | INFO     |   2022 R16 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:30:00 | INFO     | Collecting data for 2022 R17 – Singapore Grand Prix (conventional)
+2026-11-15 19:30:17 | DEBUG    | Race 2022 R17: 20 drivers, 6 DNFs
+2026-11-15 19:30:23 | DEBUG    | Qualifying 2022 R17: 20 drivers collected
+2026-11-15 19:30:23 | INFO     |   2022 R17 – Singapore Grand Prix: 20 rows merged successfully
+2026-11-15 19:30:23 | INFO     | Collecting data for 2022 R18 – Japanese Grand Prix (conventional)
+2026-11-15 19:30:27 | DEBUG    | Race 2022 R18: 20 drivers, 2 DNFs
+2026-11-15 19:30:32 | DEBUG    | Qualifying 2022 R18: 20 drivers collected
+2026-11-15 19:30:32 | INFO     |   2022 R18 – Japanese Grand Prix: 20 rows merged successfully
+2026-11-15 19:30:32 | INFO     | Collecting data for 2022 R19 – United States Grand Prix (conventional)
+2026-11-15 19:30:38 | DEBUG    | Race 2022 R19: 20 drivers, 3 DNFs
+2026-11-15 19:30:43 | DEBUG    | Qualifying 2022 R19: 20 drivers collected
+2026-11-15 19:30:43 | INFO     |   2022 R19 – United States Grand Prix: 20 rows merged successfully
+2026-11-15 19:30:43 | INFO     | Collecting data for 2022 R20 – Mexico City Grand Prix (conventional)
+2026-11-15 19:30:48 | DEBUG    | Race 2022 R20: 20 drivers, 2 DNFs
+2026-11-15 19:30:55 | DEBUG    | Qualifying 2022 R20: 20 drivers collected
+2026-11-15 19:30:55 | INFO     |   2022 R20 – Mexico City Grand Prix: 20 rows merged successfully
+2026-11-15 19:30:55 | INFO     | Collecting data for 2022 R21 – São Paulo Grand Prix (sprint)
+2026-11-15 19:39:47 | DEBUG    | Race 2022 R21: 20 drivers, 20 DNFs
+2026-11-15 19:39:52 | DEBUG    | Qualifying 2022 R21: 20 drivers collected
+2026-11-15 19:39:56 | DEBUG    | Sprint 2022 R21: 20 drivers collected
+2026-11-15 19:39:56 | INFO     |   2022 R21 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-15 19:39:57 | INFO     | Collecting data for 2022 R22 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:40:00 | DEBUG    | Race 2022 R22: 20 drivers, 3 DNFs
+2026-11-15 19:40:06 | DEBUG    | Qualifying 2022 R22: 20 drivers collected
+2026-11-15 19:40:06 | INFO     |   2022 R22 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:06 | INFO     | Saved 2022 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2022.csv (440 rows)
+2026-11-15 19:40:06 | INFO     | 2022 season complete: 22 events, 440 rows, 0 failures
+2026-11-15 19:40:06 | INFO     | Fetching event schedule for 2023
+2026-11-15 19:40:06 | INFO     |   22 events found for 2023
+2026-11-15 19:40:06 | INFO     | ============================================================
+2026-11-15 19:40:06 | INFO     | Starting data collection for the 2023 season
+2026-11-15 19:40:06 | INFO     | ============================================================
+2026-11-15 19:40:06 | INFO     | Fetching event schedule for 2023
+2026-11-15 19:40:07 | INFO     |   22 events found for 2023
+2026-11-15 19:40:07 | INFO     | Collecting data for 2023 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 19:40:11 | DEBUG    | Race 2023 R1: 20 drivers, 3 DNFs
+2026-11-15 19:40:16 | DEBUG    | Qualifying 2023 R1: 20 drivers collected
+2026-11-15 19:40:16 | INFO     |   2023 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:16 | INFO     | Collecting data for 2023 R2 – Saudi Arabian Grand Prix (conventional)
+2026-11-15 19:40:22 | DEBUG    | Race 2023 R2: 20 drivers, 2 DNFs
+2026-11-15 19:40:26 | DEBUG    | Qualifying 2023 R2: 20 drivers collected
+2026-11-15 19:40:26 | INFO     |   2023 R2 – Saudi Arabian Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:26 | INFO     | Collecting data for 2023 R3 – Australian Grand Prix (conventional)
+2026-11-15 19:40:29 | DEBUG    | Race 2023 R3: 20 drivers, 8 DNFs
+2026-11-15 19:40:33 | DEBUG    | Qualifying 2023 R3: 20 drivers collected
+2026-11-15 19:40:33 | INFO     |   2023 R3 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:33 | INFO     | Collecting data for 2023 R4 – Azerbaijan Grand Prix (sprint_shootout)
+2026-11-15 19:40:36 | DEBUG    | Race 2023 R4: 20 drivers, 2 DNFs
+2026-11-15 19:40:41 | DEBUG    | Qualifying 2023 R4: 20 drivers collected
+2026-11-15 19:40:43 | DEBUG    | Sprint 2023 R4: 20 drivers collected
+2026-11-15 19:40:43 | INFO     |   2023 R4 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:43 | INFO     | Collecting data for 2023 R5 – Miami Grand Prix (conventional)
+2026-11-15 19:40:47 | DEBUG    | Race 2023 R5: 20 drivers, 0 DNFs
+2026-11-15 19:40:50 | DEBUG    | Qualifying 2023 R5: 20 drivers collected
+2026-11-15 19:40:50 | INFO     |   2023 R5 – Miami Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:50 | INFO     | Collecting data for 2023 R6 – Monaco Grand Prix (conventional)
+2026-11-15 19:40:53 | DEBUG    | Race 2023 R6: 20 drivers, 2 DNFs
+2026-11-15 19:40:57 | DEBUG    | Qualifying 2023 R6: 20 drivers collected
+2026-11-15 19:40:57 | INFO     |   2023 R6 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:40:57 | INFO     | Collecting data for 2023 R7 – Spanish Grand Prix (conventional)
+2026-11-15 19:41:00 | DEBUG    | Race 2023 R7: 20 drivers, 0 DNFs
+2026-11-15 19:41:03 | DEBUG    | Qualifying 2023 R7: 20 drivers collected
+2026-11-15 19:41:03 | INFO     |   2023 R7 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:03 | INFO     | Collecting data for 2023 R8 – Canadian Grand Prix (conventional)
+2026-11-15 19:41:06 | DEBUG    | Race 2023 R8: 20 drivers, 2 DNFs
+2026-11-15 19:41:11 | DEBUG    | Qualifying 2023 R8: 20 drivers collected
+2026-11-15 19:41:11 | INFO     |   2023 R8 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:11 | INFO     | Collecting data for 2023 R9 – Austrian Grand Prix (sprint_shootout)
+2026-11-15 19:41:14 | DEBUG    | Race 2023 R9: 20 drivers, 1 DNFs
+2026-11-15 19:41:18 | DEBUG    | Qualifying 2023 R9: 20 drivers collected
+2026-11-15 19:41:22 | DEBUG    | Sprint 2023 R9: 20 drivers collected
+2026-11-15 19:41:22 | INFO     |   2023 R9 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:22 | INFO     | Collecting data for 2023 R10 – British Grand Prix (conventional)
+2026-11-15 19:41:26 | DEBUG    | Race 2023 R10: 20 drivers, 3 DNFs
+2026-11-15 19:41:29 | DEBUG    | Qualifying 2023 R10: 20 drivers collected
+2026-11-15 19:41:29 | INFO     |   2023 R10 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:29 | INFO     | Collecting data for 2023 R11 – Hungarian Grand Prix (conventional)
+2026-11-15 19:41:32 | DEBUG    | Race 2023 R11: 20 drivers, 3 DNFs
+2026-11-15 19:41:37 | DEBUG    | Qualifying 2023 R11: 20 drivers collected
+2026-11-15 19:41:37 | INFO     |   2023 R11 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:37 | INFO     | Collecting data for 2023 R12 – Belgian Grand Prix (sprint_shootout)
+2026-11-15 19:41:41 | DEBUG    | Race 2023 R12: 20 drivers, 2 DNFs
+2026-11-15 19:41:44 | DEBUG    | Qualifying 2023 R12: 20 drivers collected
+2026-11-15 19:41:47 | DEBUG    | Sprint 2023 R12: 20 drivers collected
+2026-11-15 19:41:47 | INFO     |   2023 R12 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:47 | INFO     | Collecting data for 2023 R13 – Dutch Grand Prix (conventional)
+2026-11-15 19:41:50 | DEBUG    | Race 2023 R13: 20 drivers, 3 DNFs
+2026-11-15 19:41:53 | DEBUG    | Qualifying 2023 R13: 20 drivers collected
+2026-11-15 19:41:53 | INFO     |   2023 R13 – Dutch Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:53 | INFO     | Collecting data for 2023 R14 – Italian Grand Prix (conventional)
+2026-11-15 19:41:56 | DEBUG    | Race 2023 R14: 20 drivers, 2 DNFs
+2026-11-15 19:41:59 | DEBUG    | Qualifying 2023 R14: 20 drivers collected
+2026-11-15 19:41:59 | INFO     |   2023 R14 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:41:59 | INFO     | Collecting data for 2023 R15 – Singapore Grand Prix (conventional)
+2026-11-15 19:42:02 | DEBUG    | Race 2023 R15: 20 drivers, 5 DNFs
+2026-11-15 19:42:05 | DEBUG    | Qualifying 2023 R15: 20 drivers collected
+2026-11-15 19:42:05 | INFO     |   2023 R15 – Singapore Grand Prix: 20 rows merged successfully
+2026-11-15 19:42:05 | INFO     | Collecting data for 2023 R16 – Japanese Grand Prix (conventional)
+2026-11-15 19:42:11 | DEBUG    | Race 2023 R16: 20 drivers, 5 DNFs
+2026-11-15 19:42:14 | DEBUG    | Qualifying 2023 R16: 20 drivers collected
+2026-11-15 19:42:14 | INFO     |   2023 R16 – Japanese Grand Prix: 20 rows merged successfully
+2026-11-15 19:42:15 | INFO     | Collecting data for 2023 R17 – Qatar Grand Prix (sprint_shootout)
+2026-11-15 19:42:18 | DEBUG    | Race 2023 R17: 20 drivers, 3 DNFs
+2026-11-15 19:42:22 | DEBUG    | Qualifying 2023 R17: 20 drivers collected
+2026-11-15 19:42:24 | DEBUG    | Sprint 2023 R17: 20 drivers collected
+2026-11-15 19:42:24 | INFO     |   2023 R17 – Qatar Grand Prix: 20 rows merged successfully
+2026-11-15 19:42:24 | INFO     | Collecting data for 2023 R18 – United States Grand Prix (sprint_shootout)
+2026-11-15 19:42:27 | DEBUG    | Race 2023 R18: 20 drivers, 5 DNFs
+2026-11-15 19:42:29 | DEBUG    | Qualifying 2023 R18: 20 drivers collected
+2026-11-15 19:42:35 | DEBUG    | Sprint 2023 R18: 20 drivers collected
+2026-11-15 19:42:35 | INFO     |   2023 R18 – United States Grand Prix: 20 rows merged successfully
+2026-11-15 19:42:35 | INFO     | Collecting data for 2023 R19 – Mexico City Grand Prix (conventional)
+2026-11-15 19:42:38 | DEBUG    | Race 2023 R19: 20 drivers, 5 DNFs
+2026-11-15 19:42:42 | DEBUG    | Qualifying 2023 R19: 20 drivers collected
+2026-11-15 19:42:42 | INFO     |   2023 R19 – Mexico City Grand Prix: 20 rows merged successfully
+2026-11-15 19:42:42 | INFO     | Collecting data for 2023 R20 – São Paulo Grand Prix (sprint_shootout)
+2026-11-15 19:42:46 | DEBUG    | Race 2023 R20: 20 drivers, 6 DNFs
+2026-11-15 19:42:51 | DEBUG    | Qualifying 2023 R20: 20 drivers collected
+2026-11-15 19:42:56 | DEBUG    | Sprint 2023 R20: 20 drivers collected
+2026-11-15 19:42:56 | INFO     |   2023 R20 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-15 19:42:56 | INFO     | Collecting data for 2023 R21 – Las Vegas Grand Prix (conventional)
+2026-11-15 19:43:00 | DEBUG    | Race 2023 R21: 20 drivers, 3 DNFs
+2026-11-15 19:43:04 | DEBUG    | Qualifying 2023 R21: 20 drivers collected
+2026-11-15 19:43:04 | INFO     |   2023 R21 – Las Vegas Grand Prix: 20 rows merged successfully
+2026-11-15 19:43:04 | INFO     | Collecting data for 2023 R22 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:43:07 | DEBUG    | Race 2023 R22: 20 drivers, 1 DNFs
+2026-11-15 19:43:11 | DEBUG    | Qualifying 2023 R22: 20 drivers collected
+2026-11-15 19:43:11 | INFO     |   2023 R22 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-15 19:43:11 | INFO     | Saved 2023 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2023.csv (440 rows)
+2026-11-15 19:43:11 | INFO     | 2023 season complete: 22 events, 440 rows, 0 failures
+2026-11-15 19:43:11 | INFO     | Fetching event schedule for 2024
+2026-11-15 19:43:11 | INFO     |   24 events found for 2024
+2026-11-15 19:43:11 | INFO     | ============================================================
+2026-11-15 19:43:11 | INFO     | Starting data collection for the 2024 season
+2026-11-15 19:43:11 | INFO     | ============================================================
+2026-11-15 19:43:11 | INFO     | Fetching event schedule for 2024
+2026-11-15 19:43:11 | INFO     |   24 events found for 2024
+2026-11-15 19:43:11 | INFO     | Collecting data for 2024 R1 – Bahrain Grand Prix (conventional)
+2026-11-15 19:43:16 | DEBUG    | Race 2024 R1: 20 drivers, 0 DNFs
+2026-11-15 19:43:19 | DEBUG    | Qualifying 2024 R1: 20 drivers collected
+2026-11-15 19:43:19 | INFO     |   2024 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:43:19 | INFO     | Collecting data for 2024 R2 – Saudi Arabian Grand Prix (conventional)
+2026-11-15 19:43:23 | DEBUG    | Race 2024 R2: 20 drivers, 2 DNFs
+2026-11-15 19:43:26 | DEBUG    | Qualifying 2024 R2: 20 drivers collected
+2026-11-15 19:43:26 | INFO     |   2024 R2 – Saudi Arabian Grand Prix: 20 rows merged successfully
+2026-11-15 19:43:26 | INFO     | Collecting data for 2024 R3 – Australian Grand Prix (conventional)
+2026-11-15 19:43:30 | DEBUG    | Race 2024 R3: 19 drivers, 3 DNFs
+2026-11-15 19:43:33 | DEBUG    | Qualifying 2024 R3: 19 drivers collected
+2026-11-15 19:43:33 | INFO     |   2024 R3 – Australian Grand Prix: 19 rows merged successfully
+2026-11-15 19:43:33 | INFO     | Collecting data for 2024 R4 – Japanese Grand Prix (conventional)
+2026-11-15 19:43:38 | DEBUG    | Race 2024 R4: 20 drivers, 3 DNFs
+2026-11-15 19:43:42 | DEBUG    | Qualifying 2024 R4: 20 drivers collected
+2026-11-15 19:43:42 | INFO     |   2024 R4 – Japanese Grand Prix: 20 rows merged successfully
+2026-11-15 19:43:42 | INFO     | Collecting data for 2024 R5 – Chinese Grand Prix (sprint_qualifying)
+2026-11-15 19:43:46 | DEBUG    | Race 2024 R5: 20 drivers, 3 DNFs
+2026-11-15 19:43:50 | DEBUG    | Qualifying 2024 R5: 20 drivers collected
+2026-11-15 19:43:53 | DEBUG    | Sprint 2024 R5: 20 drivers collected
+2026-11-15 19:43:53 | INFO     |   2024 R5 – Chinese Grand Prix: 20 rows merged successfully
+2026-11-15 19:43:53 | INFO     | Collecting data for 2024 R6 – Miami Grand Prix (sprint_qualifying)
+2026-11-15 19:43:57 | DEBUG    | Race 2024 R6: 20 drivers, 1 DNFs
+2026-11-15 19:44:02 | DEBUG    | Qualifying 2024 R6: 20 drivers collected
+2026-11-15 19:44:05 | DEBUG    | Sprint 2024 R6: 20 drivers collected
+2026-11-15 19:44:05 | INFO     |   2024 R6 – Miami Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:05 | INFO     | Collecting data for 2024 R7 – Emilia Romagna Grand Prix (conventional)
+2026-11-15 19:44:08 | DEBUG    | Race 2024 R7: 20 drivers, 1 DNFs
+2026-11-15 19:44:12 | DEBUG    | Qualifying 2024 R7: 20 drivers collected
+2026-11-15 19:44:12 | INFO     |   2024 R7 – Emilia Romagna Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:12 | INFO     | Collecting data for 2024 R8 – Monaco Grand Prix (conventional)
+2026-11-15 19:44:16 | DEBUG    | Race 2024 R8: 20 drivers, 4 DNFs
+2026-11-15 19:44:19 | DEBUG    | Qualifying 2024 R8: 20 drivers collected
+2026-11-15 19:44:19 | INFO     |   2024 R8 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:19 | INFO     | Collecting data for 2024 R9 – Canadian Grand Prix (conventional)
+2026-11-15 19:44:22 | DEBUG    | Race 2024 R9: 20 drivers, 5 DNFs
+2026-11-15 19:44:27 | DEBUG    | Qualifying 2024 R9: 20 drivers collected
+2026-11-15 19:44:27 | INFO     |   2024 R9 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:27 | INFO     | Collecting data for 2024 R10 – Spanish Grand Prix (conventional)
+2026-11-15 19:44:31 | DEBUG    | Race 2024 R10: 20 drivers, 0 DNFs
+2026-11-15 19:44:35 | DEBUG    | Qualifying 2024 R10: 20 drivers collected
+2026-11-15 19:44:35 | INFO     |   2024 R10 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:35 | INFO     | Collecting data for 2024 R11 – Austrian Grand Prix (sprint_qualifying)
+2026-11-15 19:44:38 | DEBUG    | Race 2024 R11: 20 drivers, 0 DNFs
+2026-11-15 19:44:42 | DEBUG    | Qualifying 2024 R11: 20 drivers collected
+2026-11-15 19:44:46 | DEBUG    | Sprint 2024 R11: 20 drivers collected
+2026-11-15 19:44:46 | INFO     |   2024 R11 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:46 | INFO     | Collecting data for 2024 R12 – British Grand Prix (conventional)
+2026-11-15 19:44:49 | DEBUG    | Race 2024 R12: 20 drivers, 2 DNFs
+2026-11-15 19:44:55 | DEBUG    | Qualifying 2024 R12: 20 drivers collected
+2026-11-15 19:44:55 | INFO     |   2024 R12 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:44:55 | INFO     | Collecting data for 2024 R13 – Hungarian Grand Prix (conventional)
+2026-11-15 19:44:59 | DEBUG    | Race 2024 R13: 20 drivers, 1 DNFs
+2026-11-15 19:45:02 | DEBUG    | Qualifying 2024 R13: 20 drivers collected
+2026-11-15 19:45:02 | INFO     |   2024 R13 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:02 | INFO     | Collecting data for 2024 R14 – Belgian Grand Prix (conventional)
+2026-11-15 19:45:05 | DEBUG    | Race 2024 R14: 20 drivers, 2 DNFs
+2026-11-15 19:45:09 | DEBUG    | Qualifying 2024 R14: 20 drivers collected
+2026-11-15 19:45:09 | INFO     |   2024 R14 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:09 | INFO     | Collecting data for 2024 R15 – Dutch Grand Prix (conventional)
+2026-11-15 19:45:13 | DEBUG    | Race 2024 R15: 20 drivers, 0 DNFs
+2026-11-15 19:45:16 | DEBUG    | Qualifying 2024 R15: 20 drivers collected
+2026-11-15 19:45:16 | INFO     |   2024 R15 – Dutch Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:16 | INFO     | Collecting data for 2024 R16 – Italian Grand Prix (conventional)
+2026-11-15 19:45:21 | DEBUG    | Race 2024 R16: 20 drivers, 1 DNFs
+2026-11-15 19:45:24 | DEBUG    | Qualifying 2024 R16: 20 drivers collected
+2026-11-15 19:45:24 | INFO     |   2024 R16 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:24 | INFO     | Collecting data for 2024 R17 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:45:27 | DEBUG    | Race 2024 R17: 20 drivers, 4 DNFs
+2026-11-15 19:45:30 | DEBUG    | Qualifying 2024 R17: 20 drivers collected
+2026-11-15 19:45:30 | INFO     |   2024 R17 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:30 | INFO     | Collecting data for 2024 R18 – Singapore Grand Prix (conventional)
+2026-11-15 19:45:34 | DEBUG    | Race 2024 R18: 20 drivers, 2 DNFs
+2026-11-15 19:45:37 | DEBUG    | Qualifying 2024 R18: 20 drivers collected
+2026-11-15 19:45:37 | INFO     |   2024 R18 – Singapore Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:37 | INFO     | Collecting data for 2024 R19 – United States Grand Prix (sprint_qualifying)
+2026-11-15 19:45:41 | DEBUG    | Race 2024 R19: 20 drivers, 1 DNFs
+2026-11-15 19:45:44 | DEBUG    | Qualifying 2024 R19: 20 drivers collected
+2026-11-15 19:45:47 | DEBUG    | Sprint 2024 R19: 20 drivers collected
+2026-11-15 19:45:47 | INFO     |   2024 R19 – United States Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:47 | INFO     | Collecting data for 2024 R20 – Mexico City Grand Prix (conventional)
+2026-11-15 19:45:51 | DEBUG    | Race 2024 R20: 20 drivers, 3 DNFs
+2026-11-15 19:45:55 | DEBUG    | Qualifying 2024 R20: 20 drivers collected
+2026-11-15 19:45:55 | INFO     |   2024 R20 – Mexico City Grand Prix: 20 rows merged successfully
+2026-11-15 19:45:55 | INFO     | Collecting data for 2024 R21 – São Paulo Grand Prix (sprint_qualifying)
+2026-11-15 19:46:01 | DEBUG    | Race 2024 R21: 20 drivers, 5 DNFs
+2026-11-15 19:46:05 | DEBUG    | Qualifying 2024 R21: 20 drivers collected
+2026-11-15 19:46:08 | DEBUG    | Sprint 2024 R21: 20 drivers collected
+2026-11-15 19:46:08 | INFO     |   2024 R21 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:08 | INFO     | Collecting data for 2024 R22 – Las Vegas Grand Prix (conventional)
+2026-11-15 19:46:13 | DEBUG    | Race 2024 R22: 20 drivers, 2 DNFs
+2026-11-15 19:46:15 | DEBUG    | Qualifying 2024 R22: 20 drivers collected
+2026-11-15 19:46:15 | INFO     |   2024 R22 – Las Vegas Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:15 | INFO     | Collecting data for 2024 R23 – Qatar Grand Prix (sprint_qualifying)
+2026-11-15 19:46:18 | DEBUG    | Race 2024 R23: 20 drivers, 5 DNFs
+2026-11-15 19:46:22 | DEBUG    | Qualifying 2024 R23: 20 drivers collected
+2026-11-15 19:46:24 | DEBUG    | Sprint 2024 R23: 20 drivers collected
+2026-11-15 19:46:24 | INFO     |   2024 R23 – Qatar Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:25 | INFO     | Collecting data for 2024 R24 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:46:27 | DEBUG    | Race 2024 R24: 20 drivers, 4 DNFs
+2026-11-15 19:46:31 | DEBUG    | Qualifying 2024 R24: 20 drivers collected
+2026-11-15 19:46:31 | INFO     |   2024 R24 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:31 | INFO     | Saved 2024 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2024.csv (479 rows)
+2026-11-15 19:46:31 | INFO     | 2024 season complete: 24 events, 479 rows, 0 failures
+2026-11-15 19:46:31 | INFO     | Fetching event schedule for 2025
+2026-11-15 19:46:31 | INFO     |   24 events found for 2025
+2026-11-15 19:46:31 | INFO     | ============================================================
+2026-11-15 19:46:31 | INFO     | Starting data collection for the 2025 season
+2026-11-15 19:46:31 | INFO     | ============================================================
+2026-11-15 19:46:31 | INFO     | Fetching event schedule for 2025
+2026-11-15 19:46:31 | INFO     |   24 events found for 2025
+2026-11-15 19:46:31 | INFO     | Collecting data for 2025 R1 – Australian Grand Prix (conventional)
+2026-11-15 19:46:34 | DEBUG    | Race 2025 R1: 20 drivers, 6 DNFs
+2026-11-15 19:46:37 | DEBUG    | Qualifying 2025 R1: 20 drivers collected
+2026-11-15 19:46:37 | INFO     |   2025 R1 – Australian Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:37 | INFO     | Collecting data for 2025 R2 – Chinese Grand Prix (sprint_qualifying)
+2026-11-15 19:46:42 | DEBUG    | Race 2025 R2: 20 drivers, 4 DNFs
+2026-11-15 19:46:45 | DEBUG    | Qualifying 2025 R2: 20 drivers collected
+2026-11-15 19:46:48 | DEBUG    | Sprint 2025 R2: 20 drivers collected
+2026-11-15 19:46:49 | INFO     |   2025 R2 – Chinese Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:49 | INFO     | Collecting data for 2025 R3 – Japanese Grand Prix (conventional)
+2026-11-15 19:46:52 | DEBUG    | Race 2025 R3: 20 drivers, 0 DNFs
+2026-11-15 19:46:56 | DEBUG    | Qualifying 2025 R3: 20 drivers collected
+2026-11-15 19:46:56 | INFO     |   2025 R3 – Japanese Grand Prix: 20 rows merged successfully
+2026-11-15 19:46:56 | INFO     | Collecting data for 2025 R4 – Bahrain Grand Prix (conventional)
+2026-11-15 19:46:58 | DEBUG    | Race 2025 R4: 20 drivers, 2 DNFs
+2026-11-15 19:47:02 | DEBUG    | Qualifying 2025 R4: 20 drivers collected
+2026-11-15 19:47:02 | INFO     |   2025 R4 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:02 | INFO     | Collecting data for 2025 R5 – Saudi Arabian Grand Prix (conventional)
+2026-11-15 19:47:05 | DEBUG    | Race 2025 R5: 20 drivers, 2 DNFs
+2026-11-15 19:47:07 | DEBUG    | Qualifying 2025 R5: 20 drivers collected
+2026-11-15 19:47:07 | INFO     |   2025 R5 – Saudi Arabian Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:08 | INFO     | Collecting data for 2025 R6 – Miami Grand Prix (sprint_qualifying)
+2026-11-15 19:47:11 | DEBUG    | Race 2025 R6: 20 drivers, 4 DNFs
+2026-11-15 19:47:15 | DEBUG    | Qualifying 2025 R6: 20 drivers collected
+2026-11-15 19:47:18 | DEBUG    | Sprint 2025 R6: 20 drivers collected
+2026-11-15 19:47:18 | INFO     |   2025 R6 – Miami Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:18 | INFO     | Collecting data for 2025 R7 – Emilia Romagna Grand Prix (conventional)
+2026-11-15 19:47:21 | DEBUG    | Race 2025 R7: 20 drivers, 2 DNFs
+2026-11-15 19:47:27 | DEBUG    | Qualifying 2025 R7: 20 drivers collected
+2026-11-15 19:47:27 | INFO     |   2025 R7 – Emilia Romagna Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:27 | INFO     | Collecting data for 2025 R8 – Monaco Grand Prix (conventional)
+2026-11-15 19:47:30 | DEBUG    | Race 2025 R8: 20 drivers, 2 DNFs
+2026-11-15 19:47:35 | DEBUG    | Qualifying 2025 R8: 20 drivers collected
+2026-11-15 19:47:35 | INFO     |   2025 R8 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:35 | INFO     | Collecting data for 2025 R9 – Spanish Grand Prix (conventional)
+2026-11-15 19:47:38 | DEBUG    | Race 2025 R9: 19 drivers, 2 DNFs
+2026-11-15 19:47:41 | DEBUG    | Qualifying 2025 R9: 20 drivers collected
+2026-11-15 19:47:41 | INFO     |   2025 R9 – Spanish Grand Prix: 19 rows merged successfully
+2026-11-15 19:47:41 | INFO     | Collecting data for 2025 R10 – Canadian Grand Prix (conventional)
+2026-11-15 19:47:44 | DEBUG    | Race 2025 R10: 20 drivers, 3 DNFs
+2026-11-15 19:47:48 | DEBUG    | Qualifying 2025 R10: 20 drivers collected
+2026-11-15 19:47:48 | INFO     |   2025 R10 – Canadian Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:48 | INFO     | Collecting data for 2025 R11 – Austrian Grand Prix (conventional)
+2026-11-15 19:47:51 | DEBUG    | Race 2025 R11: 20 drivers, 4 DNFs
+2026-11-15 19:47:53 | DEBUG    | Qualifying 2025 R11: 20 drivers collected
+2026-11-15 19:47:53 | INFO     |   2025 R11 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-15 19:47:54 | INFO     | Collecting data for 2025 R12 – British Grand Prix (conventional)
+2026-11-15 19:47:57 | DEBUG    | Race 2025 R12: 20 drivers, 5 DNFs
+2026-11-15 19:48:00 | DEBUG    | Qualifying 2025 R12: 20 drivers collected
+2026-11-15 19:48:00 | INFO     |   2025 R12 – British Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:00 | INFO     | Collecting data for 2025 R13 – Belgian Grand Prix (sprint_qualifying)
+2026-11-15 19:48:04 | DEBUG    | Race 2025 R13: 20 drivers, 0 DNFs
+2026-11-15 19:48:08 | DEBUG    | Qualifying 2025 R13: 20 drivers collected
+2026-11-15 19:48:12 | DEBUG    | Sprint 2025 R13: 20 drivers collected
+2026-11-15 19:48:12 | INFO     |   2025 R13 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:12 | INFO     | Collecting data for 2025 R14 – Hungarian Grand Prix (conventional)
+2026-11-15 19:48:18 | DEBUG    | Race 2025 R14: 20 drivers, 1 DNFs
+2026-11-15 19:48:22 | DEBUG    | Qualifying 2025 R14: 20 drivers collected
+2026-11-15 19:48:22 | INFO     |   2025 R14 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:22 | INFO     | Collecting data for 2025 R15 – Dutch Grand Prix (conventional)
+2026-11-15 19:48:27 | DEBUG    | Race 2025 R15: 20 drivers, 3 DNFs
+2026-11-15 19:48:32 | DEBUG    | Qualifying 2025 R15: 20 drivers collected
+2026-11-15 19:48:32 | INFO     |   2025 R15 – Dutch Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:32 | INFO     | Collecting data for 2025 R16 – Italian Grand Prix (conventional)
+2026-11-15 19:48:37 | DEBUG    | Race 2025 R16: 20 drivers, 2 DNFs
+2026-11-15 19:48:40 | DEBUG    | Qualifying 2025 R16: 20 drivers collected
+2026-11-15 19:48:40 | INFO     |   2025 R16 – Italian Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:40 | INFO     | Collecting data for 2025 R17 – Azerbaijan Grand Prix (conventional)
+2026-11-15 19:48:44 | DEBUG    | Race 2025 R17: 20 drivers, 1 DNFs
+2026-11-15 19:48:49 | DEBUG    | Qualifying 2025 R17: 20 drivers collected
+2026-11-15 19:48:49 | INFO     |   2025 R17 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:49 | INFO     | Collecting data for 2025 R18 – Singapore Grand Prix (conventional)
+2026-11-15 19:48:52 | DEBUG    | Race 2025 R18: 20 drivers, 0 DNFs
+2026-11-15 19:48:56 | DEBUG    | Qualifying 2025 R18: 20 drivers collected
+2026-11-15 19:48:56 | INFO     |   2025 R18 – Singapore Grand Prix: 20 rows merged successfully
+2026-11-15 19:48:56 | INFO     | Collecting data for 2025 R19 – United States Grand Prix (sprint_qualifying)
+2026-11-15 19:49:02 | DEBUG    | Race 2025 R19: 20 drivers, 1 DNFs
+2026-11-15 19:49:06 | DEBUG    | Qualifying 2025 R19: 20 drivers collected
+2026-11-15 19:49:18 | DEBUG    | Sprint 2025 R19: 20 drivers collected
+2026-11-15 19:49:18 | INFO     |   2025 R19 – United States Grand Prix: 20 rows merged successfully
+2026-11-15 19:49:18 | INFO     | Collecting data for 2025 R20 – Mexico City Grand Prix (conventional)
+2026-11-15 19:49:22 | DEBUG    | Race 2025 R20: 20 drivers, 4 DNFs
+2026-11-15 19:49:25 | DEBUG    | Qualifying 2025 R20: 20 drivers collected
+2026-11-15 19:49:25 | INFO     |   2025 R20 – Mexico City Grand Prix: 20 rows merged successfully
+2026-11-15 19:49:25 | INFO     | Collecting data for 2025 R21 – São Paulo Grand Prix (sprint_qualifying)
+2026-11-15 19:49:33 | DEBUG    | Race 2025 R21: 20 drivers, 3 DNFs
+2026-11-15 19:49:38 | DEBUG    | Qualifying 2025 R21: 19 drivers collected
+2026-11-15 19:49:42 | DEBUG    | Sprint 2025 R21: 20 drivers collected
+2026-11-15 19:49:42 | INFO     |   2025 R21 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-15 19:49:42 | INFO     | Collecting data for 2025 R22 – Las Vegas Grand Prix (conventional)
+2026-11-15 19:49:46 | DEBUG    | Race 2025 R22: 20 drivers, 5 DNFs
+2026-11-15 19:49:49 | DEBUG    | Qualifying 2025 R22: 20 drivers collected
+2026-11-15 19:49:49 | INFO     |   2025 R22 – Las Vegas Grand Prix: 20 rows merged successfully
+2026-11-15 19:49:50 | INFO     | Collecting data for 2025 R23 – Qatar Grand Prix (sprint_qualifying)
+2026-11-15 19:49:54 | DEBUG    | Race 2025 R23: 20 drivers, 4 DNFs
+2026-11-15 19:50:00 | DEBUG    | Qualifying 2025 R23: 20 drivers collected
+2026-11-15 19:50:03 | DEBUG    | Sprint 2025 R23: 20 drivers collected
+2026-11-15 19:50:03 | INFO     |   2025 R23 – Qatar Grand Prix: 20 rows merged successfully
+2026-11-15 19:50:03 | INFO     | Collecting data for 2025 R24 – Abu Dhabi Grand Prix (conventional)
+2026-11-15 19:50:09 | DEBUG    | Race 2025 R24: 20 drivers, 0 DNFs
+2026-11-15 19:50:14 | DEBUG    | Qualifying 2025 R24: 20 drivers collected
+2026-11-15 19:50:14 | INFO     |   2025 R24 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-15 19:50:14 | INFO     | Saved 2025 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2025.csv (479 rows)
+2026-11-15 19:50:14 | INFO     | 2025 season complete: 24 events, 479 rows, 0 failures
+2026-11-15 19:50:14 | INFO     | Master files saved to E:\OneDrive\Desktop\f1-race-replay-main\data\raw
+2026-11-15 19:50:14 | INFO     |   race_results.csv       : 2978 rows
+2026-11-15 19:50:14 | INFO     |   qualifying_results.csv : 2978 rows
+2026-11-15 19:50:14 | INFO     |   sprint_results.csv     : 420 rows
+2026-11-15 19:50:14 | INFO     |   events.csv             : 173 rows
+2026-11-15 19:50:14 | INFO     |   master historical      : 2978 rows
+2026-11-22 19:37:40 | INFO     | ============================================================
+2026-11-22 19:37:40 | INFO     | F1 Data Collection Pipeline – Starting
+2026-11-22 19:37:40 | INFO     | ============================================================
+2026-11-22 19:37:40 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-22 19:37:40 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-22 19:37:40 | INFO     | Fetching event schedule for 2021
+2026-11-22 19:37:40 | INFO     |   22 events found for 2021
+2026-11-22 19:37:40 | INFO     | ============================================================
+2026-11-22 19:37:40 | INFO     | Starting data collection for the 2021 season
+2026-11-22 19:37:40 | INFO     | ============================================================
+2026-11-22 19:37:40 | INFO     | Fetching event schedule for 2021
+2026-11-22 19:37:40 | INFO     |   22 events found for 2021
+2026-11-22 19:37:40 | INFO     | Collecting data for 2021 R1 – Bahrain Grand Prix (conventional)
+2026-11-22 19:37:40 | DEBUG    | Race 2021 R1: 20 drivers, 4 DNFs
+2026-11-22 19:37:42 | DEBUG    | Qualifying 2021 R1: 20 drivers collected
+2026-11-22 19:37:42 | INFO     |   2021 R1 – Bahrain Grand Prix: 20 rows merged successfully
+2026-11-22 19:37:42 | INFO     | Collecting data for 2021 R2 – Emilia Romagna Grand Prix (conventional)
+2026-11-22 19:37:44 | DEBUG    | Race 2021 R2: 20 drivers, 4 DNFs
+2026-11-22 19:37:47 | DEBUG    | Qualifying 2021 R2: 20 drivers collected
+2026-11-22 19:37:47 | INFO     |   2021 R2 – Emilia Romagna Grand Prix: 20 rows merged successfully
+2026-11-22 19:37:47 | INFO     | Collecting data for 2021 R3 – Portuguese Grand Prix (conventional)
+2026-11-22 19:37:49 | DEBUG    | Race 2021 R3: 20 drivers, 1 DNFs
+2026-11-22 19:37:51 | DEBUG    | Qualifying 2021 R3: 20 drivers collected
+2026-11-22 19:37:51 | INFO     |   2021 R3 – Portuguese Grand Prix: 20 rows merged successfully
+2026-11-22 19:37:52 | INFO     | Collecting data for 2021 R4 – Spanish Grand Prix (conventional)
+2026-11-22 19:37:53 | DEBUG    | Race 2021 R4: 20 drivers, 1 DNFs
+2026-11-22 19:37:57 | DEBUG    | Qualifying 2021 R4: 20 drivers collected
+2026-11-22 19:37:57 | INFO     |   2021 R4 – Spanish Grand Prix: 20 rows merged successfully
+2026-11-22 19:37:57 | INFO     | Collecting data for 2021 R5 – Monaco Grand Prix (conventional)
+2026-11-22 19:37:59 | DEBUG    | Race 2021 R5: 20 drivers, 2 DNFs
+2026-11-22 19:38:00 | DEBUG    | Qualifying 2021 R5: 20 drivers collected
+2026-11-22 19:38:00 | INFO     |   2021 R5 – Monaco Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:00 | INFO     | Collecting data for 2021 R6 – Azerbaijan Grand Prix (conventional)
+2026-11-22 19:38:03 | DEBUG    | Race 2021 R6: 20 drivers, 4 DNFs
+2026-11-22 19:38:05 | DEBUG    | Qualifying 2021 R6: 20 drivers collected
+2026-11-22 19:38:05 | INFO     |   2021 R6 – Azerbaijan Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:05 | INFO     | Collecting data for 2021 R7 – French Grand Prix (conventional)
+2026-11-22 19:38:07 | DEBUG    | Race 2021 R7: 20 drivers, 0 DNFs
+2026-11-22 19:38:10 | DEBUG    | Qualifying 2021 R7: 20 drivers collected
+2026-11-22 19:38:10 | INFO     |   2021 R7 – French Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:10 | INFO     | Collecting data for 2021 R8 – Styrian Grand Prix (conventional)
+2026-11-22 19:38:12 | DEBUG    | Race 2021 R8: 20 drivers, 2 DNFs
+2026-11-22 19:38:14 | DEBUG    | Qualifying 2021 R8: 20 drivers collected
+2026-11-22 19:38:14 | INFO     |   2021 R8 – Styrian Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:14 | INFO     | Collecting data for 2021 R9 – Austrian Grand Prix (conventional)
+2026-11-22 19:38:16 | DEBUG    | Race 2021 R9: 20 drivers, 2 DNFs
+2026-11-22 19:38:18 | DEBUG    | Qualifying 2021 R9: 20 drivers collected
+2026-11-22 19:38:18 | INFO     |   2021 R9 – Austrian Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:18 | INFO     | Collecting data for 2021 R10 – British Grand Prix (sprint)
+2026-11-22 19:38:20 | DEBUG    | Race 2021 R10: 20 drivers, 2 DNFs
+2026-11-22 19:38:22 | DEBUG    | Qualifying 2021 R10: 20 drivers collected
+2026-11-22 19:38:24 | DEBUG    | Sprint 2021 R10: 20 drivers collected
+2026-11-22 19:38:24 | INFO     |   2021 R10 – British Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:24 | INFO     | Collecting data for 2021 R11 – Hungarian Grand Prix (conventional)
+2026-11-22 19:38:26 | DEBUG    | Race 2021 R11: 20 drivers, 7 DNFs
+2026-11-22 19:38:28 | DEBUG    | Qualifying 2021 R11: 20 drivers collected
+2026-11-22 19:38:28 | INFO     |   2021 R11 – Hungarian Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:28 | INFO     | Collecting data for 2021 R12 – Belgian Grand Prix (conventional)
+2026-11-22 19:38:30 | DEBUG    | Race 2021 R12: 20 drivers, 0 DNFs
+2026-11-22 19:38:32 | DEBUG    | Qualifying 2021 R12: 20 drivers collected
+2026-11-22 19:38:32 | INFO     |   2021 R12 – Belgian Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:32 | INFO     | Collecting data for 2021 R13 – Dutch Grand Prix (conventional)
+2026-11-22 19:38:34 | DEBUG    | Race 2021 R13: 20 drivers, 3 DNFs
+2026-11-22 19:38:37 | DEBUG    | Qualifying 2021 R13: 20 drivers collected
+2026-11-22 19:38:37 | INFO     |   2021 R13 – Dutch Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:37 | INFO     | Collecting data for 2021 R14 – Italian Grand Prix (sprint)
+2026-11-22 19:38:39 | DEBUG    | Race 2021 R14: 20 drivers, 5 DNFs
+2026-11-22 19:38:41 | DEBUG    | Qualifying 2021 R14: 20 drivers collected
+2026-11-22 19:38:43 | DEBUG    | Sprint 2021 R14: 20 drivers collected
+2026-11-22 19:38:43 | INFO     |   2021 R14 – Italian Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:43 | INFO     | Collecting data for 2021 R15 – Russian Grand Prix (conventional)
+2026-11-22 19:38:45 | DEBUG    | Race 2021 R15: 20 drivers, 2 DNFs
+2026-11-22 19:38:48 | DEBUG    | Qualifying 2021 R15: 20 drivers collected
+2026-11-22 19:38:48 | INFO     |   2021 R15 – Russian Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:48 | INFO     | Collecting data for 2021 R16 – Turkish Grand Prix (conventional)
+2026-11-22 19:38:51 | DEBUG    | Race 2021 R16: 20 drivers, 0 DNFs
+2026-11-22 19:38:53 | DEBUG    | Qualifying 2021 R16: 20 drivers collected
+2026-11-22 19:38:53 | INFO     |   2021 R16 – Turkish Grand Prix: 20 rows merged successfully
+2026-11-22 19:38:53 | INFO     | Collecting data for 2021 R17 – United States Grand Prix (conventional)
+2026-11-22 19:38:58 | DEBUG    | Race 2021 R17: 20 drivers, 3 DNFs
+2026-11-22 19:39:01 | DEBUG    | Qualifying 2021 R17: 20 drivers collected
+2026-11-22 19:39:01 | INFO     |   2021 R17 – United States Grand Prix: 20 rows merged successfully
+2026-11-22 19:39:01 | INFO     | Collecting data for 2021 R18 – Mexico City Grand Prix (conventional)
+2026-11-22 19:39:03 | DEBUG    | Race 2021 R18: 20 drivers, 2 DNFs
+2026-11-22 19:39:05 | DEBUG    | Qualifying 2021 R18: 20 drivers collected
+2026-11-22 19:39:05 | INFO     |   2021 R18 – Mexico City Grand Prix: 20 rows merged successfully
+2026-11-22 19:39:05 | INFO     | Collecting data for 2021 R19 – São Paulo Grand Prix (sprint)
+2026-11-22 19:39:07 | DEBUG    | Race 2021 R19: 20 drivers, 2 DNFs
+2026-11-22 19:39:10 | DEBUG    | Qualifying 2021 R19: 20 drivers collected
+2026-11-22 19:39:11 | DEBUG    | Sprint 2021 R19: 20 drivers collected
+2026-11-22 19:39:11 | INFO     |   2021 R19 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-22 19:39:11 | INFO     | Collecting data for 2021 R20 – Qatar Grand Prix (conventional)
+2026-11-22 19:39:13 | DEBUG    | Race 2021 R20: 20 drivers, 2 DNFs
+2026-11-22 19:39:15 | DEBUG    | Qualifying 2021 R20: 20 drivers collected
+2026-11-22 19:39:15 | INFO     |   2021 R20 – Qatar Grand Prix: 20 rows merged successfully
+2026-11-22 19:39:15 | INFO     | Collecting data for 2021 R21 – Saudi Arabian Grand Prix (conventional)
+2026-11-22 19:39:17 | DEBUG    | Race 2021 R21: 20 drivers, 5 DNFs
+2026-11-22 19:39:20 | DEBUG    | Qualifying 2021 R21: 20 drivers collected
+2026-11-22 19:39:20 | INFO     |   2021 R21 – Saudi Arabian Grand Prix: 20 rows merged successfully
+2026-11-22 19:39:20 | INFO     | Collecting data for 2021 R22 – Abu Dhabi Grand Prix (conventional)
+2026-11-22 19:39:22 | DEBUG    | Race 2021 R22: 20 drivers, 6 DNFs
+2026-11-22 19:39:25 | DEBUG    | Qualifying 2021 R22: 20 drivers collected
+2026-11-22 19:39:25 | INFO     |   2021 R22 – Abu Dhabi Grand Prix: 20 rows merged successfully
+2026-11-22 19:39:26 | INFO     | Saved 2021 season data to E:\OneDrive\Desktop\f1-race-replay-main\data\raw\seasons\season_2021.csv (440 rows)
+2026-11-22 19:39:26 | INFO     | 2021 season complete: 22 events, 440 rows, 0 failures
+2026-11-22 19:39:26 | INFO     | Master files saved to E:\OneDrive\Desktop\f1-race-replay-main\data\raw
+2026-11-22 19:39:26 | INFO     |   race_results.csv       : 440 rows
+2026-11-22 19:39:26 | INFO     |   qualifying_results.csv : 440 rows
+2026-11-22 19:39:26 | INFO     |   sprint_results.csv     : 60 rows
+2026-11-22 19:39:26 | INFO     |   events.csv             : 22 rows
+2026-11-22 19:39:26 | INFO     |   master historical      : 440 rows
+2026-11-22 19:42:38 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-22 19:42:38 | INFO     | Collecting data for 2022 R21 – São Paulo Grand Prix (sprint)
+2026-11-22 19:42:38 | DEBUG    | Race 2022 R21: 20 drivers, 3 DNFs
+2026-11-22 19:42:39 | DEBUG    | Qualifying 2022 R21: 20 drivers collected
+2026-11-22 19:42:40 | DEBUG    | Sprint 2022 R21: 20 drivers collected
+2026-11-22 19:42:40 | INFO     |   2022 R21 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-22 19:42:54 | INFO     | FastF1 cache enabled at E:\OneDrive\Desktop\f1-race-replay-main\data\cache
+2026-11-22 19:42:54 | INFO     | Collecting data for 2022 R21 – São Paulo Grand Prix (sprint)
+2026-11-22 19:42:54 | DEBUG    | Race 2022 R21: 20 drivers, 3 DNFs
+2026-11-22 19:42:54 | DEBUG    | Qualifying 2022 R21: 20 drivers collected
+2026-11-22 19:42:54 | DEBUG    | Sprint 2022 R21: 20 drivers collected
+2026-11-22 19:42:54 | INFO     |   2022 R21 – São Paulo Grand Prix: 20 rows merged successfully
+2026-11-22 19:52:52 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-0\test_configure_cache_creates_d0\f1_cache
+2026-11-22 19:52:52 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-0\test_configure_cache_existing_0\f1_cache
+2026-11-22 19:52:52 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 19:52:52 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 19:52:52 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 19:52:52 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 19:52:52 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 19:52:52 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 19:53:43 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-1\test_configure_cache_creates_d0\f1_cache
+2026-11-22 19:53:43 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-1\test_configure_cache_existing_0\f1_cache
+2026-11-22 19:53:43 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 19:53:43 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 19:53:43 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 19:53:43 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 19:53:43 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 19:53:43 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 20:54:37 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-2\test_configure_cache_creates_d0\f1_cache
+2026-11-22 20:54:37 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-2\test_configure_cache_existing_0\f1_cache
+2026-11-22 20:54:37 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 20:54:37 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 20:54:37 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 20:54:37 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 20:54:37 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 20:54:37 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:09:05 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-3\test_configure_cache_creates_d0\f1_cache
+2026-11-22 21:09:05 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-3\test_configure_cache_existing_0\f1_cache
+2026-11-22 21:09:05 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:09:05 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 21:09:05 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:09:05 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:09:05 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:09:05 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:21:01 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-4\test_configure_cache_creates_d0\f1_cache
+2026-11-22 21:21:01 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-4\test_configure_cache_existing_0\f1_cache
+2026-11-22 21:21:01 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:21:02 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 21:21:02 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:21:02 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:21:02 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:21:02 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:32:38 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-5\test_configure_cache_creates_d0\f1_cache
+2026-11-22 21:32:38 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-5\test_configure_cache_existing_0\f1_cache
+2026-11-22 21:32:38 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:32:38 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 21:32:38 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:32:38 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:32:38 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:32:38 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:42:06 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-6\test_configure_cache_creates_d0\f1_cache
+2026-11-22 21:42:06 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-6\test_configure_cache_existing_0\f1_cache
+2026-11-22 21:42:06 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:42:06 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 21:42:06 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:42:06 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:42:06 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:42:06 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:44:08 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-7\test_configure_cache_creates_d0\f1_cache
+2026-11-22 21:44:08 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-7\test_configure_cache_existing_0\f1_cache
+2026-11-22 21:44:08 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:44:08 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 21:44:08 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:44:08 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:44:08 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:44:08 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:50:10 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-8\test_configure_cache_creates_d0\f1_cache
+2026-11-22 21:50:10 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-8\test_configure_cache_existing_0\f1_cache
+2026-11-22 21:50:10 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:50:10 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 21:50:10 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 21:50:10 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:50:10 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 21:50:10 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 22:06:27 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-9\test_configure_cache_creates_d0\f1_cache
+2026-11-22 22:06:27 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-9\test_configure_cache_existing_0\f1_cache
+2026-11-22 22:06:27 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 22:06:27 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-22 22:06:27 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-22 22:06:27 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 22:06:27 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-22 22:06:27 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-24 18:45:59 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-10\test_configure_cache_creates_d0\f1_cache
+2026-11-24 18:45:59 | INFO     | FastF1 cache enabled at C:\Users\HP\AppData\Local\Temp\pytest-of-HP\pytest-10\test_configure_cache_existing_0\f1_cache
+2026-11-24 18:45:59 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-24 18:45:59 | DEBUG    | Race 2024 R1: 3 drivers, 1 DNFs
+2026-11-24 18:45:59 | DEBUG    | Race 2024 R1: 3 drivers, 0 DNFs
+2026-11-24 18:45:59 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-24 18:45:59 | DEBUG    | Qualifying 2024 R1: 3 drivers collected
+2026-11-24 18:45:59 | DEBUG    | Qualifying 2024 R1: 3 drivers collected

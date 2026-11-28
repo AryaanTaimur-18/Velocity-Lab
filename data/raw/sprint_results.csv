@@ -1,0 +1,481 @@
+Season,Year,Round,RoundNumber,EventName,DriverNumber,DriverId,Abbreviation,FullName,TeamName,SprintPosition,SprintPoints,SprintStatus,SprintGridPosition
+2021,2021,10,10,British Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,2.0,2.0,Finished,1.0
+2021,2021,10,10,British Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,4.0,0.0,Finished,4.0
+2021,2021,10,10,British Grand Prix,77,bottas,BOT,Valtteri Bottas,Mercedes,3.0,1.0,Finished,3.0
+2021,2021,10,10,British Grand Prix,4,norris,NOR,Lando Norris,McLaren,5.0,0.0,Finished,6.0
+2021,2021,10,10,British Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,McLaren,6.0,0.0,Finished,7.0
+2021,2021,10,10,British Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,11.0,0.0,Finished,9.0
+2021,2021,10,10,British Grand Prix,14,alonso,ALO,Fernando Alonso,Alpine,7.0,0.0,Finished,11.0
+2021,2021,10,10,British Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,14.0,0.0,Finished,15.0
+2021,2021,10,10,British Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine,10.0,0.0,Finished,13.0
+2021,2021,10,10,British Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,16.0,0.0,Finished,16.0
+2021,2021,10,10,British Grand Prix,10,gasly,GAS,Pierre Gasly,AlphaTauri,12.0,0.0,Finished,12.0
+2021,2021,10,10,British Grand Prix,63,russell,RUS,George Russell,Williams,9.0,0.0,Finished,8.0
+2021,2021,10,10,British Grand Prix,99,giovinazzi,GIO,Antonio Giovinazzi,Alfa Romeo Racing,15.0,0.0,Finished,14.0
+2021,2021,10,10,British Grand Prix,6,latifi,LAT,Nicholas Latifi,Williams,17.0,0.0,Finished,18.0
+2021,2021,10,10,British Grand Prix,7,raikkonen,RAI,Kimi Räikkönen,Alfa Romeo Racing,13.0,0.0,Finished,17.0
+2021,2021,10,10,British Grand Prix,11,perez,PER,Sergio Perez,Red Bull Racing,20.0,0.0,Vibrations,5.0
+2021,2021,10,10,British Grand Prix,9,mazepin,MAZ,Nikita Mazepin,Haas F1 Team,19.0,0.0,Finished,20.0
+2021,2021,10,10,British Grand Prix,47,mick_schumacher,MSC,Mick Schumacher,Haas F1 Team,18.0,0.0,Finished,19.0
+2021,2021,10,10,British Grand Prix,5,vettel,VET,Sebastian Vettel,Aston Martin,8.0,0.0,Finished,10.0
+2021,2021,10,10,British Grand Prix,33,max_verstappen,VER,Max Verstappen,Red Bull Racing,1.0,3.0,Finished,2.0
+2021,2021,14,14,Italian Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,McLaren,3.0,1.0,Finished,5.0
+2021,2021,14,14,Italian Grand Prix,4,norris,NOR,Lando Norris,McLaren,4.0,0.0,Finished,4.0
+2021,2021,14,14,Italian Grand Prix,77,bottas,BOT,Valtteri Bottas,Mercedes,1.0,3.0,Finished,1.0
+2021,2021,14,14,Italian Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,6.0,0.0,Finished,8.0
+2021,2021,14,14,Italian Grand Prix,11,perez,PER,Sergio Perez,Red Bull Racing,9.0,0.0,Finished,9.0
+2021,2021,14,14,Italian Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,7.0,0.0,Finished,7.0
+2021,2021,14,14,Italian Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,10.0,0.0,Finished,12.0
+2021,2021,14,14,Italian Grand Prix,14,alonso,ALO,Fernando Alonso,Alpine,11.0,0.0,Finished,13.0
+2021,2021,14,14,Italian Grand Prix,63,russell,RUS,George Russell,Williams,15.0,0.0,Finished,15.0
+2021,2021,14,14,Italian Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine,13.0,0.0,Finished,14.0
+2021,2021,14,14,Italian Grand Prix,6,latifi,LAT,Nicholas Latifi,Williams,14.0,0.0,Finished,16.0
+2021,2021,14,14,Italian Grand Prix,5,vettel,VET,Sebastian Vettel,Aston Martin,12.0,0.0,Finished,11.0
+2021,2021,14,14,Italian Grand Prix,99,giovinazzi,GIO,Antonio Giovinazzi,Alfa Romeo Racing,8.0,0.0,Finished,10.0
+2021,2021,14,14,Italian Grand Prix,88,kubica,KUB,Robert Kubica,Alfa Romeo Racing,18.0,0.0,Finished,19.0
+2021,2021,14,14,Italian Grand Prix,47,mick_schumacher,MSC,Mick Schumacher,Haas F1 Team,19.0,0.0,Finished,18.0
+2021,2021,14,14,Italian Grand Prix,9,mazepin,MAZ,Nikita Mazepin,Haas F1 Team,17.0,0.0,Finished,20.0
+2021,2021,14,14,Italian Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,5.0,0.0,Finished,2.0
+2021,2021,14,14,Italian Grand Prix,33,max_verstappen,VER,Max Verstappen,Red Bull Racing,2.0,2.0,Finished,3.0
+2021,2021,14,14,Italian Grand Prix,10,gasly,GAS,Pierre Gasly,AlphaTauri,20.0,0.0,Accident,6.0
+2021,2021,14,14,Italian Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,16.0,0.0,Finished,17.0
+2021,2021,19,19,São Paulo Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,5.0,0.0,Finished,20.0
+2021,2021,19,19,São Paulo Grand Prix,33,max_verstappen,VER,Max Verstappen,Red Bull Racing,2.0,2.0,Finished,1.0
+2021,2021,19,19,São Paulo Grand Prix,77,bottas,BOT,Valtteri Bottas,Mercedes,1.0,3.0,Finished,2.0
+2021,2021,19,19,São Paulo Grand Prix,11,perez,PER,Sergio Perez,Red Bull Racing,4.0,0.0,Finished,3.0
+2021,2021,19,19,São Paulo Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,7.0,0.0,Finished,6.0
+2021,2021,19,19,São Paulo Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,3.0,1.0,Finished,5.0
+2021,2021,19,19,São Paulo Grand Prix,10,gasly,GAS,Pierre Gasly,AlphaTauri,8.0,0.0,Finished,4.0
+2021,2021,19,19,São Paulo Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine,9.0,0.0,Finished,10.0
+2021,2021,19,19,São Paulo Grand Prix,14,alonso,ALO,Fernando Alonso,Alpine,12.0,0.0,Finished,9.0
+2021,2021,19,19,São Paulo Grand Prix,4,norris,NOR,Lando Norris,McLaren,6.0,0.0,Finished,7.0
+2021,2021,19,19,São Paulo Grand Prix,5,vettel,VET,Sebastian Vettel,Aston Martin,10.0,0.0,Finished,11.0
+2021,2021,19,19,São Paulo Grand Prix,7,raikkonen,RAI,Kimi Räikkönen,Alfa Romeo Racing,18.0,0.0,Finished,13.0
+2021,2021,19,19,São Paulo Grand Prix,63,russell,RUS,George Russell,Williams,17.0,0.0,Finished,17.0
+2021,2021,19,19,São Paulo Grand Prix,99,giovinazzi,GIO,Antonio Giovinazzi,Alfa Romeo Racing,13.0,0.0,Finished,14.0
+2021,2021,19,19,São Paulo Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,15.0,0.0,Finished,12.0
+2021,2021,19,19,São Paulo Grand Prix,6,latifi,LAT,Nicholas Latifi,Williams,16.0,0.0,Finished,16.0
+2021,2021,19,19,São Paulo Grand Prix,9,mazepin,MAZ,Nikita Mazepin,Haas F1 Team,20.0,0.0,Finished,19.0
+2021,2021,19,19,São Paulo Grand Prix,47,mick_schumacher,MSC,Mick Schumacher,Haas F1 Team,19.0,0.0,Finished,18.0
+2021,2021,19,19,São Paulo Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,McLaren,11.0,0.0,Finished,8.0
+2021,2021,19,19,São Paulo Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,14.0,0.0,Finished,15.0
+2022,2022,4,4,Emilia Romagna Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull Racing,1.0,8.0,Finished,1.0
+2022,2022,4,4,Emilia Romagna Grand Prix,11,perez,PER,Sergio Perez,Red Bull Racing,3.0,6.0,Finished,7.0
+2022,2022,4,4,Emilia Romagna Grand Prix,4,norris,NOR,Lando Norris,McLaren,5.0,4.0,Finished,3.0
+2022,2022,4,4,Emilia Romagna Grand Prix,63,russell,RUS,George Russell,Mercedes,11.0,0.0,Finished,11.0
+2022,2022,4,4,Emilia Romagna Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,7.0,2.0,Finished,8.0
+2022,2022,4,4,Emilia Romagna Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,2.0,7.0,Finished,2.0
+2022,2022,4,4,Emilia Romagna Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,12.0,0.0,Finished,16.0
+2022,2022,4,4,Emilia Romagna Grand Prix,5,vettel,VET,Sebastian Vettel,Aston Martin,13.0,0.0,Finished,9.0
+2022,2022,4,4,Emilia Romagna Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,8.0,1.0,Finished,4.0
+2022,2022,4,4,Emilia Romagna Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,15.0,0.0,Finished,15.0
+2022,2022,4,4,Emilia Romagna Grand Prix,23,albon,ALB,Alexander Albon,Williams,18.0,0.0,Finished,20.0
+2022,2022,4,4,Emilia Romagna Grand Prix,10,gasly,GAS,Pierre Gasly,AlphaTauri,17.0,0.0,Finished,17.0
+2022,2022,4,4,Emilia Romagna Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,14.0,0.0,Finished,13.0
+2022,2022,4,4,Emilia Romagna Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine,16.0,0.0,Finished,19.0
+2022,2022,4,4,Emilia Romagna Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,20.0,0.0,Retired,0.0
+2022,2022,4,4,Emilia Romagna Grand Prix,6,latifi,LAT,Nicholas Latifi,Williams,19.0,0.0,Finished,18.0
+2022,2022,4,4,Emilia Romagna Grand Prix,47,mick_schumacher,MSC,Mick Schumacher,Haas F1 Team,10.0,0.0,Finished,12.0
+2022,2022,4,4,Emilia Romagna Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,McLaren,6.0,3.0,Finished,6.0
+2022,2022,4,4,Emilia Romagna Grand Prix,14,alonso,ALO,Fernando Alonso,Alpine,9.0,0.0,Finished,5.0
+2022,2022,4,4,Emilia Romagna Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,4.0,5.0,Finished,10.0
+2022,2022,11,11,Austrian Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,2.0,7.0,Finished,2.0
+2022,2022,11,11,Austrian Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull Racing,1.0,8.0,Finished,1.0
+2022,2022,11,11,Austrian Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,8.0,1.0,Finished,9.0
+2022,2022,11,11,Austrian Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,4.0
+2022,2022,11,11,Austrian Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine,6.0,3.0,Finished,5.0
+2022,2022,11,11,Austrian Grand Prix,47,mick_schumacher,MSC,Mick Schumacher,Haas F1 Team,9.0,0.0,Finished,7.0
+2022,2022,11,11,Austrian Grand Prix,4,norris,NOR,Lando Norris,McLaren,11.0,0.0,Finished,15.0
+2022,2022,11,11,Austrian Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,7.0,2.0,Finished,6.0
+2022,2022,11,11,Austrian Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,McLaren,12.0,0.0,Finished,16.0
+2022,2022,11,11,Austrian Grand Prix,14,alonso,ALO,Fernando Alonso,Alpine,20.0,0.0,Electrical,8.0
+2022,2022,11,11,Austrian Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,10.0,0.0,Finished,12.0
+2022,2022,11,11,Austrian Grand Prix,23,albon,ALB,Alexander Albon,Williams,16.0,0.0,Finished,11.0
+2022,2022,11,11,Austrian Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,13.0,0.0,Finished,17.0
+2022,2022,11,11,Austrian Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,14.0,0.0,Finished,18.0
+2022,2022,11,11,Austrian Grand Prix,10,gasly,GAS,Pierre Gasly,AlphaTauri,15.0,0.0,Finished,10.0
+2022,2022,11,11,Austrian Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,17.0,0.0,Finished,14.0
+2022,2022,11,11,Austrian Grand Prix,5,vettel,VET,Sebastian Vettel,Aston Martin,19.0,0.0,Collision damage,20.0
+2022,2022,11,11,Austrian Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,3.0,6.0,Finished,3.0
+2022,2022,11,11,Austrian Grand Prix,6,latifi,LAT,Nicholas Latifi,Williams,18.0,0.0,Finished,19.0
+2022,2022,11,11,Austrian Grand Prix,11,perez,PER,Sergio Perez,Red Bull Racing,5.0,4.0,Finished,13.0
+2022,2022,21,21,São Paulo Grand Prix,63,russell,RUS,George Russell,Mercedes,1.0,8.0,Finished,3.0
+2022,2022,21,21,São Paulo Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,3.0,6.0,Finished,8.0
+2022,2022,21,21,São Paulo Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,2.0,7.0,Finished,5.0
+2022,2022,21,21,São Paulo Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,6.0,3.0,Finished,10.0
+2022,2022,21,21,São Paulo Grand Prix,14,alonso,ALO,Fernando Alonso,Alpine,18.0,0.0,Finished,7.0
+2022,2022,21,21,São Paulo Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull Racing,4.0,5.0,Finished,2.0
+2022,2022,21,21,São Paulo Grand Prix,11,perez,PER,Sergio Perez,Red Bull Racing,5.0,4.0,Finished,9.0
+2022,2022,21,21,São Paulo Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine,17.0,0.0,Finished,6.0
+2022,2022,21,21,São Paulo Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,14.0,0.0,Finished,18.0
+2022,2022,21,21,São Paulo Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,16.0,0.0,Finished,15.0
+2022,2022,21,21,São Paulo Grand Prix,5,vettel,VET,Sebastian Vettel,Aston Martin,9.0,0.0,Finished,13.0
+2022,2022,21,21,São Paulo Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,13.0,0.0,Finished,17.0
+2022,2022,21,21,São Paulo Grand Prix,47,mick_schumacher,MSC,Mick Schumacher,Haas F1 Team,12.0,0.0,Finished,20.0
+2022,2022,21,21,São Paulo Grand Prix,10,gasly,GAS,Pierre Gasly,AlphaTauri,10.0,0.0,Finished,12.0
+2022,2022,21,21,São Paulo Grand Prix,23,albon,ALB,Alexander Albon,Williams,20.0,0.0,Retired,11.0
+2022,2022,21,21,São Paulo Grand Prix,6,latifi,LAT,Nicholas Latifi,Williams,19.0,0.0,Finished,16.0
+2022,2022,21,21,São Paulo Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,15.0,0.0,Finished,19.0
+2022,2022,21,21,São Paulo Grand Prix,4,norris,NOR,Lando Norris,McLaren,7.0,2.0,Finished,4.0
+2022,2022,21,21,São Paulo Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,8.0,1.0,Finished,1.0
+2022,2022,21,21,São Paulo Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,McLaren,11.0,0.0,Finished,14.0
+2023,2023,4,4,Azerbaijan Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,1.0,8.0,Finished,2.0
+2023,2023,4,4,Azerbaijan Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,3.0,6.0,Finished,3.0
+2023,2023,4,4,Azerbaijan Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,2.0,7.0,Finished,1.0
+2023,2023,4,4,Azerbaijan Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,6.0,3.0,Finished,8.0
+2023,2023,4,4,Azerbaijan Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,5.0,4.0,Finished,5.0
+2023,2023,4,4,Azerbaijan Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,7.0,2.0,Finished,6.0
+2023,2023,4,4,Azerbaijan Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,8.0,1.0,Finished,9.0
+2023,2023,4,4,Azerbaijan Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,4.0
+2023,2023,4,4,Azerbaijan Grand Prix,4,norris,NOR,Lando Norris,McLaren,17.0,0.0,Finished,10.0
+2023,2023,4,4,Azerbaijan Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,19.0,0.0,Collision damage,16.0
+2023,2023,4,4,Azerbaijan Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,10.0,0.0,Finished,11.0
+2023,2023,4,4,Azerbaijan Grand Prix,23,albon,ALB,Alexander Albon,Williams,9.0,0.0,Finished,7.0
+2023,2023,4,4,Azerbaijan Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,11.0,0.0,Finished,13.0
+2023,2023,4,4,Azerbaijan Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,13.0,0.0,Finished,17.0
+2023,2023,4,4,Azerbaijan Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,18.0,0.0,Finished,0.0
+2023,2023,4,4,Azerbaijan Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,20.0,0.0,Accident,0.0
+2023,2023,4,4,Azerbaijan Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,15.0,0.0,Finished,12.0
+2023,2023,4,4,Azerbaijan Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,16.0,0.0,Finished,15.0
+2023,2023,4,4,Azerbaijan Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,12.0,0.0,Finished,14.0
+2023,2023,4,4,Azerbaijan Grand Prix,21,de_vries,DEV,Nyck de Vries,AlphaTauri,14.0,0.0,Finished,18.0
+2023,2023,9,9,Austrian Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2023,2023,9,9,Austrian Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,12.0,0.0,Finished,9.0
+2023,2023,9,9,Austrian Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,2.0,7.0,Finished,2.0
+2023,2023,9,9,Austrian Grand Prix,4,norris,NOR,Lando Norris,McLaren,9.0,0.0,Finished,3.0
+2023,2023,9,9,Austrian Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,5.0,4.0,Finished,6.0
+2023,2023,9,9,Austrian Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,3.0,6.0,Finished,5.0
+2023,2023,9,9,Austrian Grand Prix,63,russell,RUS,George Russell,Mercedes,8.0,1.0,Finished,15.0
+2023,2023,9,9,Austrian Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,10.0,0.0,Finished,18.0
+2023,2023,9,9,Austrian Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,4.0,5.0,Finished,7.0
+2023,2023,9,9,Austrian Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,15.0,0.0,Finished,12.0
+2023,2023,9,9,Austrian Grand Prix,23,albon,ALB,Alexander Albon,Williams,13.0,0.0,Finished,11.0
+2023,2023,9,9,Austrian Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,19.0,0.0,Finished,16.0
+2023,2023,9,9,Austrian Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,18.0,0.0,Finished,20.0
+2023,2023,9,9,Austrian Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,7.0,2.0,Finished,8.0
+2023,2023,9,9,Austrian Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,20.0,0.0,Finished,19.0
+2023,2023,9,9,Austrian Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,11.0,0.0,Finished,17.0
+2023,2023,9,9,Austrian Grand Prix,21,de_vries,DEV,Nyck de Vries,AlphaTauri,17.0,0.0,Finished,14.0
+2023,2023,9,9,Austrian Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,14.0,0.0,Finished,10.0
+2023,2023,9,9,Austrian Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,16.0,0.0,Finished,13.0
+2023,2023,9,9,Austrian Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,6.0,3.0,Finished,4.0
+2023,2023,12,12,Belgian Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2023,2023,12,12,Belgian Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,19.0,0.0,Collision damage,8.0
+2023,2023,12,12,Belgian Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,5.0,4.0,Finished,4.0
+2023,2023,12,12,Belgian Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,7.0,2.0,Finished,7.0
+2023,2023,12,12,Belgian Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,20.0,0.0,Accident,15.0
+2023,2023,12,12,Belgian Grand Prix,63,russell,RUS,George Russell,Mercedes,8.0,1.0,Finished,10.0
+2023,2023,12,12,Belgian Grand Prix,4,norris,NOR,Lando Norris,McLaren,6.0,3.0,Finished,5.0
+2023,2023,12,12,Belgian Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,9.0,0.0,Finished,9.0
+2023,2023,12,12,Belgian Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,11.0,0.0,Finished,14.0
+2023,2023,12,12,Belgian Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,18.0,0.0,Finished,16.0
+2023,2023,12,12,Belgian Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,3.0,6.0,Finished,6.0
+2023,2023,12,12,Belgian Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,13.0,0.0,Finished,17.0
+2023,2023,12,12,Belgian Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,15.0,0.0,Finished,19.0
+2023,2023,12,12,Belgian Grand Prix,23,albon,ALB,Alexander Albon,Williams,12.0,0.0,Finished,12.0
+2023,2023,12,12,Belgian Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,14.0,0.0,Finished,18.0
+2023,2023,12,12,Belgian Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,AlphaTauri,10.0,0.0,Finished,11.0
+2023,2023,12,12,Belgian Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,16.0,0.0,Finished,13.0
+2023,2023,12,12,Belgian Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,17.0,0.0,Finished,20.0
+2023,2023,12,12,Belgian Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,4.0,5.0,Finished,3.0
+2023,2023,12,12,Belgian Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,2.0,7.0,Finished,2.0
+2023,2023,17,17,Qatar Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,2.0,7.0,Finished,3.0
+2023,2023,17,17,Qatar Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,1.0,8.0,Finished,1.0
+2023,2023,17,17,Qatar Grand Prix,4,norris,NOR,Lando Norris,McLaren,3.0,6.0,Finished,2.0
+2023,2023,17,17,Qatar Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,4.0
+2023,2023,17,17,Qatar Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,12.0,0.0,Finished,6.0
+2023,2023,17,17,Qatar Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,8.0,1.0,Finished,9.0
+2023,2023,17,17,Qatar Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,17.0,0.0,Retired,10.0
+2023,2023,17,17,Qatar Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,10.0,0.0,Finished,13.0
+2023,2023,17,17,Qatar Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,15.0,0.0,Finished,15.0
+2023,2023,17,17,Qatar Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,18.0,0.0,Retired,8.0
+2023,2023,17,17,Qatar Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,13.0,0.0,Finished,16.0
+2023,2023,17,17,Qatar Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,9.0,0.0,Finished,11.0
+2023,2023,17,17,Qatar Grand Prix,23,albon,ALB,Alexander Albon,Williams,7.0,2.0,Finished,17.0
+2023,2023,17,17,Qatar Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,14.0,0.0,Finished,19.0
+2023,2023,17,17,Qatar Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,11.0,0.0,Finished,18.0
+2023,2023,17,17,Qatar Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,16.0,0.0,Retired,7.0
+2023,2023,17,17,Qatar Grand Prix,40,lawson,LAW,Liam Lawson,AlphaTauri,20.0,0.0,Retired,14.0
+2023,2023,17,17,Qatar Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,19.0,0.0,Retired,20.0
+2023,2023,17,17,Qatar Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,5.0,4.0,Finished,12.0
+2023,2023,17,17,Qatar Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,6.0,3.0,Finished,5.0
+2023,2023,18,18,United States Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2023,2023,18,18,United States Grand Prix,4,norris,NOR,Lando Norris,McLaren,4.0,5.0,Finished,4.0
+2023,2023,18,18,United States Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,6.0,3.0,Finished,6.0
+2023,2023,18,18,United States Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,5.0,4.0,Finished,7.0
+2023,2023,18,18,United States Grand Prix,63,russell,RUS,George Russell,Mercedes,8.0,1.0,Finished,11.0
+2023,2023,18,18,United States Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,7.0,2.0,Finished,9.0
+2023,2023,18,18,United States Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,20.0,0.0,Brakes,14.0
+2023,2023,18,18,United States Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,14.0,0.0,Finished,19.0
+2023,2023,18,18,United States Grand Prix,23,albon,ALB,Alexander Albon,Williams,9.0,0.0,Finished,8.0
+2023,2023,18,18,United States Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,19.0,0.0,Finished,20.0
+2023,2023,18,18,United States Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,15.0,0.0,Finished,16.0
+2023,2023,18,18,United States Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,16.0,0.0,Finished,18.0
+2023,2023,18,18,United States Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,17.0,0.0,Finished,15.0
+2023,2023,18,18,United States Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,18.0,0.0,Finished,17.0
+2023,2023,18,18,United States Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,AlphaTauri,12.0,0.0,Finished,10.0
+2023,2023,18,18,United States Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,13.0,0.0,Finished,12.0
+2023,2023,18,18,United States Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,10.0,0.0,Finished,5.0
+2023,2023,18,18,United States Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,11.0,0.0,Finished,13.0
+2023,2023,18,18,United States Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,2.0,7.0,Finished,3.0
+2023,2023,18,18,United States Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,3.0,6.0,Finished,2.0
+2023,2023,20,20,São Paulo Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,2.0
+2023,2023,20,20,São Paulo Grand Prix,4,norris,NOR,Lando Norris,McLaren,2.0,7.0,Finished,1.0
+2023,2023,20,20,São Paulo Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,11.0,0.0,Finished,15.0
+2023,2023,20,20,São Paulo Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,3.0,6.0,Finished,3.0
+2023,2023,20,20,São Paulo Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,12.0,0.0,Finished,17.0
+2023,2023,20,20,São Paulo Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,8.0,1.0,Finished,9.0
+2023,2023,20,20,São Paulo Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,13.0,0.0,Finished,13.0
+2023,2023,20,20,São Paulo Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,7.0,2.0,Finished,5.0
+2023,2023,20,20,São Paulo Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,AlphaTauri,6.0,3.0,Finished,6.0
+2023,2023,20,20,São Paulo Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,14.0,0.0,Finished,16.0
+2023,2023,20,20,São Paulo Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,20.0,0.0,Finished,20.0
+2023,2023,20,20,São Paulo Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,18.0,0.0,Finished,12.0
+2023,2023,20,20,São Paulo Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,AlphaTauri,9.0,0.0,Finished,8.0
+2023,2023,20,20,São Paulo Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,10.0,0.0,Finished,10.0
+2023,2023,20,20,São Paulo Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,4.0
+2023,2023,20,20,São Paulo Grand Prix,77,bottas,BOT,Valtteri Bottas,Alfa Romeo,19.0,0.0,Finished,14.0
+2023,2023,20,20,São Paulo Grand Prix,24,zhou,ZHO,Guanyu Zhou,Alfa Romeo,17.0,0.0,Finished,18.0
+2023,2023,20,20,São Paulo Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,16.0,0.0,Finished,11.0
+2023,2023,20,20,São Paulo Grand Prix,23,albon,ALB,Alexander Albon,Williams,15.0,0.0,Finished,19.0
+2023,2023,20,20,São Paulo Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,5.0,4.0,Finished,7.0
+2024,2024,5,5,Chinese Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,4.0
+2024,2024,5,5,Chinese Grand Prix,4,norris,NOR,Lando Norris,McLaren,6.0,3.0,Finished,1.0
+2024,2024,5,5,Chinese Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,3.0,6.0,Finished,6.0
+2024,2024,5,5,Chinese Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,4.0,5.0,Finished,7.0
+2024,2024,5,5,Chinese Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,5.0,4.0,Finished,5.0
+2024,2024,5,5,Chinese Grand Prix,63,russell,RUS,George Russell,Mercedes,8.0,1.0,Finished,11.0
+2024,2024,5,5,Chinese Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,20.0,0.0,Retired,3.0
+2024,2024,5,5,Chinese Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,7.0,2.0,Finished,8.0
+2024,2024,5,5,Chinese Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,2.0,7.0,Finished,2.0
+2024,2024,5,5,Chinese Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,19.0,0.0,Finished,13.0
+2024,2024,5,5,Chinese Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,13.0,0.0,Finished,17.0
+2024,2024,5,5,Chinese Grand Prix,23,albon,ALB,Alexander Albon,Williams,17.0,0.0,Finished,18.0
+2024,2024,5,5,Chinese Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,15.0,0.0,Finished,16.0
+2024,2024,5,5,Chinese Grand Prix,24,zhou,ZHO,Guanyu Zhou,Sauber,9.0,0.0,Finished,10.0
+2024,2024,5,5,Chinese Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,14.0,0.0,Finished,15.0
+2024,2024,5,5,Chinese Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,10.0,0.0,Finished,12.0
+2024,2024,5,5,Chinese Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,18.0,0.0,Finished,20.0
+2024,2024,5,5,Chinese Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,RB F1 Team,11.0,0.0,Finished,14.0
+2024,2024,5,5,Chinese Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,16.0,0.0,Finished,19.0
+2024,2024,5,5,Chinese Grand Prix,77,bottas,BOT,Valtteri Bottas,Sauber,12.0,0.0,Finished,9.0
+2024,2024,6,6,Miami Grand Prix,4,norris,NOR,Lando Norris,McLaren,20.0,0.0,Retired,9.0
+2024,2024,6,6,Miami Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2024,2024,6,6,Miami Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,2.0,7.0,Finished,2.0
+2024,2024,6,6,Miami Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,3.0,6.0,Finished,3.0
+2024,2024,6,6,Miami Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,5.0,4.0,Finished,5.0
+2024,2024,6,6,Miami Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,16.0,0.0,Finished,12.0
+2024,2024,6,6,Miami Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,8.0,1.0,Finished,15.0
+2024,2024,6,6,Miami Grand Prix,63,russell,RUS,George Russell,Mercedes,12.0,0.0,Finished,11.0
+2024,2024,6,6,Miami Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,17.0,0.0,Finished,8.0
+2024,2024,6,6,Miami Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,15.0,0.0,Finished,13.0
+2024,2024,6,6,Miami Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,7.0,2.0,Finished,10.0
+2024,2024,6,6,Miami Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,9.0,0.0,Finished,16.0
+2024,2024,6,6,Miami Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,6.0,3.0,Finished,6.0
+2024,2024,6,6,Miami Grand Prix,24,zhou,ZHO,Guanyu Zhou,Sauber,11.0,0.0,Finished,17.0
+2024,2024,6,6,Miami Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,RB F1 Team,4.0,5.0,Finished,4.0
+2024,2024,6,6,Miami Grand Prix,77,bottas,BOT,Valtteri Bottas,Sauber,14.0,0.0,Finished,19.0
+2024,2024,6,6,Miami Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,19.0,0.0,Retired,7.0
+2024,2024,6,6,Miami Grand Prix,23,albon,ALB,Alexander Albon,Williams,13.0,0.0,Finished,20.0
+2024,2024,6,6,Miami Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,18.0,0.0,Finished,14.0
+2024,2024,6,6,Miami Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,10.0,0.0,Finished,18.0
+2024,2024,11,11,Austrian Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,4.0
+2024,2024,11,11,Austrian Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,2.0,7.0,Finished,3.0
+2024,2024,11,11,Austrian Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,5.0,4.0,Finished,5.0
+2024,2024,11,11,Austrian Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,6.0,3.0,Finished,6.0
+2024,2024,11,11,Austrian Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2024,2024,11,11,Austrian Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,19.0,0.0,Finished,17.0
+2024,2024,11,11,Austrian Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,8.0,1.0,Finished,7.0
+2024,2024,11,11,Austrian Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,9.0,0.0,Finished,11.0
+2024,2024,11,11,Austrian Grand Prix,3,ricciardo,RIC,Daniel Ricciardo,RB F1 Team,14.0,0.0,Finished,16.0
+2024,2024,11,11,Austrian Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,12.0,0.0,Finished,9.0
+2024,2024,11,11,Austrian Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,7.0,2.0,Finished,10.0
+2024,2024,11,11,Austrian Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,11.0,0.0,Finished,8.0
+2024,2024,11,11,Austrian Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,10.0,0.0,Finished,12.0
+2024,2024,11,11,Austrian Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,13.0,0.0,Finished,14.0
+2024,2024,11,11,Austrian Grand Prix,23,albon,ALB,Alexander Albon,Williams,17.0,0.0,Finished,20.0
+2024,2024,11,11,Austrian Grand Prix,77,bottas,BOT,Valtteri Bottas,Sauber,18.0,0.0,Finished,18.0
+2024,2024,11,11,Austrian Grand Prix,24,zhou,ZHO,Guanyu Zhou,Sauber,20.0,0.0,Finished,19.0
+2024,2024,11,11,Austrian Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,15.0,0.0,Finished,13.0
+2024,2024,11,11,Austrian Grand Prix,2,sargeant,SAR,Logan Sargeant,Williams,16.0,0.0,Finished,15.0
+2024,2024,11,11,Austrian Grand Prix,4,norris,NOR,Lando Norris,McLaren,3.0,6.0,Finished,2.0
+2024,2024,19,19,United States Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,4.0,5.0,Finished,3.0
+2024,2024,19,19,United States Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,2.0,7.0,Finished,5.0
+2024,2024,19,19,United States Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2024,2024,19,19,United States Grand Prix,4,norris,NOR,Lando Norris,McLaren,3.0,6.0,Finished,4.0
+2024,2024,19,19,United States Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,10.0,0.0,Finished,16.0
+2024,2024,19,19,United States Grand Prix,63,russell,RUS,George Russell,Mercedes,5.0,4.0,Finished,2.0
+2024,2024,19,19,United States Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,9.0,0.0,Finished,11.0
+2024,2024,19,19,United States Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,8.0,1.0,Finished,6.0
+2024,2024,19,19,United States Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,16.0,0.0,Finished,15.0
+2024,2024,19,19,United States Grand Prix,43,colapinto,COL,Franco Colapinto,Williams,12.0,0.0,Finished,10.0
+2024,2024,19,19,United States Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,7.0,2.0,Finished,8.0
+2024,2024,19,19,United States Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,14.0,0.0,Finished,12.0
+2024,2024,19,19,United States Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,18.0,0.0,Finished,14.0
+2024,2024,19,19,United States Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,11.0,0.0,Finished,9.0
+2024,2024,19,19,United States Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,13.0,0.0,Finished,13.0
+2024,2024,19,19,United States Grand Prix,23,albon,ALB,Alexander Albon,Williams,17.0,0.0,Finished,20.0
+2024,2024,19,19,United States Grand Prix,77,bottas,BOT,Valtteri Bottas,Sauber,20.0,0.0,Finished,18.0
+2024,2024,19,19,United States Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,15.0,0.0,Finished,17.0
+2024,2024,19,19,United States Grand Prix,24,zhou,ZHO,Guanyu Zhou,Sauber,19.0,0.0,Finished,19.0
+2024,2024,19,19,United States Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,6.0,3.0,Finished,7.0
+2024,2024,21,21,São Paulo Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,4.0,5.0,Finished,4.0
+2024,2024,21,21,São Paulo Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,13.0,0.0,Finished,16.0
+2024,2024,21,21,São Paulo Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,7.0,2.0,Finished,7.0
+2024,2024,21,21,São Paulo Grand Prix,63,russell,RUS,George Russell,Mercedes,6.0,3.0,Finished,6.0
+2024,2024,21,21,São Paulo Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,3.0,6.0,Finished,3.0
+2024,2024,21,21,São Paulo Grand Prix,4,norris,NOR,Lando Norris,McLaren,1.0,8.0,Finished,2.0
+2024,2024,21,21,São Paulo Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,15.0,0.0,Finished,17.0
+2024,2024,21,21,São Paulo Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,2.0,7.0,Finished,1.0
+2024,2024,21,21,São Paulo Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,9.0,0.0,Finished,8.0
+2024,2024,21,21,São Paulo Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,11.0,0.0,Finished,11.0
+2024,2024,21,21,São Paulo Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,8.0,1.0,Finished,13.0
+2024,2024,21,21,São Paulo Grand Prix,50,bearman,BEA,Oliver Bearman,Haas F1 Team,14.0,0.0,Finished,10.0
+2024,2024,21,21,São Paulo Grand Prix,77,bottas,BOT,Valtteri Bottas,Sauber,16.0,0.0,Finished,15.0
+2024,2024,21,21,São Paulo Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,18.0,0.0,Finished,18.0
+2024,2024,21,21,São Paulo Grand Prix,24,zhou,ZHO,Guanyu Zhou,Sauber,17.0,0.0,Finished,20.0
+2024,2024,21,21,São Paulo Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,5.0,4.0,Finished,5.0
+2024,2024,21,21,São Paulo Grand Prix,43,colapinto,COL,Franco Colapinto,Williams,12.0,0.0,Finished,14.0
+2024,2024,21,21,São Paulo Grand Prix,23,albon,ALB,Alexander Albon,Williams,10.0,0.0,Finished,9.0
+2024,2024,21,21,São Paulo Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,19.0,0.0,Finished,19.0
+2024,2024,21,21,São Paulo Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,20.0,0.0,Retired,12.0
+2024,2024,23,23,Qatar Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,8.0,1.0,Finished,6.0
+2024,2024,23,23,Qatar Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,5.0,4.0,Finished,5.0
+2024,2024,23,23,Qatar Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,1.0,8.0,Finished,3.0
+2024,2024,23,23,Qatar Grand Prix,63,russell,RUS,George Russell,Mercedes,3.0,6.0,Finished,2.0
+2024,2024,23,23,Qatar Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,9.0,0.0,Finished,8.0
+2024,2024,23,23,Qatar Grand Prix,55,sainz,SAI,Carlos Sainz,Ferrari,4.0,5.0,Finished,4.0
+2024,2024,23,23,Qatar Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,11.0,0.0,Finished,11.0
+2024,2024,23,23,Qatar Grand Prix,24,zhou,ZHO,Guanyu Zhou,Sauber,19.0,0.0,Finished,18.0
+2024,2024,23,23,Qatar Grand Prix,20,kevin_magnussen,MAG,Kevin Magnussen,Haas F1 Team,10.0,0.0,Finished,15.0
+2024,2024,23,23,Qatar Grand Prix,4,norris,NOR,Lando Norris,McLaren,2.0,7.0,Finished,1.0
+2024,2024,23,23,Qatar Grand Prix,77,bottas,BOT,Valtteri Bottas,Sauber,12.0,0.0,Finished,13.0
+2024,2024,23,23,Qatar Grand Prix,44,hamilton,HAM,Lewis Hamilton,Mercedes,6.0,3.0,Finished,7.0
+2024,2024,23,23,Qatar Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,17.0,0.0,Finished,16.0
+2024,2024,23,23,Qatar Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,16.0,0.0,Finished,10.0
+2024,2024,23,23,Qatar Grand Prix,23,albon,ALB,Alexander Albon,Williams,15.0,0.0,Finished,12.0
+2024,2024,23,23,Qatar Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Haas F1 Team,7.0,2.0,Finished,9.0
+2024,2024,23,23,Qatar Grand Prix,11,perez,PER,Sergio Pérez,Red Bull,20.0,0.0,Finished,19.0
+2024,2024,23,23,Qatar Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,13.0,0.0,Finished,14.0
+2024,2024,23,23,Qatar Grand Prix,43,colapinto,COL,Franco Colapinto,Williams,18.0,0.0,Finished,20.0
+2024,2024,23,23,Qatar Grand Prix,31,ocon,OCO,Esteban Ocon,Alpine F1 Team,14.0,0.0,Finished,17.0
+2025,2025,2,2,Chinese Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,2.0,7.0,Finished,3.0
+2025,2025,2,2,Chinese Grand Prix,4,norris,NOR,Lando Norris,McLaren,8.0,1.0,Finished,6.0
+2025,2025,2,2,Chinese Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,5.0
+2025,2025,2,2,Chinese Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,3.0,6.0,Finished,2.0
+2025,2025,2,2,Chinese Grand Prix,31,ocon,OCO,Esteban Ocon,Haas F1 Team,16.0,0.0,Finished,18.0
+2025,2025,2,2,Chinese Grand Prix,12,antonelli,ANT,Andrea Kimi Antonelli,Mercedes,7.0,2.0,Finished,7.0
+2025,2025,2,2,Chinese Grand Prix,23,albon,ALB,Alexander Albon,Williams,11.0,0.0,Finished,9.0
+2025,2025,2,2,Chinese Grand Prix,87,bearman,BEA,Oliver Bearman,Haas F1 Team,15.0,0.0,Finished,12.0
+2025,2025,2,2,Chinese Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,9.0,0.0,Finished,10.0
+2025,2025,2,2,Chinese Grand Prix,55,sainz,SAI,Carlos Sainz,Williams,17.0,0.0,Finished,13.0
+2025,2025,2,2,Chinese Grand Prix,6,hadjar,HAD,Isack Hadjar,RB F1 Team,13.0,0.0,Finished,15.0
+2025,2025,2,2,Chinese Grand Prix,30,lawson,LAW,Liam Lawson,Red Bull,14.0,0.0,Finished,19.0
+2025,2025,2,2,Chinese Grand Prix,7,doohan,DOO,Jack Doohan,Alpine F1 Team,20.0,0.0,Finished,16.0
+2025,2025,2,2,Chinese Grand Prix,5,bortoleto,BOR,Gabriel Bortoleto,Sauber,18.0,0.0,Finished,14.0
+2025,2025,2,2,Chinese Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Sauber,19.0,0.0,Finished,20.0
+2025,2025,2,2,Chinese Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,RB F1 Team,6.0,3.0,Finished,8.0
+2025,2025,2,2,Chinese Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,10.0,0.0,Finished,11.0
+2025,2025,2,2,Chinese Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,5.0,4.0,Finished,4.0
+2025,2025,2,2,Chinese Grand Prix,44,hamilton,HAM,Lewis Hamilton,Ferrari,1.0,8.0,Finished,1.0
+2025,2025,2,2,Chinese Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,12.0,0.0,Finished,17.0
+2025,2025,6,6,Miami Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,2.0,7.0,Finished,2.0
+2025,2025,6,6,Miami Grand Prix,4,norris,NOR,Lando Norris,McLaren,1.0,8.0,Finished,3.0
+2025,2025,6,6,Miami Grand Prix,63,russell,RUS,George Russell,Mercedes,4.0,5.0,Finished,5.0
+2025,2025,6,6,Miami Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,17.0,0.0,Finished,4.0
+2025,2025,6,6,Miami Grand Prix,23,albon,ALB,Alexander Albon,Williams,11.0,0.0,Finished,8.0
+2025,2025,6,6,Miami Grand Prix,12,antonelli,ANT,Andrea Kimi Antonelli,Mercedes,7.0,2.0,Finished,1.0
+2025,2025,6,6,Miami Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,20.0,0.0,Retired,6.0
+2025,2025,6,6,Miami Grand Prix,44,hamilton,HAM,Lewis Hamilton,Ferrari,3.0,6.0,Finished,7.0
+2025,2025,6,6,Miami Grand Prix,55,sainz,SAI,Carlos Sainz,Williams,19.0,0.0,Retired,15.0
+2025,2025,6,6,Miami Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,Red Bull,6.0,3.0,Finished,20.0
+2025,2025,6,6,Miami Grand Prix,6,hadjar,HAD,Isack Hadjar,RB F1 Team,10.0,0.0,Finished,9.0
+2025,2025,6,6,Miami Grand Prix,31,ocon,OCO,Esteban Ocon,Haas F1 Team,12.0,0.0,Finished,12.0
+2025,2025,6,6,Miami Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,8.0,1.0,Finished,13.0
+2025,2025,6,6,Miami Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Sauber,9.0,0.0,Finished,11.0
+2025,2025,6,6,Miami Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,18.0,0.0,Retired,10.0
+2025,2025,6,6,Miami Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,5.0,4.0,Finished,16.0
+2025,2025,6,6,Miami Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,13.0,0.0,Finished,14.0
+2025,2025,6,6,Miami Grand Prix,5,bortoleto,BOR,Gabriel Bortoleto,Sauber,15.0,0.0,Finished,18.0
+2025,2025,6,6,Miami Grand Prix,87,bearman,BEA,Oliver Bearman,Haas F1 Team,14.0,0.0,Finished,19.0
+2025,2025,6,6,Miami Grand Prix,7,doohan,DOO,Jack Doohan,Alpine F1 Team,16.0,0.0,Finished,17.0
+2025,2025,13,13,Belgian Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,2.0,7.0,Finished,1.0
+2025,2025,13,13,Belgian Grand Prix,4,norris,NOR,Lando Norris,McLaren,3.0,6.0,Finished,3.0
+2025,2025,13,13,Belgian Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,4.0,5.0,Finished,4.0
+2025,2025,13,13,Belgian Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,2.0
+2025,2025,13,13,Belgian Grand Prix,63,russell,RUS,George Russell,Mercedes,12.0,0.0,Finished,13.0
+2025,2025,13,13,Belgian Grand Prix,23,albon,ALB,Alexander Albon,Williams,16.0,0.0,Finished,16.0
+2025,2025,13,13,Belgian Grand Prix,44,hamilton,HAM,Lewis Hamilton,Ferrari,15.0,0.0,Finished,18.0
+2025,2025,13,13,Belgian Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,10.0,0.0,Finished,11.0
+2025,2025,13,13,Belgian Grand Prix,5,bortoleto,BOR,Gabriel Bortoleto,Sauber,9.0,0.0,Finished,10.0
+2025,2025,13,13,Belgian Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,20.0,0.0,Retired,8.0
+2025,2025,13,13,Belgian Grand Prix,87,bearman,BEA,Oliver Bearman,Haas F1 Team,7.0,2.0,Finished,7.0
+2025,2025,13,13,Belgian Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Sauber,18.0,0.0,Finished,17.0
+2025,2025,13,13,Belgian Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,Red Bull,11.0,0.0,Finished,12.0
+2025,2025,13,13,Belgian Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,13.0,0.0,Finished,15.0
+2025,2025,13,13,Belgian Grand Prix,31,ocon,OCO,Esteban Ocon,Haas F1 Team,5.0,4.0,Finished,5.0
+2025,2025,13,13,Belgian Grand Prix,12,antonelli,ANT,Andrea Kimi Antonelli,Mercedes,17.0,0.0,Finished,19.0
+2025,2025,13,13,Belgian Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,14.0,0.0,Finished,14.0
+2025,2025,13,13,Belgian Grand Prix,55,sainz,SAI,Carlos Sainz,Williams,6.0,3.0,Finished,6.0
+2025,2025,13,13,Belgian Grand Prix,43,colapinto,COL,Franco Colapinto,Alpine F1 Team,19.0,0.0,Finished,20.0
+2025,2025,13,13,Belgian Grand Prix,6,hadjar,HAD,Isack Hadjar,RB F1 Team,8.0,1.0,Finished,9.0
+2025,2025,19,19,United States Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,1.0,8.0,Finished,1.0
+2025,2025,19,19,United States Grand Prix,4,norris,NOR,Lando Norris,McLaren,18.0,0.0,Retired,2.0
+2025,2025,19,19,United States Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,5.0,4.0,Finished,10.0
+2025,2025,19,19,United States Grand Prix,44,hamilton,HAM,Lewis Hamilton,Ferrari,4.0,5.0,Finished,8.0
+2025,2025,19,19,United States Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,19.0,0.0,Retired,3.0
+2025,2025,19,19,United States Grand Prix,63,russell,RUS,George Russell,Mercedes,2.0,7.0,Finished,5.0
+2025,2025,19,19,United States Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,Red Bull,7.0,2.0,Finished,18.0
+2025,2025,19,19,United States Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Sauber,13.0,0.0,Finished,4.0
+2025,2025,19,19,United States Grand Prix,87,bearman,BEA,Oliver Bearman,Haas F1 Team,15.0,0.0,Finished,16.0
+2025,2025,19,19,United States Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,20.0,0.0,Retired,6.0
+2025,2025,19,19,United States Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,9.0,0.0,Finished,15.0
+2025,2025,19,19,United States Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,17.0,0.0,Retired,14.0
+2025,2025,19,19,United States Grand Prix,12,antonelli,ANT,Andrea Kimi Antonelli,Mercedes,8.0,1.0,Finished,11.0
+2025,2025,19,19,United States Grand Prix,23,albon,ALB,Alexander Albon,Williams,6.0,3.0,Finished,9.0
+2025,2025,19,19,United States Grand Prix,31,ocon,OCO,Esteban Ocon,Haas F1 Team,16.0,0.0,Retired,19.0
+2025,2025,19,19,United States Grand Prix,6,hadjar,HAD,Isack Hadjar,RB F1 Team,12.0,0.0,Finished,12.0
+2025,2025,19,19,United States Grand Prix,43,colapinto,COL,Franco Colapinto,Alpine F1 Team,14.0,0.0,Finished,17.0
+2025,2025,19,19,United States Grand Prix,5,bortoleto,BOR,Gabriel Bortoleto,Sauber,11.0,0.0,Finished,20.0
+2025,2025,19,19,United States Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,10.0,0.0,Finished,13.0
+2025,2025,19,19,United States Grand Prix,55,sainz,SAI,Carlos Sainz,Williams,3.0,6.0,Finished,7.0
+2025,2025,21,21,São Paulo Grand Prix,4,norris,NOR,Lando Norris,McLaren,1.0,8.0,Finished,1.0
+2025,2025,21,21,São Paulo Grand Prix,12,antonelli,ANT,Andrea Kimi Antonelli,Mercedes,2.0,7.0,Finished,2.0
+2025,2025,21,21,São Paulo Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,4.0,5.0,Finished,6.0
+2025,2025,21,21,São Paulo Grand Prix,63,russell,RUS,George Russell,Mercedes,3.0,6.0,Finished,4.0
+2025,2025,21,21,São Paulo Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,19.0,0.0,Retired,3.0
+2025,2025,21,21,São Paulo Grand Prix,87,bearman,BEA,Oliver Bearman,Haas F1 Team,12.0,0.0,Finished,15.0
+2025,2025,21,21,São Paulo Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,16.0,0.0,Finished,17.0
+2025,2025,21,21,São Paulo Grand Prix,6,hadjar,HAD,Isack Hadjar,RB F1 Team,10.0,0.0,Finished,9.0
+2025,2025,21,21,São Paulo Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Sauber,15.0,0.0,Finished,10.0
+2025,2025,21,21,São Paulo Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,8.0,1.0,Finished,13.0
+2025,2025,21,21,São Paulo Grand Prix,23,albon,ALB,Alexander Albon,Williams,17.0,0.0,Finished,12.0
+2025,2025,21,21,São Paulo Grand Prix,31,ocon,OCO,Esteban Ocon,Haas F1 Team,11.0,0.0,Finished,18.0
+2025,2025,21,21,São Paulo Grand Prix,55,sainz,SAI,Carlos Sainz,Williams,14.0,0.0,Finished,20.0
+2025,2025,21,21,São Paulo Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,6.0,3.0,Finished,5.0
+2025,2025,21,21,São Paulo Grand Prix,43,colapinto,COL,Franco Colapinto,Alpine F1 Team,20.0,0.0,Retired,16.0
+2025,2025,21,21,São Paulo Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,9.0,0.0,Finished,7.0
+2025,2025,21,21,São Paulo Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,Red Bull,13.0,0.0,Finished,19.0
+2025,2025,21,21,São Paulo Grand Prix,44,hamilton,HAM,Lewis Hamilton,Ferrari,7.0,2.0,Finished,11.0
+2025,2025,21,21,São Paulo Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,5.0,4.0,Finished,8.0
+2025,2025,21,21,São Paulo Grand Prix,5,bortoleto,BOR,Gabriel Bortoleto,Sauber,18.0,0.0,Retired,14.0
+2025,2025,23,23,Qatar Grand Prix,1,max_verstappen,VER,Max Verstappen,Red Bull,4.0,5.0,Finished,6.0
+2025,2025,23,23,Qatar Grand Prix,81,piastri,PIA,Oscar Piastri,McLaren,1.0,8.0,Finished,1.0
+2025,2025,23,23,Qatar Grand Prix,55,sainz,SAI,Carlos Sainz,Williams,8.0,1.0,Finished,8.0
+2025,2025,23,23,Qatar Grand Prix,4,norris,NOR,Lando Norris,McLaren,3.0,6.0,Finished,3.0
+2025,2025,23,23,Qatar Grand Prix,12,antonelli,ANT,Andrea Kimi Antonelli,Mercedes,6.0,3.0,Finished,7.0
+2025,2025,23,23,Qatar Grand Prix,63,russell,RUS,George Russell,Mercedes,2.0,7.0,Finished,2.0
+2025,2025,23,23,Qatar Grand Prix,14,alonso,ALO,Fernando Alonso,Aston Martin,7.0,2.0,Finished,4.0
+2025,2025,23,23,Qatar Grand Prix,16,leclerc,LEC,Charles Leclerc,Ferrari,13.0,0.0,Finished,9.0
+2025,2025,23,23,Qatar Grand Prix,30,lawson,LAW,Liam Lawson,RB F1 Team,14.0,0.0,Finished,16.0
+2025,2025,23,23,Qatar Grand Prix,22,tsunoda,TSU,Yuki Tsunoda,Red Bull,5.0,4.0,Finished,5.0
+2025,2025,23,23,Qatar Grand Prix,23,albon,ALB,Alexander Albon,Williams,10.0,0.0,Finished,10.0
+2025,2025,23,23,Qatar Grand Prix,44,hamilton,HAM,Lewis Hamilton,Ferrari,17.0,0.0,Finished,18.0
+2025,2025,23,23,Qatar Grand Prix,5,bortoleto,BOR,Gabriel Bortoleto,Sauber,11.0,0.0,Finished,13.0
+2025,2025,23,23,Qatar Grand Prix,43,colapinto,COL,Franco Colapinto,Alpine F1 Team,20.0,0.0,Finished,20.0
+2025,2025,23,23,Qatar Grand Prix,31,ocon,OCO,Esteban Ocon,Haas F1 Team,15.0,0.0,Finished,15.0
+2025,2025,23,23,Qatar Grand Prix,10,gasly,GAS,Pierre Gasly,Alpine F1 Team,18.0,0.0,Finished,19.0
+2025,2025,23,23,Qatar Grand Prix,18,stroll,STR,Lance Stroll,Aston Martin,19.0,0.0,Finished,17.0
+2025,2025,23,23,Qatar Grand Prix,6,hadjar,HAD,Isack Hadjar,RB F1 Team,9.0,0.0,Finished,11.0
+2025,2025,23,23,Qatar Grand Prix,87,bearman,BEA,Oliver Bearman,Haas F1 Team,12.0,0.0,Finished,12.0
+2025,2025,23,23,Qatar Grand Prix,27,hulkenberg,HUL,Nico Hülkenberg,Sauber,16.0,0.0,Finished,14.0
