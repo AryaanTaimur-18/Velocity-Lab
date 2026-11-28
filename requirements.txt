@@ -1,0 +1,23 @@
+# F1 Racing Analytics & Prediction System — Core Dependencies
+fastf1>=3.4.0
+pandas>=2.2.0
+numpy>=2.0.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+shap>=0.45.0
+lightgbm>=4.3.0
+xgboost>=2.0.0
+streamlit>=1.35.0
+plotly>=5.20.0
+nbformat>=5.10.0
+nbclient>=0.10.0
+
+# F1 Race Replay Interactive Desktop Visualizer (Optional)
+arcade
+pyglet
+pyside6
+questionary
+rich
