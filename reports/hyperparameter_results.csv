@@ -1,0 +1,5 @@
+Model,Best_CV_MAE,Val_MAE,Val_RMSE,Val_R2,Val_MedAE,Val_Within_1_Acc,Val_Within_3_Acc,Train_MAE,Gap_MAE,Best_Params
+Ridge_Tuned,3.3945,2.9651,3.8516,0.5487,2.437,0.1975,0.605,3.2865,-0.3214,"{""regressor__solver"": ""saga"", ""regressor__alpha"": 200.0}"
+LightGBM_Tuned,3.479,3.0407,3.8932,0.539,2.5403,0.1786,0.5798,3.1374,-0.0967,"{""regressor__subsample"": 0.85, ""regressor__reg_lambda"": 0.0, ""regressor__reg_alpha"": 0.0, ""regressor__num_leaves"": 23, ""regressor__n_estimators"": 200, ""regressor__min_child_samples"": 20, ""regressor__max_depth"": 3, ""regressor__learning_rate"": 0.02, ""regressor__colsample_bytree"": 0.85}"
+GradientBoosting_Tuned,3.532,3.0612,3.8872,0.5404,2.475,0.1723,0.5777,3.1775,-0.1163,"{""regressor__subsample"": 0.75, ""regressor__n_estimators"": 160, ""regressor__min_samples_leaf"": 8, ""regressor__max_depth"": 3, ""regressor__learning_rate"": 0.02}"
+HistGradientBoosting_Tuned,3.4774,3.1124,3.9514,0.5251,2.6235,0.1912,0.5693,3.0467,0.0657,"{""regressor__min_samples_leaf"": 24, ""regressor__max_iter"": 160, ""regressor__max_depth"": 3, ""regressor__learning_rate"": 0.04, ""regressor__l2_regularization"": 1.0}"
