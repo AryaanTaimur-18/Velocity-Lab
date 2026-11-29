@@ -1,0 +1,55 @@
+FeatureName,Category,SubCategory,DataType,Description,SelectionStatus
+GridPosition,Predictor,Pre-Race Grid,float,Official starting grid slot (1–20; pit starts mapped to 20),Selected
+QualifyingPosition,Predictor,Pre-Race Grid,float,Official qualifying classification rank (1–20),Selected
+GridVsQualifying,Predictor,Pre-Race Grid,float,GridPosition - QualifyingPosition (positive = penalty drop),Selected
+QualifyingPaceRatio,Predictor,Pace Metric,float,Q_Best / PoleTime ratio in current event qualifying,Selected
+Q_DeltaToPole,Predictor,Pace Metric,float,Seconds behind pole position lap in current event qualifying,Selected
+StartedFromPitLane,Predictor,Pre-Race Grid,int,"Binary flag (1 if car started from pit lane, 0 otherwise)",Selected
+FrontRowStart,Predictor,Pre-Race Grid,int,Binary indicator (1 if starting in P1 or P2),Selected
+Top5GridStart,Predictor,Pre-Race Grid,int,Binary indicator (1 if starting in P1–P5),Selected
+Top10GridStart,Predictor,Pre-Race Grid,int,Binary indicator (1 if starting in P1–P10),Selected
+Q2_Reached,Predictor,Pace Metric,int,Binary indicator (1 if car advanced to Q2 session),Selected
+Q3_Reached,Predictor,Pace Metric,int,Binary indicator (1 if car advanced to Q3 shootout session),Selected
+DriverCareerAvgFinish,Predictor,Driver History,float,Cumulative expanding mean finish of driver across races < t,Selected
+DriverRecentForm3,Predictor,Driver History,float,Rolling mean finish over last 3 completed races (shift-1),Selected
+DriverRecentForm5,Predictor,Driver History,float,Rolling mean finish over last 5 completed races (shift-1),Selected
+DriverConsistency5,Predictor,Driver History,float,Rolling standard deviation of finish over last 5 races (shift-1),Selected
+DriverCareerPodiumRate,Predictor,Driver History,float,Cumulative percentage of finishes in P1–P3 across races < t,Selected
+DriverCareerTop10Rate,Predictor,Driver History,float,Cumulative percentage of finishes in P1–P10 across races < t,Selected
+DriverCareerDNFRate,Predictor,Driver History,float,Cumulative percentage of race retirements across races < t,Selected
+DriverCareerAvgGrid,Predictor,Driver History,float,Cumulative expanding mean starting grid slot across races < t,Selected
+DriverCareerRaces,Predictor,Driver Experience,float,Total Grand Prix entries prior to current event t,Selected
+DriverIsRookie,Predictor,Driver Experience,int,"Binary indicator (1 if DriverCareerRaces < 5, 0 otherwise)",Selected
+ConstructorCareerAvgFinish,Predictor,Constructor History,float,Cumulative expanding mean finish of constructor across races < t,Selected
+ConstructorRecentForm5,Predictor,Constructor History,float,Rolling mean finish over last 5 completed races (shift-1),Selected
+ConstructorRecentForm10,Predictor,Constructor History,float,Rolling mean finish over last 10 completed races (shift-1),Selected
+ConstructorConsistency5,Predictor,Constructor History,float,Rolling std dev of team finish over last 5 races (shift-1),Selected
+ConstructorCareerWinRate,Predictor,Constructor History,float,Cumulative percentage of Grand Prix victories across races < t,Selected
+ConstructorCareerPodiumRate,Predictor,Constructor History,float,Cumulative percentage of podium finishes across races < t,Selected
+ConstructorCareerTop10Rate,Predictor,Constructor History,float,Cumulative percentage of points finishes across races < t,Selected
+ConstructorCareerDNFRate,Predictor,Constructor History,float,Cumulative percentage of team DNFs across races < t,Selected
+ConstructorCareerAvgGrid,Predictor,Constructor History,float,Cumulative expanding mean starting grid of team across races < t,Selected
+DriverCircuitAvgFinish,Predictor,Circuit Context,float,Cumulative mean finish of driver at this specific circuit < t,Selected
+DriverHasCircuitExperience,Predictor,Circuit Context,int,Binary indicator (1 if driver has raced at venue prior to t),Selected
+ConstructorCircuitAvgFinish,Predictor,Circuit Context,float,Cumulative mean finish of constructor at this circuit < t,Selected
+TeammateGridDelta,Predictor,Teammate Dynamic,float,GridPosition - TeammateGridPosition in current race starting grid,Selected
+SeasonProgress,Predictor,Temporal,float,Round / TotalRoundsInSeason (0.04 to 1.0),Selected
+RacesBeforeEvent,Predictor,Temporal,int,Number of rounds completed in the current championship season,Selected
+SeasonPhase_Early,Predictor,Temporal,int,Binary indicator (1 if Round <= 6),Selected
+SeasonPhase_Late,Predictor,Temporal,int,Binary indicator (1 if Round > 16),Selected
+DriverSeasonsActive,Predictor,Driver Experience,int,Number of distinct championship seasons active prior to current,Selected
+HasSprint,Predictor,Sprint Context,int,Binary indicator (1 if event format contains sprint race),Selected
+SprintPosition_Cleaned,Predictor,Sprint Context,float,Finishing position in sprint race (0 if non-sprint event),Selected
+SprintPoints_Cleaned,Predictor,Sprint Context,float,Points earned in sprint race (0 if non-sprint event),Selected
+FinalPosition,Target,Target,float,Official final Grand Prix finishing position (1–20). Target variable.,Target Variable
+DriverRecentForm10,Excluded,Driver History,float,Rolling mean finish over last 10 races (shift-1),Excluded (Redundant with Form5 & Career)
+DriverRecentGridForm3,Excluded,Driver History,float,Rolling mean grid over last 3 races (shift-1),Excluded (Redundant with GridPosition)
+DriverCareerAvgQualifying,Excluded,Driver History,float,Cumulative mean qualifying rank across races < t,Excluded (High Collinearity with AvgGrid)
+DriverCareerWinRate,Excluded,Driver History,float,Cumulative win percentage across races < t,Excluded (Sparse; captured by PodiumRate)
+ConstructorRecentForm3,Excluded,Constructor History,float,Rolling mean finish over last 3 races (shift-1),Excluded (High noise; Form5 preferred)
+ConstructorCircuitStarts,Excluded,Circuit Context,float,Prior constructor appearances at this venue,Excluded (Redundant with Experience flag)
+ConstructorCircuitBestFinish,Excluded,Circuit Context,float,Best historical team finish at this circuit < t,Excluded (Collinear with AvgFinish)
+DriverCircuitBestFinish,Excluded,Circuit Context,float,Best historical driver finish at this circuit < t,Excluded (Collinear with AvgFinish)
+DriverCircuitStarts,Excluded,Circuit Context,float,Prior driver starts at this venue,Excluded (Redundant with Experience flag)
+SeasonPhase_Mid,Excluded,Temporal,int,Binary indicator (1 if 6 < Round <= 16),Excluded (Linear combination of Early/Late)
+TeammateHeadToHeadPrior,Excluded,Teammate Dynamic,float,Prior head-to-head win rate vs teammate in season,Excluded (Low variance early in season)

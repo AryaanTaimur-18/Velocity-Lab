@@ -1,0 +1,42 @@
+ColumnName,DataType,Category,Description,ModelUsage
+Season,int,Context,Championship season year (2018-2025),No
+Round,int,Context,Grand Prix round number within the season (1-24),No
+EventName,str,Context,Official name of the Grand Prix event,Yes (Categorical)
+EventFormat,str,Context,"Event format (conventional, sprint, sprint_shootout, sprint_qualifying)",No
+EventDate,str/date,Context,Date on which the race event occurred,No
+Country,str,Context,Host country of the Grand Prix,No
+Location,str,Context,City or circuit location,No
+DriverNumber,int,Context,Permanent or assigned driver racing number,No
+DriverId,str,Identifier,Unique stable identifier for driver (e.g. max_verstappen),Yes (Categorical)
+Abbreviation,str,Identifier,3-letter official driver abbreviation (e.g. VER),No
+FullName,str,Context,Full name of the driver,No
+TeamId,str,Identifier,"Unique constructor identifier (e.g. red_bull, ferrari)",Yes (Categorical)
+TeamName,str,Context,Historical team entrant name preserved from official session,No
+CanonicalTeam,str,Context,Standardized constructor lineage entity across seasons,Yes (Categorical)
+GridPosition,float,Predictor,Official starting grid position (1-20; pit lane starts mapped to 20),Yes (Numerical)
+OriginalGridPosition,float,Context,Raw starting grid position (0 indicates pit lane start),No
+StartedFromPitLane,int,Predictor,"Binary indicator (1 if car started from pit lane, 0 otherwise)",Yes (Numerical)
+GridPosition_Imputed,int,Indicator,Binary indicator (1 if grid position was imputed for DNS),No
+QualifyingPosition,float,Predictor,Official qualifying position result (1-20),Yes (Numerical)
+QualifyingPosition_Imputed,int,Predictor,Binary indicator (1 if qualifying position was imputed),Yes (Numerical)
+Q1,float,Context,Fastest lap time in Q1 session (seconds),No
+Q2,float,Context,Fastest lap time in Q2 session (seconds),No
+Q3,float,Context,Fastest lap time in Q3 session (seconds),No
+Q_Best,float,Context,Overall fastest qualifying lap time set by driver (seconds),No
+Q_DeltaToPole,float,Predictor,Delta between driver best qualifying time and pole position (seconds),Yes (Numerical)
+Q_DeltaToPole_Imputed,int,Indicator,Binary indicator (1 if delta to pole was imputed),No
+Q2_Reached,int,Predictor,"Binary indicator (1 if driver progressed to Q2, 0 otherwise)",Yes (Numerical)
+Q3_Reached,int,Predictor,"Binary indicator (1 if driver progressed to Q3, 0 otherwise)",Yes (Numerical)
+HasSprint,int,Predictor,"Binary indicator (1 if event format includes a sprint race, 0 otherwise)",Yes (Numerical)
+SprintPosition_Cleaned,float,Predictor,Finishing position in the sprint race (0 if no sprint),Yes (Numerical)
+SprintPoints_Cleaned,float,Predictor,Championship points scored in sprint race (0 if no sprint),Yes (Numerical)
+SprintGridPosition_Cleaned,float,Predictor,Starting grid position for sprint race (0 if no sprint),No
+FinalPosition,float,Target,Official Grand Prix finishing position (1-20). Prediction target.,Target Variable
+IsTargetAvailable,bool,Metadata,Target availability flag (False for 2 non-starters with DNS),No
+Position,float,Post-Race,Raw race position (contains NaN for non-starters),No (Leakage)
+ClassifiedPosition,str,Post-Race,Official FIA classified position string or retirement status,No (Leakage)
+Status,str,Post-Race,"Official race outcome status (e.g. Finished, Collision, Engine)",No (Leakage)
+Points,float,Post-Race,Grand Prix championship points awarded for this race,No (Leakage)
+Time,str,Post-Race,Total race time delta or string,No (Leakage)
+Time_seconds,float,Post-Race,Total race time in seconds (for winner and lead-lap cars),No (Leakage)
+DNF,bool,Analysis,Binary indicator (True if car did not finish race). Analysis only.,No (Leakage)
