@@ -1,0 +1,98 @@
+/* F1 Racing Analytics & Prediction System - Custom Theme Styles */
+
+/* Header and Branding */
+.f1-title {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.2rem;
+}
+
+.f1-subtitle {
+    font-size: 1.1rem;
+    color: #a0aec0;
+    margin-bottom: 1.5rem;
+}
+
+.f1-badge {
+    background-color: #e10600;
+    color: #ffffff;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+/* Metric Cards */
+.f1-metric-card {
+    background: linear-gradient(135deg, #1e2433 0%, #161b26 100%);
+    border: 1px solid #2d3748;
+    border-left: 4px solid #e10600;
+    border-radius: 8px;
+    padding: 1.2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    margin-bottom: 1rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.f1-metric-card:hover {
+    transform: translateY(-2px);
+    border-color: #4a5568;
+}
+
+.f1-metric-value {
+    font-size: 2.0rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.1;
+}
+
+.f1-metric-label {
+    font-size: 0.85rem;
+    color: #a0aec0;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.4rem;
+}
+
+.f1-metric-delta {
+    font-size: 0.8rem;
+    color: #48bb78;
+    margin-top: 0.3rem;
+}
+
+/* Status Badges */
+.badge-finish {
+    background-color: #27ae60;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.badge-dnf {
+    background-color: #e74c3c;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Tables */
+.dataframe {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Sidebar styling */
+.css-1d391kg {
+    background-color: #11141c;
+}
