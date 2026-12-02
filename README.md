@@ -13,7 +13,7 @@
 ## 👥 Authors & Contributors
 
 Developed and maintained by:
-- **Syed Burhan Hussain Shah** (25-2518) — Data Science Undergrad
+- **Syed Burhan Hussain Shah** (25k-2518) — Data Science Undergrad
 - **Aryaan Taimur Saeed** (25k-2540) — Data Science Undergrad
 
 See [contributors.md](./contributors.md) for project attribution.
